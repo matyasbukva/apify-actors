@@ -67,6 +67,12 @@ For comparison, the Store-wide median price of the main result event was 2.50 US
   (run cost and upkeep are estimates until the site is inspected)
 - **Verdict:** build second as a cheap gap test. Drop it if the site needs a browser plus
   paid proxies.
+- **Recheck 16 Dec 2026, before building:** the gap is gone. Five dedicated Actors now exist:
+  `codebyte/microsoft-ads-library` (54 users, 9 monthly), `trovevault/bing-ads-library-scraper`
+  (3 / 2), `devilscrapes/bing-ad-library-scraper` (2 / 1), `mochiboo/bing-ads-library-scraper`
+  (2 / 1), `ivora/microsoft-ads-library-monitor` (2 / 1). Prices 1 to 3 USD per 1,000. The best
+  one has 9 monthly users, so demand is very small. Weakness score 3 → 0, total 9.
+  **Proposed to the owner: drop.** Not built.
 
 ### 3. Google Ads Transparency Center, second entrant
 

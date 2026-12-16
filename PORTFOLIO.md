@@ -86,6 +86,8 @@ SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated 
 
 Newest first. One line each: date, decision, who decided, why.
 
+- **2026-12-16** Microsoft ad library recheck: five Actors appeared, the best has 9 monthly users. Claude proposes dropping it; waiting for the owner. Alternative offered: add more career systems to `career-site-jobs-scraper`.
+
 - **2026-12-16** Owner published `career-site-jobs-scraper` at 2 USD per 1,000 jobs. `.actorignore` added so pushes upload only the running code.
 
 - **2026-12-16** `career-site-jobs-scraper` is ready to publish: parallel name detection,
