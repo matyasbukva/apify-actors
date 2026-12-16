@@ -1,0 +1,193 @@
+{
+  "id": "744000167450680",
+  "name": "Architekt für SiC Leistungshalbleiterkomponenten (w/m/div.)",
+  "uuid": "181c9396-d706-41d4-8339-964a7db00131",
+  "jobId": "6533c7d0-509c-4ca0-a3ad-613477f6d430",
+  "jobAdId": "59ea6014-e77a-4be7-8161-69d029177d70",
+  "defaultJobAd": true,
+  "refNumber": "REF288402E",
+  "company": {
+    "name": "Bosch Group",
+    "identifier": "BoschGroup"
+  },
+  "location": {
+    "city": "Reutlingen",
+    "region": "BW",
+    "country": "de",
+    "address": "Tübinger Straße 123",
+    "postalCode": "72762",
+    "remote": false,
+    "hybrid": true,
+    "latitude": "48.4963829",
+    "longitude": "9.1910581",
+    "fullLocation": "Reutlingen, BW, Germany"
+  },
+  "customField": [
+    {
+      "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+      "fieldLabel": "Contract type",
+      "valueId": "1e46492b-d24f-460c-b095-38cf08a778d8",
+      "valueLabel": "Unlimited"
+    },
+    {
+      "fieldId": "5abe28e96d8bc56863dd9746",
+      "fieldLabel": "Tariff Area",
+      "valueId": "91e4d6ce-4a5d-4c76-9549-402fdd4a626c",
+      "valueLabel": "Baden-Württemberg"
+    },
+    {
+      "fieldId": "5aca30e46d8bc56863dd98d8",
+      "fieldLabel": "Tags",
+      "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+      "valueLabel": "Please enter Career Site Tags"
+    },
+    {
+      "fieldId": "586a997ee4b05fd937b86098",
+      "fieldLabel": "Legal Entity(acronym)",
+      "valueId": "de1f1b31-787f-43b1-88fd-4eb5428a9db8",
+      "valueLabel": "RB"
+    },
+    {
+      "fieldId": "6463ee88f4ba4e3063baf201",
+      "fieldLabel": "Do you want to publish on StepStone?",
+      "valueId": "2237b973-e7eb-4ef8-af79-18f23b23d8a3",
+      "valueLabel": "Yes"
+    },
+    {
+      "fieldId": "586a99b5e4b0daa006ae1079",
+      "fieldLabel": "Working Location",
+      "valueId": "b6c39aef-8930-4643-81c4-d6265f6bcbcc",
+      "valueLabel": "Reutlingen - Kusterdingen"
+    },
+    {
+      "fieldId": "5abe295a6d8bc56863dd9747",
+      "fieldLabel": "Global Salary Level",
+      "valueId": "4eb55129-0528-4879-b132-1d17e25df928",
+      "valueLabel": "Senior/ Upper Tariff"
+    },
+    {
+      "fieldId": "69ca83a2489188782a1e9f87",
+      "fieldLabel": "Direct Or Indirect",
+      "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+      "valueLabel": "Indirect"
+    },
+    {
+      "fieldId": "5abe29f9b60a5e486a2d9b1c",
+      "fieldLabel": "Working hours",
+      "valueId": "ff7c69f3-f89c-498c-9a0e-25f4dad301d4",
+      "valueLabel": "Full-time and/or part-time"
+    },
+    {
+      "fieldId": "586a9995e4b0daa006ae1078",
+      "fieldLabel": "Legal Entity",
+      "valueId": "09a12231-6c9c-4061-a114-3ac523872781",
+      "valueLabel": "Robert Bosch GmbH"
+    },
+    {
+      "fieldId": "691cf1c93001c782b9560ab7",
+      "fieldLabel": "Division full name",
+      "valueId": "acbd0fb4-afd1-49f8-8abc-ec454a4e33bd",
+      "valueLabel": "Mobility Electronics"
+    },
+    {
+      "fieldId": "5abe27936d8bc56863dd9745",
+      "fieldLabel": "Position type",
+      "valueId": "c7b4da31-6f38-405a-b2e8-08a76e3c3f2c",
+      "valueLabel": "Professional"
+    },
+    {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "de",
+      "valueLabel": "Germany"
+    },
+    {
+      "fieldId": "6463ef12c9dd3a37c45b3d41",
+      "fieldLabel": "Select one of the following StepStone products",
+      "valueId": "5cf7d1e9-c770-440a-861c-7ed6ed1e126a",
+      "valueLabel": "Graduates / Professionals: Pro"
+    },
+    {
+      "fieldId": "586a971ee4b0daa006ae1077",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Bosch Group"
+    },
+    {
+      "fieldId": "586a996ce4b05fd937b86097",
+      "fieldLabel": "Working Country",
+      "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+      "valueLabel": "Germany"
+    },
+    {
+      "fieldId": "586a9b22e4b05fd937b8609a",
+      "fieldLabel": "Local Grade",
+      "valueId": "7d1ac3c5-e036-463c-817f-65960bbbccc6",
+      "valueLabel": "16 (BW)"
+    },
+    {
+      "fieldId": "586a99a5e4b05fd937b86099",
+      "fieldLabel": "Division",
+      "valueId": "AE",
+      "valueLabel": "ME"
+    }
+  ],
+  "releasedDate": "2026-12-16T15:13:31.192Z",
+  "postingUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167450680-architekt-fur-sic-leistungshalbleiterkomponenten-w-m-div-",
+  "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167450680-architekt-fur-sic-leistungshalbleiterkomponenten-w-m-div-?oga=true",
+  "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/BoschGroup/publication/181c9396-d706-41d4-8339-964a7db00131?dcr_ci=BoschGroup",
+  "jobAd": {
+    "sections": {
+      "companyDescription": {
+        "title": "Unternehmensbeschreibung",
+        "text": "<p><strong>Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeiterinnen und Mitarbeiter steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. Willkommen bei Bosch.</strong></p><p>Die Robert Bosch GmbH&#xa0;freut sich auf deine Bewerbung!</p>"
+      },
+      "jobDescription": {
+        "title": "Stellenbeschreibung",
+        "text": "<p>Du gestaltest die Zukunft der Automobilelektronik aktiv mit und treibst Innovationen im Bereich der Leistungshalbleiter voran. Wenn du bereit bist, mit deiner Expertise die nächste Generation von SiC PowerMOSFETs zu entwickeln und so die Mobilität von morgen entscheidend zu prägen, dann bist du hier genau richtig. Übernimm eine Schlüsselrolle in einem Umfeld, das deine technischen Fähigkeiten fordert und deine Visionen Wirklichkeit werden lässt.</p><ul><li>In dieser Position betreust du Produktfreigaben und -transfers innerhalb unseres globalen Fertigungsnetzwerks und stellst dabei einen reibungslosen Ablauf sicher.</li><li>Systemanforderungen übersetzt du präzise in innovative Bauelementkonzepte und legst damit den Grundstein für zukunftsweisende Produkte.</li><li>Die ganzheitliche technische Auslegung neuer Chip- und Discrete-Produkte verantwortest du gemäß den spezifischen Kundenanforderungen.</li><li>Du verifizierst die Eigenschaften der Leistungshalbleiter-Bauelemente und stellst gemeinsam mit Expert:innen aus verschiedenen Fachbereichen (z.B. Simulation, Charakterisierung, Fertigung, Qualitätssicherung) die Erfüllung der Spezifikationen sicher.</li><li>Die Koordination und Durchführung komplexer Entwicklungsaufgaben mit Schnittstellen zu Kund:innen, externen Partnern, Fertigung und Qualitätssicherung liegt in deiner Hand.</li><li>Nicht zuletzt übernimmst du nach der Serienfreigabe&#xa0;die entwicklungsseitige Produktbetreuung und begleitest unsere Innovationen auf ihrem weiteren Weg.</li></ul>"
+      },
+      "qualifications": {
+        "title": "Qualifikationen",
+        "text": "<ul><li><strong>Ausbildung:</strong>&#xa0;abgeschlossenes Hochschulstudium und/oder Promotion im Bereich Physik, Halbleitertechnologie, Mikrosystemtechnik oder eines vergleichbaren Studienganges</li><li><strong>Erfahrungen und Know-how:</strong>&#xa0;fundiertes Wissen in der Physik von Halbleiterbauelementen und deren Charakterisierung; Kenntnisse in Halbleiterherstellungsprozessen; Erfahrung in der automatisierten Datenanalyse mit Python; einschlägige Erfahrung in der Entwicklung von Leistungshalbleitern</li><li><strong>Persönlichkeit und Arbeitsweise:</strong>&#xa0;dir gelingt es, komplexe Sachverhalte klar zu kommunizieren und du arbeitest gerne und konstruktiv im Team, wobei du stets die bereichsübergreifende Zusammenarbeit in einem komplexen Umfeld förderst</li><li><strong>Arbeitsalltag:</strong>&#xa0;bei uns kannst du hybrid arbeiten - wir treffen uns jede Woche zwei bis dreimal im Büro</li><li><strong>Sprachen:</strong>&#xa0;gutes Deutsch und Englisch in Wort und Schrift</li></ul>"
+      },
+      "additionalInformation": {
+        "title": "Zusätzliche Informationen",
+        "text": "<p>Das Brutto-Jahresgehalt für diese Stelle beträgt gemäß unseren Regelungen bei vollumfänglicher Aufgabenausführung mindestens 88.000 EUR bei einer 35h Woche (bei einem vollen Beschäftigungsjahr und Erfüllung der tariflichen Anspruchsvoraussetzungen). Hinzu kommt eine individuelle, leistungsabhängige Vergütung, eine Beteiligung am Unternehmenserfolg, sowie Arbeitgeberleistungen zur betrieblichen Altersversorgung. Über weitere Details unseres Vergütungspaketes, wie auch (Entgelt-) Entwicklungsmöglichkeiten, sprechen wir mit dir gerne im Laufe des Bewerbungsprozesses.<br>\nWir bieten flexible Arbeitsmodelle: von unterschiedlichen Teilzeitmöglichkeiten über mobiles Arbeiten bis hin zum Jobsharing. Sprich uns gerne dazu an.<br>\n<br>\nAls global agierendes Unternehmen sind wir gesetzlich verpflichtet, die geltenden EU- und US- (Re-) Exportkontroll- und Sanktionsbestimmungen einzuhalten. Das bedeutet: Auf bestimmten, besonders sensiblen Stellen dürfen wir nur Personen beschäftigen, die eine zusätzliche gesetzliche Prüfung durchlaufen haben. Bei dieser Position handelt es sich um eine solche sensible Stelle. Wir werden dich daher im weiteren Verlauf des Prozesses um weitere, für diese zusätzliche Prüfung erforderliche Angaben bitten. Informationen zur Verarbeitung deiner Daten findest du in unseren&#xa0;<a href=\"https://jobs.bosch.com/en/dataprotection-notice/\" target=\"_blank\" rel=\"noopener noreferrer\">Datenschutzhinweisen</a> für den Bewerbungsprozess.</p><p>Vielfalt und Inklusion sind für uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns über alle Bewerbungen: unabhängig von Geschlecht, Alter, Behinderung, Religion, ethnischer Herkunft oder sexueller Identität.</p><p><strong>Du hast Fragen zum Bewerbungsprozess?</strong><br>\nRecruiting Team (Personalabteilung)&#xa0;<br>\n+49 711 811 27525</p><p><strong>Du hast fachliche Fragen zum Job?</strong><br>\nArne Barfuss (Fachabteilung)<br>\n+49&#xa0;172 238 5414</p><p>Work #LikeABosch beginnt hier: Jetzt bewerben!</p>"
+      },
+      "videos": {
+        "title": "Videos To Watch",
+        "urls": [
+          "https://www.youtube.com/watch?v=bguxnCnfAok"
+        ]
+      }
+    }
+  },
+  "compensation": {
+    "min": 88000,
+    "currency": "EUR",
+    "period": "YEARLY"
+  },
+  "active": true,
+  "visibility": "PUBLIC",
+  "industry": {
+    "id": "automotive",
+    "label": "Automotive"
+  },
+  "function": {
+    "id": "engineering",
+    "label": "Engineering"
+  },
+  "experienceLevel": {
+    "id": "associate",
+    "label": "Associate"
+  },
+  "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+  },
+  "language": {
+    "code": "de",
+    "label": "German",
+    "labelNative": "Deutsch"
+  }
+}

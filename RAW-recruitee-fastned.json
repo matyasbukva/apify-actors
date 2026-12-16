@@ -1,0 +1,430 @@
+{
+  "offers": [
+    {
+      "sharing_title": "Technicien de Maintenance IRVE / Field Engineer",
+      "position": 785,
+      "title": "Technicien de Maintenance IRVE / Field Engineer",
+      "min_hours_per_week": "30.0",
+      "min_hours": 30,
+      "city": "Sud-Est",
+      "open_questions": [
+        {
+          "id": 4569607,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Envie de rejoindre notre équipe Field Ops ? Nous sommes curieux d'en savoir plus sur ta motivation à nous rejoindre ! Pourquoi Fastned et pourquoi toi ?",
+          "kind": "text",
+          "translations": {
+            "en": {
+              "body": "Envie de rejoindre notre équipe Field Ops ? Nous sommes curieux d'en savoir plus sur ta motivation à nous rejoindre ! Pourquoi Fastned et pourquoi toi ?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4569623,
+          "position": 2,
+          "options": {},
+          "required": true,
+          "body": "Avez-vous l'habilité pour travailler sur des installations électriques BT/HT ?",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "Avez-vous l'habilité pour travailler sur des installations électriques BT/HT ?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4569609,
+          "position": 3,
+          "options": {},
+          "required": true,
+          "body": "Quel est ton niveau en anglais ? ",
+          "kind": "single_choice",
+          "translations": {
+            "en": {
+              "body": "Quel est ton niveau en anglais ? "
+            }
+          },
+          "open_question_options": [
+            {
+              "id": 7044419,
+              "position": 0,
+              "body": "Je ne parle pas anglais",
+              "translations": {
+                "en": {
+                  "body": "Je ne parle pas anglais"
+                }
+              }
+            },
+            {
+              "id": 7044420,
+              "position": 1,
+              "body": "Anglais scolaire basique ",
+              "translations": {
+                "en": {
+                  "body": "Anglais scolaire basique "
+                }
+              }
+            },
+            {
+              "id": 7044421,
+              "position": 2,
+              "body": "Anglais professionnel  ",
+              "translations": {
+                "en": {
+                  "body": "Anglais professionnel  "
+                }
+              }
+            },
+            {
+              "id": 7044422,
+              "position": 3,
+              "body": "Anglais fluent ",
+              "translations": {
+                "en": {
+                  "body": "Anglais fluent "
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": 4569608,
+          "position": 4,
+          "options": {},
+          "required": true,
+          "body": "As-tu besoin d'un visa / sponsorship pour travailler en France ?",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "As-tu besoin d'un visa / sponsorship pour travailler en France ?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4569610,
+          "position": 5,
+          "options": {},
+          "required": false,
+          "body": "Quelle chose absurde ou habitude improbable as-tu ou aimes-tu qui te rend unique ?",
+          "kind": "text",
+          "translations": {
+            "en": {
+              "body": "Quelle chose absurde ou habitude improbable as-tu ou aimes-tu qui te rend unique ?"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "updated_at": "2026-12-15 13:20:22 UTC",
+      "cover_image": null,
+      "close_at": null,
+      "department": "Field Operations",
+      "education_code": "high_school",
+      "max_hours_per_week": "40.0",
+      "locations_question_required": true,
+      "on_site": false,
+      "locations": [
+        {
+          "id": 312827,
+          "name": "Sud-Est - France",
+          "state": "Auvergne-Rhône-Alpes",
+          "country": "France",
+          "city": "Sud-Est",
+          "translations": {
+            "en": {
+              "name": "Sud-Est - France",
+              "city": "Sud-Est",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "FR",
+          "state_code": "ARA",
+          "postal_code": null,
+          "street": null,
+          "note": null
+        }
+      ],
+      "country_code": "FR",
+      "dynamic_fields": [],
+      "requirements": null,
+      "options_salutation": "off",
+      "options_cv": "required",
+      "country": "France",
+      "options_phone": "required",
+      "state_code": "ARA",
+      "location": "Remote job",
+      "sharing_description": "Rejoins une équipe pluri-disciplinaire en pleine croissance qui agit en faveur de la transition énergétique ! Fastned a déjà construit un réseau de plus de 450 stations de recharge ultra-rapide à trav",
+      "translations": {
+        "en": {
+          "description": "<p><span style=\"color:#121317\">Rejoins une équipe pluri-disciplinaire en pleine croissance qui agit en faveur de&nbsp; la transition énergétique !</span></p><p><span style=\"color:#121317\">Fastned a déjà construit un réseau de plus de 450 stations de recharge ultra-rapide à travers l’Europe, permettant aux conducteurs de véhicules électriques de recharger leur véhicule en toute sérénité. Notre objectif ? Construire un réseau de 1000 stations de recharge rapide sur des emplacements de choix en Europe où tous les véhicules électriques peuvent se recharger. Nous trouvons, construisons, exploitons et entretenons nos propres projets. Pour cela, nous avons besoin de personnes motivées qui sont prêtes à apprendre et à se dépasser !<br></span></p><h3><strong><span style=\"color:#121317\">À quoi ressemble ce poste ?</span></strong></h3><p><span style=\"color:#121317\">En tant que Technicien de Maintenance IRVE / Field Engineer, tu rejoins l’équipe Field Operations chargée d’opérer et maintenir les stations en France, Espagne et Italie. Tu assures la maintenance de nos infrastructures électriques de recharge sur ton périmètre, à savoir le quart Sud-Est de la France et l’Italie. Des déplacements occasionnels dans le reste de la France ou en Espagne peuvent également être à prévoir si besoin.</span></p><p><span style=\"color:#121317\">Tu travailleras au bon fonctionnement de nos bornes de recharge rapide DC, mais aussi d'autres équipements et systèmes présents dans nos stations comme les caméras, systèmes solaires, éclairage, transformateurs, infrastructures civiles, etc. Tu prends part à la mise en service de nouvelles stations afin de garantir le niveau de qualité attendu. Ton travail a un impact direct sur la performance de notre réseau, contribuant à la fiabilité de l'expérience de recharge chez Fastned.</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#121317\">Tes missions au quotidien :</span></strong></p><ul><li><p><strong><span style=\"color:#121317\">Organisation :</span></strong><span style=\"color:#121317\"> Établis et ajuste ton planning en fonction des priorités qui peuvent évoluer au quotidien. Travaille main dans la main avec les autres membres de l’équipe Opérations afin d’anticiper tes besoins, partager tes expériences et bonnes pratiques, etc.</span></p></li><li><p><strong><span style=\"color:#121317\">Interventions sur site :</span></strong><span style=\"color:#121317\"> Déplace-toi sur nos stations pour effectuer des interventions sur site et réparer ou remplacer les équipements défectueux (maintenance corrective).</span></p></li><li><p><strong><span style=\"color:#121317\">Inspections proactives :</span></strong><span style=\"color:#121317\"> Réalise des inspections régulières de nos stations pour anticiper d’éventuels problèmes à venir (maintenance préventive).</span></p></li><li><p><strong><span style=\"color:#121317\">Évaluation et reporting :</span></strong><span style=\"color:#121317\"> Identifie et signale toute déviance que tu n’es pas en mesure de régler toi-même lors de ta visite.</span></p></li><li><p><strong><span style=\"color:#121317\">Documentation et suivi :</span></strong><span style=\"color:#121317\"> Assure-toi du suivi de toutes tes interventions dans nos systèmes, réalise le suivi de ton stock de pièces détachées et outils.</span></p></li><li><p><strong><span style=\"color:#121317\">Expansion / Amélioration de stations existantes :</span></strong><span style=\"color:#121317\"> Participe à divers projets ayant pour but l’amélioration de nos stations (ajout de nouvelles bornes, par exemple).</span></p></li><li><p><strong><span style=\"color:#121317\">Commissioning et ouverture de nouvelles stations :</span></strong><span style=\"color:#121317\"> Participe à la mise en service de nouvelles stations, identifie les déviances de qualité, travaille main dans la main avec l’équipe construction afin d’obtenir les meilleurs résultats.</span></p></li><li><p><strong><span style=\"color:#121317\">Amélioration continue :</span></strong><span style=\"color:#121317\"> Partage tes observations terrain et tes idées afin d’optimiser nos processus et manières de travailler.</span></p></li></ul><p><span style=\"color:#121317\">Dans ce rôle, tu appartiens à l’équipe Field Operations France-Espagne-Italie, sous la responsabilité du Field Operations Manager, et tu travailles en étroite collaboration avec les membres de l'équipe centrale Network Operations basée à Amsterdam.</span></p><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Qui recherchons-nous ?</span></strong></h3><p><span style=\"color:#121317\">Nous recherchons une personne ayant un profil technique, qui détient un diplôme dans le domaine de l’électricité, et qui a une bonne connaissance des règles et régulations actuelles dans ce domaine. Tu es proactif(ve), autonome et ton profil correspond aux critères suivants :</span></p><ul><li><p><span style=\"color:#121317\">Tu as un permis de conduire valide</span></p></li><li><p><span style=\"color:#121317\">Tu aimes sillonner les routes à bord de ton utilitaire électrique de fonction pour intervenir sur nos stations</span></p></li><li><p><span style=\"color:#121317\">Tu es habilité(e) pour travailler sur des installations électriques BT/HT</span></p></li><li><p><span style=\"color:#121317\">Tu es flexible quant à tes horaires de travail</span></p></li><li><p><span style=\"color:#121317\">Tu as un niveau d’anglais professionnel, l’italien est un plus</span></p></li><li><p><span style=\"color:#121317\">Tu es un(e) problem-solver dans l’âme</span></p></li><li><p><span style=\"color:#121317\">Tu es ouvert(e) à réaliser des déplacements réguliers dans le nord de l’Italie</span></p></li><li><p><span style=\"color:#121317\">Tu es ouvert(e) à voyager en Europe pour ton onboarding, certaines formations ou des team building avec l’équipe Field Ops</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Rejoins-nous pour construire un avenir meilleur !</span></strong></h3><p><span style=\"color:#121317\">Chez Fastned, on travaille avec ambition pour avoir un impact réel, et on prend le temps de reconnaître et célébrer nos réussites, qu’elles soient grandes ou petites. On valorise l’équilibre vie pro / vie perso, on t’offre une vraie flexibilité de travail et nous mettons en place des initiatives family-friendly.</span></p><p><strong><span style=\"color:#121317\">Nos avantages :</span></strong></p><ul><li><p><span style=\"color:#121317\">Un budget formation et développement de 3 000 € brut par an par collaborateur, car le développement et la formation sont importants pour nous et notre secteur offre des opportunités infinies.</span></p></li><li><p><span style=\"color:#121317\">Véhicule utilitaire électrique de fonction avec frais de recharge couverts.</span></p></li><li><p><span style=\"color:#121317\">Carte Ticket Restaurant, 12,20 € par jour.</span></p></li><li><p><span style=\"color:#121317\">25 jours de congés + RTT + 2 jours de Mission Days que tu peux utiliser pour contribuer aux missions de Fastned et soutenir une cause associative qui te tient à cœur.</span></p></li><li><p><span style=\"color:#121317\">Fastned prend en charge 60 % de ta mutuelle Alan et 100 % de ton salaire pendant les 30 premiers jours d’absence pour maladie/incapacité de travail.</span></p></li><li><p><span style=\"color:#121317\">Un abonnement Gymlib avec accès à un large réseau de salles de sport et studios.</span></p></li><li><p><span style=\"color:#121317\">Plan de stock options -&gt; nous croyons à la création de valeur partagée.</span></p></li><li><p><span style=\"color:#121317\">Bien-être mental avec nilo health : accès à une plateforme de santé mentale confidentielle offrant des séances de coaching individuel avec des psychologues, des sessions de groupe et une variété d’outils.</span></p></li><li><p><span style=\"color:#121317\">Des événements festifs : Ski trip, Fastned Days, team buildings - des temps forts pour se retrouver, échanger et célébrer nos réussites.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Tu es intéressé(e) ?</span></strong></h3><p><span style=\"color:#121317\">Nous serions heureux de discuter avec toi ! Envoie-nous ton CV et raconte-nous dans ta lettre de motivation pourquoi tu serais heureux(se) de faire partie de Fastned et pourquoi toi !</span></p><p><span style=\"color:#121317\">Le processus de candidature comprend 4 étapes, et avec les fêtes, ne commencera qu’en janvier :</span></p><ul><li><p><span style=\"color:#121317\">Entretien vidéo avec notre recruteuse ;</span></p></li><li><p><span style=\"color:#121317\">Entretien vidéo avec Etienne, manager en charge de l’équipe Field Operations en France, et Tom, field engineer.</span></p></li><li><p><span style=\"color:#121317\">Entretien sur site avec Tom</span></p></li><li><p><span style=\"color:#121317\">Entretien final au bureau, à Paris</span></p></li></ul><p><span style=\"color:#121317\">Nous attendons ta candidature avec impatience !<br></span></p><p><em><span style=\"color:#121317\">Fastned favorise un lieu de travail international qui permet à chacun de mettre sa « vrai personnalité » au travail. Pour ce faire, nous cultivons la diversité et l'inclusion, où chacun se sent à sa place, indépendamment de son origine, de son sexe, de sa race, de son orientation sexuelle, de sa religion, de son origine ethnique ou de tout ce qui rend une personne unique.</span></em></p>",
+          "title": "Technicien de Maintenance IRVE / Field Engineer",
+          "highlight": null,
+          "requirements": null,
+          "sharing_image": null,
+          "sharing_title": "Technicien de Maintenance IRVE / Field Engineer",
+          "sharing_description": "Rejoins une équipe pluri-disciplinaire en pleine croissance qui agit en faveur de la transition énergétique ! Fastned a déjà construit un réseau de plus de 450 stations de recharge ultra-rapide à trav",
+          "locations_question": "What is your preferred work location?"
+        }
+      },
+      "max_hours": 40,
+      "options_photo": "off",
+      "hybrid": false,
+      "created_at": "2026-12-14 13:27:07 UTC",
+      "company_name": "Fastned",
+      "description": "<p><span style=\"color:#121317\">Rejoins une équipe pluri-disciplinaire en pleine croissance qui agit en faveur de&nbsp; la transition énergétique !</span></p><p><span style=\"color:#121317\">Fastned a déjà construit un réseau de plus de 450 stations de recharge ultra-rapide à travers l’Europe, permettant aux conducteurs de véhicules électriques de recharger leur véhicule en toute sérénité. Notre objectif ? Construire un réseau de 1000 stations de recharge rapide sur des emplacements de choix en Europe où tous les véhicules électriques peuvent se recharger. Nous trouvons, construisons, exploitons et entretenons nos propres projets. Pour cela, nous avons besoin de personnes motivées qui sont prêtes à apprendre et à se dépasser !<br></span></p><h3><strong><span style=\"color:#121317\">À quoi ressemble ce poste ?</span></strong></h3><p><span style=\"color:#121317\">En tant que Technicien de Maintenance IRVE / Field Engineer, tu rejoins l’équipe Field Operations chargée d’opérer et maintenir les stations en France, Espagne et Italie. Tu assures la maintenance de nos infrastructures électriques de recharge sur ton périmètre, à savoir le quart Sud-Est de la France et l’Italie. Des déplacements occasionnels dans le reste de la France ou en Espagne peuvent également être à prévoir si besoin.</span></p><p><span style=\"color:#121317\">Tu travailleras au bon fonctionnement de nos bornes de recharge rapide DC, mais aussi d'autres équipements et systèmes présents dans nos stations comme les caméras, systèmes solaires, éclairage, transformateurs, infrastructures civiles, etc. Tu prends part à la mise en service de nouvelles stations afin de garantir le niveau de qualité attendu. Ton travail a un impact direct sur la performance de notre réseau, contribuant à la fiabilité de l'expérience de recharge chez Fastned.</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color:#121317\">Tes missions au quotidien :</span></strong></p><ul><li><p><strong><span style=\"color:#121317\">Organisation :</span></strong><span style=\"color:#121317\"> Établis et ajuste ton planning en fonction des priorités qui peuvent évoluer au quotidien. Travaille main dans la main avec les autres membres de l’équipe Opérations afin d’anticiper tes besoins, partager tes expériences et bonnes pratiques, etc.</span></p></li><li><p><strong><span style=\"color:#121317\">Interventions sur site :</span></strong><span style=\"color:#121317\"> Déplace-toi sur nos stations pour effectuer des interventions sur site et réparer ou remplacer les équipements défectueux (maintenance corrective).</span></p></li><li><p><strong><span style=\"color:#121317\">Inspections proactives :</span></strong><span style=\"color:#121317\"> Réalise des inspections régulières de nos stations pour anticiper d’éventuels problèmes à venir (maintenance préventive).</span></p></li><li><p><strong><span style=\"color:#121317\">Évaluation et reporting :</span></strong><span style=\"color:#121317\"> Identifie et signale toute déviance que tu n’es pas en mesure de régler toi-même lors de ta visite.</span></p></li><li><p><strong><span style=\"color:#121317\">Documentation et suivi :</span></strong><span style=\"color:#121317\"> Assure-toi du suivi de toutes tes interventions dans nos systèmes, réalise le suivi de ton stock de pièces détachées et outils.</span></p></li><li><p><strong><span style=\"color:#121317\">Expansion / Amélioration de stations existantes :</span></strong><span style=\"color:#121317\"> Participe à divers projets ayant pour but l’amélioration de nos stations (ajout de nouvelles bornes, par exemple).</span></p></li><li><p><strong><span style=\"color:#121317\">Commissioning et ouverture de nouvelles stations :</span></strong><span style=\"color:#121317\"> Participe à la mise en service de nouvelles stations, identifie les déviances de qualité, travaille main dans la main avec l’équipe construction afin d’obtenir les meilleurs résultats.</span></p></li><li><p><strong><span style=\"color:#121317\">Amélioration continue :</span></strong><span style=\"color:#121317\"> Partage tes observations terrain et tes idées afin d’optimiser nos processus et manières de travailler.</span></p></li></ul><p><span style=\"color:#121317\">Dans ce rôle, tu appartiens à l’équipe Field Operations France-Espagne-Italie, sous la responsabilité du Field Operations Manager, et tu travailles en étroite collaboration avec les membres de l'équipe centrale Network Operations basée à Amsterdam.</span></p><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Qui recherchons-nous ?</span></strong></h3><p><span style=\"color:#121317\">Nous recherchons une personne ayant un profil technique, qui détient un diplôme dans le domaine de l’électricité, et qui a une bonne connaissance des règles et régulations actuelles dans ce domaine. Tu es proactif(ve), autonome et ton profil correspond aux critères suivants :</span></p><ul><li><p><span style=\"color:#121317\">Tu as un permis de conduire valide</span></p></li><li><p><span style=\"color:#121317\">Tu aimes sillonner les routes à bord de ton utilitaire électrique de fonction pour intervenir sur nos stations</span></p></li><li><p><span style=\"color:#121317\">Tu es habilité(e) pour travailler sur des installations électriques BT/HT</span></p></li><li><p><span style=\"color:#121317\">Tu es flexible quant à tes horaires de travail</span></p></li><li><p><span style=\"color:#121317\">Tu as un niveau d’anglais professionnel, l’italien est un plus</span></p></li><li><p><span style=\"color:#121317\">Tu es un(e) problem-solver dans l’âme</span></p></li><li><p><span style=\"color:#121317\">Tu es ouvert(e) à réaliser des déplacements réguliers dans le nord de l’Italie</span></p></li><li><p><span style=\"color:#121317\">Tu es ouvert(e) à voyager en Europe pour ton onboarding, certaines formations ou des team building avec l’équipe Field Ops</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Rejoins-nous pour construire un avenir meilleur !</span></strong></h3><p><span style=\"color:#121317\">Chez Fastned, on travaille avec ambition pour avoir un impact réel, et on prend le temps de reconnaître et célébrer nos réussites, qu’elles soient grandes ou petites. On valorise l’équilibre vie pro / vie perso, on t’offre une vraie flexibilité de travail et nous mettons en place des initiatives family-friendly.</span></p><p><strong><span style=\"color:#121317\">Nos avantages :</span></strong></p><ul><li><p><span style=\"color:#121317\">Un budget formation et développement de 3 000 € brut par an par collaborateur, car le développement et la formation sont importants pour nous et notre secteur offre des opportunités infinies.</span></p></li><li><p><span style=\"color:#121317\">Véhicule utilitaire électrique de fonction avec frais de recharge couverts.</span></p></li><li><p><span style=\"color:#121317\">Carte Ticket Restaurant, 12,20 € par jour.</span></p></li><li><p><span style=\"color:#121317\">25 jours de congés + RTT + 2 jours de Mission Days que tu peux utiliser pour contribuer aux missions de Fastned et soutenir une cause associative qui te tient à cœur.</span></p></li><li><p><span style=\"color:#121317\">Fastned prend en charge 60 % de ta mutuelle Alan et 100 % de ton salaire pendant les 30 premiers jours d’absence pour maladie/incapacité de travail.</span></p></li><li><p><span style=\"color:#121317\">Un abonnement Gymlib avec accès à un large réseau de salles de sport et studios.</span></p></li><li><p><span style=\"color:#121317\">Plan de stock options -&gt; nous croyons à la création de valeur partagée.</span></p></li><li><p><span style=\"color:#121317\">Bien-être mental avec nilo health : accès à une plateforme de santé mentale confidentielle offrant des séances de coaching individuel avec des psychologues, des sessions de groupe et une variété d’outils.</span></p></li><li><p><span style=\"color:#121317\">Des événements festifs : Ski trip, Fastned Days, team buildings - des temps forts pour se retrouver, échanger et célébrer nos réussites.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><h3><strong><span style=\"color:#121317\">Tu es intéressé(e) ?</span></strong></h3><p><span style=\"color:#121317\">Nous serions heureux de discuter avec toi ! Envoie-nous ton CV et raconte-nous dans ta lettre de motivation pourquoi tu serais heureux(se) de faire partie de Fastned et pourquoi toi !</span></p><p><span style=\"color:#121317\">Le processus de candidature comprend 4 étapes, et avec les fêtes, ne commencera qu’en janvier :</span></p><ul><li><p><span style=\"color:#121317\">Entretien vidéo avec notre recruteuse ;</span></p></li><li><p><span style=\"color:#121317\">Entretien vidéo avec Etienne, manager en charge de l’équipe Field Operations en France, et Tom, field engineer.</span></p></li><li><p><span style=\"color:#121317\">Entretien sur site avec Tom</span></p></li><li><p><span style=\"color:#121317\">Entretien final au bureau, à Paris</span></p></li></ul><p><span style=\"color:#121317\">Nous attendons ta candidature avec impatience !<br></span></p><p><em><span style=\"color:#121317\">Fastned favorise un lieu de travail international qui permet à chacun de mettre sa « vrai personnalité » au travail. Pour ce faire, nous cultivons la diversité et l'inclusion, où chacun se sent à sa place, indépendamment de son origine, de son sexe, de sa race, de son orientation sexuelle, de sa religion, de son origine ethnique ou de tout ce qui rend une personne unique.</span></em></p>",
+      "guid": "fenyb",
+      "location_question_visible": false,
+      "category_code": "security",
+      "sharing_image": null,
+      "remote": true,
+      "tags": [],
+      "slug": "technicien-de-maintenance-irve-field-engineer",
+      "careers_url": "https://fastned.recruitee.com/o/technicien-de-maintenance-irve-field-engineer",
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "postal_code": null,
+      "options_title": "off",
+      "locations_question_type": "multiple_choice",
+      "experience_code": "mid_level",
+      "highlight": null,
+      "options_cover_letter": "off",
+      "id": 2870926,
+      "state_name": "Auvergne-Rhône-Alpes",
+      "employment_type_code": "fulltime_permanent",
+      "careers_apply_url": "https://fastned.recruitee.com/o/technicien-de-maintenance-irve-field-engineer/c/new",
+      "locations_question": "What is your preferred work location?",
+      "status": "published",
+      "mailbox_email": "[email removed]",
+      "published_at": "2026-12-14 13:35:53 UTC"
+    },
+    {
+      "sharing_title": "Construction Manager Belgium",
+      "position": 784,
+      "title": "Construction Manager Belgium",
+      "min_hours_per_week": null,
+      "min_hours": null,
+      "city": "Ghent",
+      "open_questions": [
+        {
+          "id": 4566414,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Excited about becoming part of our Construction team in Belgium? We are curious to hear why Fastned &amp; what makes you a great addition to our mission!",
+          "kind": "text",
+          "translations": {
+            "en": {
+              "body": "Excited about becoming part of our Construction team in Belgium? We are curious to hear why Fastned &amp; what makes you a great addition to our mission!"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4566470,
+          "position": 2,
+          "options": {},
+          "required": true,
+          "body": "How many years of professional experience do you have in construction or site management?",
+          "kind": "single_choice",
+          "translations": {
+            "en": {
+              "body": "How many years of professional experience do you have in construction or site management?"
+            }
+          },
+          "open_question_options": [
+            {
+              "id": 7039358,
+              "position": 0,
+              "body": "No professional experience",
+              "translations": {
+                "en": {
+                  "body": "No professional experience"
+                }
+              }
+            },
+            {
+              "id": 7039359,
+              "position": 1,
+              "body": "Less than 2 years",
+              "translations": {
+                "en": {
+                  "body": "Less than 2 years"
+                }
+              }
+            },
+            {
+              "id": 7039360,
+              "position": 2,
+              "body": "2–4 years",
+              "translations": {
+                "en": {
+                  "body": "2–4 years"
+                }
+              }
+            },
+            {
+              "id": 7039361,
+              "position": 3,
+              "body": "5-8 years",
+              "translations": {
+                "en": {
+                  "body": "5-8 years"
+                }
+              }
+            },
+            {
+              "id": 7039362,
+              "position": 4,
+              "body": "More than 8 years",
+              "translations": {
+                "en": {
+                  "body": "More than 8 years"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": 4566449,
+          "position": 3,
+          "options": {},
+          "required": true,
+          "body": "Do you require visa or work permit sponsorship to work in Belgium?",
+          "kind": "boolean",
+          "translations": {
+            "en": {
+              "body": "Do you require visa or work permit sponsorship to work in Belgium?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4566466,
+          "position": 4,
+          "options": {},
+          "required": false,
+          "body": "What is an unusual habit or absurd thing you love that will make us remember you?",
+          "kind": "text",
+          "translations": {
+            "en": {
+              "body": "What is an unusual habit or absurd thing you love that will make us remember you?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4566415,
+          "position": 5,
+          "options": {},
+          "required": true,
+          "body": "What are your salary expectations for this role? Gross monthly, excluding bonus and benefits. You can give us a range.",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "What are your salary expectations for this role? Gross monthly, excluding bonus and benefits. You can give us a range."
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "updated_at": "2026-12-15 12:46:06 UTC",
+      "cover_image": null,
+      "close_at": null,
+      "department": "Construction Management",
+      "education_code": "bachelor_degree",
+      "max_hours_per_week": null,
+      "locations_question_required": true,
+      "on_site": false,
+      "locations": [
+        {
+          "id": 171307,
+          "name": "Ghent Office",
+          "state": "Oost-Vlaanderen",
+          "country": "Belgium",
+          "city": "Ghent",
+          "translations": {
+            "en": {
+              "name": "Ghent Office",
+              "city": "Ghent",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "BE",
+          "state_code": "VOV",
+          "postal_code": null,
+          "street": null,
+          "note": null
+        }
+      ],
+      "country_code": "BE",
+      "dynamic_fields": [],
+      "requirements": null,
+      "options_salutation": "off",
+      "options_cv": "required",
+      "country": "Belgium",
+      "options_phone": "required",
+      "state_code": "VOV",
+      "location": "Ghent, Oost-Vlaanderen, Belgium",
+      "sharing_description": "Join Fastned at the forefront of Europe’s electric vehicle and charging infrastructure revolution. Together with more than 450 colleagues from over 50 nationalities across 10 countries, we are driving",
+      "translations": {
+        "en": {
+          "description": "<p style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Join Fastned at the forefront of Europe’s electric vehicle and charging infrastructure revolution. Together with more than 450 colleagues from over 50 nationalities across 10 countries, we are driving the transition to sustainable mobility. Fastned builds and operates fast-charging stations across Europe, giving drivers a reliable and enjoyable place to charge their electric vehicles.</span></strong></p><p style=\"text-align:justify;\"><strong><span style=\"color:#000000\">Fastned is expanding its network of fast-charging stations in Belgium. We are looking for a Construction Manager to take ownership of the delivery of multiple high-quality charging station projects across the country.</span></strong></p><h3><strong><span style=\"color:#000000\">Your role</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">You will manage projects from pre-construction preparation and tendering through construction, commissioning and handover to Operations. You will work closely with our Belgian Expansion, Design, Retail and Operations teams, as well as with contractors, consultants, grid operators, local authorities and other external partners.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">This is a hands-on role with significant autonomy. You will spend regular time on construction sites, making sure projects are delivered safely, on time, within budget and to Fastned’s quality standards.</span></p><h3><strong><span style=\"color:#000000\">Key responsibilities</span></strong></h3><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Prepare construction projects by reviewing execution drawings, defining specifications, confirming budgets and programmes, and coordinating the delivery of materials and equipment.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Tender and appoint construction partners, evaluate offers and negotiate commercial conditions.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Manage contractors and consultants throughout construction, including progress, quality, safety, planning and documentation.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Coordinate with internal teams, utilities, grid operators, municipalities, landowners and other project stakeholders.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Manage changes, risks, variations, claims and practical problems during execution.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Monitor project costs, forecasts and final accounts.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Lead site acceptance, commissioning, handover and the close-out of construction projects.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Visit and manage multiple construction sites across Belgium, ensuring consistent standards and a positive working relationship with our partners.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Capture lessons learned and contribute to improving Fastned’s construction processes and station designs</span></p></li></ul><h3><strong><span style=\"color:#000000\">Who we are looking for</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">You take ownership, work in a structured way and can make sound decisions in changing circumstances. You are comfortable working independently, while also enjoying collaboration with a multidisciplinary and international team. You communicate clearly, negotiate constructively and maintain high standards for safety, quality and delivery.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">&nbsp;Additionally, you tick the following boxes:</span></p><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">A degree in a technical field, preferably with expertise in architecture, construction, electrical engineering, or civil engineering</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">A minimum of 3 years of previous experience in a similar role;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Excellent organisational skills and a high level of initiative;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Ability to work in a structured manner and prioritise your tasks efficiently;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Fluency in Dutch and French, and good level of English;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Valid driving licence and willingness to travel regularly across Belgium.</span></p></li></ul><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">You can see yourself as an ambassador of Fastned and electric mobility.</span></p></li></ul><p style=\"text-align:justify;\"><span style=\"color:#000000\">You will be working from our main office in Ghent, and our satellite office in Brussels, which you can combine with working from home (up to 2 days/week). You’ll also go on-site to follow-up progress on the construction sites.</span></p><h3 style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Join us in building a better future</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#121317\">We are on a mission to make a positive impact, but we don't forget to recognise &amp; celebrate our successes, big and small. We put a focus on work-life balance, provide you with genuine work flexibility and have family-friendly policies in place.</span></p><p style=\"text-align:justify;\"><span style=\"color:#121317\">Our benefits package includes:</span></p><ul><li><p><span style=\"color:#000000\">A total of 37 holidays per year, including 5 extralegal Fastned holidays and 12 compensation days, as well as 2 mission days you can use to contribute to Fastned's mission or to support a cause that is important to you.</span></p></li><li><p><span style=\"color:#000000\">A paid pension plan, fully covered by Fastned.</span></p></li><li><p><span style=\"color:#000000\">Premium Hospitalisation Insurance by DKV.</span></p></li><li><p><span style=\"color:#000000\">Eco-cheque vouchers every year.</span></p></li><li><p><span style=\"color:#000000\">Company-wide performance bonus: an annual bonus of up to 15% of your base salary, based on overall company performance</span></p></li><li><p><span style=\"color:#000000\">€8 meal vouchers per working day + 2 days of vegetarian lunches in our office in Gent, plus snacks &amp; drinks all day in the office.</span></p></li><li><p><span style=\"color:#000000\">A training and development budget of €3,000 including VAT per year per employee, because development and training are important to us and our sector offers endless </span><span style=\"color:#121317\">opportunities.</span></p></li><li><p><span style=\"color:#000000\">To fully embrace the EV lifestyle and ensure seamless travel to job sites, you'll get a company car.</span></p></li><li><p><span style=\"color:#000000\">Stock option plan: we believe in shared value creation.</span></p></li><li><p><span style=\"color:#000000\">Mental Wellbeing with nilo.health: access to a confidential mental health platform offering 1-on-1 coaching with psychologists, group sessions, and a variety of digital self-care tools.</span></p></li><li><p><span style=\"color:#000000\">A sponsored membership providing flexible access to a wide network of gyms, fitness classes, and wellness facilities across Belgium.</span></p></li><li><p><span style=\"color:#000000\">Going the extra mile for parents: beyond offering paid parental leave that goes well above the legal minimum, we provide personalised coaching through Foundree to support your well-being and confidence at every stage of your parental journey.</span></p></li><li><p><span style=\"color:#000000\">Other perks include various social gatherings, and exciting yearly company trips!</span></p></li></ul><h3><strong><span style=\"color:#000000\">Process</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">Let’s have a chat! Send us your application and motivation letter right away.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">The application process will consist of these steps:</span></p><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Online Intake interview with one of our recruiters;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Online Interview with Lei (Construction Lead) and a construction manager;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Assignment interview at the office with Lei and a construction/project manager;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">In-person interview and coffee chat with key team members &amp; the Construction Director .</span></p></li></ul><p style=\"text-align:justify;\"><span style=\"color:#000000\">Then, it’s time to welcome you on board to Fastned!</span><em><span style=\"color:#000000\">&nbsp;</span></em></p><p style=\"min-height: 1.7em;\"></p><p><em><span style=\"color:#121317\">Fastned stands for equity and inclusion. We welcome applications from people of all backgrounds, gender identities, sexual orientations, religions, neurodiversity, disabilities, parental status or any other protected characteristic that makes you unique.</span></em></p>",
+          "title": "Construction Manager Belgium",
+          "highlight": null,
+          "requirements": null,
+          "sharing_image": null,
+          "sharing_title": "Construction Manager Belgium",
+          "sharing_description": "Join Fastned at the forefront of Europe’s electric vehicle and charging infrastructure revolution. Together with more than 450 colleagues from over 50 nationalities across 10 countries, we are driving",
+          "locations_question": "What is your preferred work location?"
+        }
+      },
+      "max_hours": null,
+      "options_photo": "off",
+      "hybrid": true,
+      "created_at": "2026-12-11 10:42:51 UTC",
+      "company_name": "Fastned",
+      "description": "<p style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Join Fastned at the forefront of Europe’s electric vehicle and charging infrastructure revolution. Together with more than 450 colleagues from over 50 nationalities across 10 countries, we are driving the transition to sustainable mobility. Fastned builds and operates fast-charging stations across Europe, giving drivers a reliable and enjoyable place to charge their electric vehicles.</span></strong></p><p style=\"text-align:justify;\"><strong><span style=\"color:#000000\">Fastned is expanding its network of fast-charging stations in Belgium. We are looking for a Construction Manager to take ownership of the delivery of multiple high-quality charging station projects across the country.</span></strong></p><h3><strong><span style=\"color:#000000\">Your role</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">You will manage projects from pre-construction preparation and tendering through construction, commissioning and handover to Operations. You will work closely with our Belgian Expansion, Design, Retail and Operations teams, as well as with contractors, consultants, grid operators, local authorities and other external partners.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">This is a hands-on role with significant autonomy. You will spend regular time on construction sites, making sure projects are delivered safely, on time, within budget and to Fastned’s quality standards.</span></p><h3><strong><span style=\"color:#000000\">Key responsibilities</span></strong></h3><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Prepare construction projects by reviewing execution drawings, defining specifications, confirming budgets and programmes, and coordinating the delivery of materials and equipment.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Tender and appoint construction partners, evaluate offers and negotiate commercial conditions.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Manage contractors and consultants throughout construction, including progress, quality, safety, planning and documentation.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Coordinate with internal teams, utilities, grid operators, municipalities, landowners and other project stakeholders.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Manage changes, risks, variations, claims and practical problems during execution.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Monitor project costs, forecasts and final accounts.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Lead site acceptance, commissioning, handover and the close-out of construction projects.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Visit and manage multiple construction sites across Belgium, ensuring consistent standards and a positive working relationship with our partners.</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Capture lessons learned and contribute to improving Fastned’s construction processes and station designs</span></p></li></ul><h3><strong><span style=\"color:#000000\">Who we are looking for</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">You take ownership, work in a structured way and can make sound decisions in changing circumstances. You are comfortable working independently, while also enjoying collaboration with a multidisciplinary and international team. You communicate clearly, negotiate constructively and maintain high standards for safety, quality and delivery.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">&nbsp;Additionally, you tick the following boxes:</span></p><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">A degree in a technical field, preferably with expertise in architecture, construction, electrical engineering, or civil engineering</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">A minimum of 3 years of previous experience in a similar role;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Excellent organisational skills and a high level of initiative;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Ability to work in a structured manner and prioritise your tasks efficiently;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Fluency in Dutch and French, and good level of English;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Valid driving licence and willingness to travel regularly across Belgium.</span></p></li></ul><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">You can see yourself as an ambassador of Fastned and electric mobility.</span></p></li></ul><p style=\"text-align:justify;\"><span style=\"color:#000000\">You will be working from our main office in Ghent, and our satellite office in Brussels, which you can combine with working from home (up to 2 days/week). You’ll also go on-site to follow-up progress on the construction sites.</span></p><h3 style=\"text-align:justify;\"><strong><span style=\"color:#121317\">Join us in building a better future</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#121317\">We are on a mission to make a positive impact, but we don't forget to recognise &amp; celebrate our successes, big and small. We put a focus on work-life balance, provide you with genuine work flexibility and have family-friendly policies in place.</span></p><p style=\"text-align:justify;\"><span style=\"color:#121317\">Our benefits package includes:</span></p><ul><li><p><span style=\"color:#000000\">A total of 37 holidays per year, including 5 extralegal Fastned holidays and 12 compensation days, as well as 2 mission days you can use to contribute to Fastned's mission or to support a cause that is important to you.</span></p></li><li><p><span style=\"color:#000000\">A paid pension plan, fully covered by Fastned.</span></p></li><li><p><span style=\"color:#000000\">Premium Hospitalisation Insurance by DKV.</span></p></li><li><p><span style=\"color:#000000\">Eco-cheque vouchers every year.</span></p></li><li><p><span style=\"color:#000000\">Company-wide performance bonus: an annual bonus of up to 15% of your base salary, based on overall company performance</span></p></li><li><p><span style=\"color:#000000\">€8 meal vouchers per working day + 2 days of vegetarian lunches in our office in Gent, plus snacks &amp; drinks all day in the office.</span></p></li><li><p><span style=\"color:#000000\">A training and development budget of €3,000 including VAT per year per employee, because development and training are important to us and our sector offers endless </span><span style=\"color:#121317\">opportunities.</span></p></li><li><p><span style=\"color:#000000\">To fully embrace the EV lifestyle and ensure seamless travel to job sites, you'll get a company car.</span></p></li><li><p><span style=\"color:#000000\">Stock option plan: we believe in shared value creation.</span></p></li><li><p><span style=\"color:#000000\">Mental Wellbeing with nilo.health: access to a confidential mental health platform offering 1-on-1 coaching with psychologists, group sessions, and a variety of digital self-care tools.</span></p></li><li><p><span style=\"color:#000000\">A sponsored membership providing flexible access to a wide network of gyms, fitness classes, and wellness facilities across Belgium.</span></p></li><li><p><span style=\"color:#000000\">Going the extra mile for parents: beyond offering paid parental leave that goes well above the legal minimum, we provide personalised coaching through Foundree to support your well-being and confidence at every stage of your parental journey.</span></p></li><li><p><span style=\"color:#000000\">Other perks include various social gatherings, and exciting yearly company trips!</span></p></li></ul><h3><strong><span style=\"color:#000000\">Process</span></strong></h3><p style=\"text-align:justify;\"><span style=\"color:#000000\">Let’s have a chat! Send us your application and motivation letter right away.</span></p><p style=\"text-align:justify;\"><span style=\"color:#000000\">The application process will consist of these steps:</span></p><ul><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Online Intake interview with one of our recruiters;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Online Interview with Lei (Construction Lead) and a construction manager;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">Assignment interview at the office with Lei and a construction/project manager;</span></p></li><li><p style=\"text-align:justify;\"><span style=\"color:#000000\">In-person interview and coffee chat with key team members &amp; the Construction Director .</span></p></li></ul><p style=\"text-align:justify;\"><span style=\"color:#000000\">Then, it’s time to welcome you on board to Fastned!</span><em><span style=\"color:#000000\">&nbsp;</span></em></p><p style=\"min-height: 1.7em;\"></p><p><em><span style=\"color:#121317\">Fastned stands for equity and inclusion. We welcome applications from people of all backgrounds, gender identities, sexual orientations, religions, neurodiversity, disabilities, parental status or any other protected characteristic that makes you unique.</span></em></p>",
+      "guid": "26gnn",
+      "location_question_visible": false,
+      "category_code": "construction",
+      "sharing_image": null,
+      "remote": false,
+      "tags": [],
+      "slug": "construction-manager-belgium-1",
+      "careers_url": "https://fastned.recruitee.com/o/construction-manager-belgium-1",
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "postal_code": null,
+      "options_title": "off",
+      "locations_question_type": "multiple_choice",
+      "experience_code": "mid_level",
+      "highlight": null,
+      "options_cover_letter": "optional",
+      "id": 2868497,
+      "state_name": "Oost-Vlaanderen",
+      "employment_type_code": "fulltime_permanent",
+      "careers_apply_url": "https://fastned.recruitee.com/o/construction-manager-belgium-1/c/new",
+      "locations_question": "What is your preferred work location?",
+      "status": "published",
+      "mailbox_email": "[email removed]",
+      "published_at": "2026-12-11 11:11:27 UTC"
+    }
+  ]
+}
