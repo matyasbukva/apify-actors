@@ -1,0 +1,7 @@
+# Files that `apify push` must not upload to Apify.
+# Tests, fixtures and listing assets are not part of the running Actor. Uploading them also
+# makes the Actor object too large to read through the Apify API (limit 256 KB in a session).
+test
+smoke
+assets
+PUBLISHING.md

@@ -85,6 +85,22 @@ export function validateActor(name, dir = actorsDir) {
         problems.push('Dockerfile is missing');
     }
 
+    // Without it `apify push` uploads tests and fixtures, and the Actor object grows past
+    // what a session can read back through the API.
+    const ignorePath = join(root, '.actorignore');
+    if (!existsSync(ignorePath)) {
+        problems.push('.actorignore is missing (it keeps tests and fixtures out of the upload)');
+    } else {
+        const ignored = new Set(
+            readFileSync(ignorePath, 'utf8')
+                .split('\n')
+                .map((line) => line.trim().replace(/\/$/, '')),
+        );
+        for (const entry of ['test', 'smoke']) {
+            if (!ignored.has(entry)) problems.push(`.actorignore must list "${entry}"`);
+        }
+    }
+
     const readmePath = join(root, 'README.md');
     if (!existsSync(readmePath)) {
         problems.push('README.md is missing');

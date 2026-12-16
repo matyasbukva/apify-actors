@@ -83,6 +83,10 @@ test('new-actor creates a renamed copy that only lacks its own README', () => {
         // Everything structural is valid; the README still has to be written for the listing.
         const problems = validateActor('price-watch', dir);
         assert.deepEqual(problems, ['README.md is still the template placeholder (it is the Store listing)']);
+
+        // Tests and fixtures must stay out of the upload to Apify.
+        rmSync(join(dir, 'price-watch', '.actorignore'));
+        assert.ok(validateActor('price-watch', dir).some((problem) => problem.includes('.actorignore is missing')));
     } finally {
         rmSync(dir, { recursive: true, force: true });
     }
