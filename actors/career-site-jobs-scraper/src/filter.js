@@ -15,7 +15,7 @@ export function createFilter(options = {}, now = Date.now()) {
     const days = Number(options.postedWithinDays) > 0 ? Number(options.postedWithinDays) : null;
     const cutoff = days ? now - days * 24 * 60 * 60 * 1000 : null;
 
-    return (item) => {
+    const keep = (item) => {
         const title = (item.title ?? '').toLowerCase();
         if (keywords.length > 0 && !keywords.some((word) => title.includes(word))) return false;
         if (exclude.some((word) => title.includes(word))) return false;
@@ -34,4 +34,7 @@ export function createFilter(options = {}, now = Date.now()) {
         }
         return true;
     };
+    /** True when no filter is set, so every job is kept. */
+    keep.keepsAll = keywords.length === 0 && exclude.length === 0 && places.length === 0 && !remoteOnly && cutoff === null;
+    return keep;
 }

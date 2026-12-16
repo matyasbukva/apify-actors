@@ -85,7 +85,9 @@ test('Personio XML is parsed and non-feed answers are rejected', async () => {
     assert.equal(first.companyName, 'Acme GmbH');
     assert.deepEqual(first.locations, ['Berlin', 'Hamburg']);
     assert.equal(first.employmentType, 'permanent, full time');
-    assert.equal(first.url, 'https://acme.jobs.personio.de/job/1500100?language=en');
+    assert.equal(first.url, 'https://acme.jobs.personio.de/job/1500100');
+    assert.equal(first.applyUrl, 'https://acme.jobs.personio.de/job/1500100');
+    assert.deepEqual([first.salaryMin, first.salaryMax, first.salaryCurrency, first.salaryInterval], [55000, 70000, 'EUR', 'year']);
     assert.equal(first.descriptionText, 'Your tasks\nBuild the web app\n\nYour profile\nTypeScript & React. Questions: [email removed]');
     assert.equal(second.remote, true);
     assert.equal(second.postedAt, '2026-09-01T08:00:00.000Z');
@@ -192,4 +194,48 @@ test('approximate Workday dates work with the posting-date filter', () => {
     const keep = createFilter({ postedWithinDays: 7 }, now);
     assert.equal(keep({ postedAt: approximatePosted('Posted 30+ Days Ago', now) }), false);
     assert.equal(keep({ postedAt: approximatePosted('Posted 2 Days Ago', now) }), true);
+});
+
+test('Personio falls back to the company language when the English feed has no texts', async () => {
+    const native = await text('personio.xml');
+    const english = native.replace(/<jobDescriptions>[\s\S]*?<\/jobDescriptions>/g, '<jobDescriptions></jobDescriptions>');
+    const asked = [];
+    const http = (answers) => ({
+        getText: async (url) => {
+            asked.push(url);
+            return url.includes('language=en') ? answers.en : answers.native;
+        },
+    });
+    assert.equal(await personio.load('acme', http({ en: english, native }), 'http://test'), native);
+    assert.deepEqual(asked, ['http://test/acme/xml?language=en', 'http://test/acme/xml']);
+
+    asked.length = 0;
+    assert.equal(await personio.load('acme', http({ en: native, native: 'unused' }), 'http://test'), native);
+    assert.equal(asked.length, 1, 'no second request when English texts exist');
+    assert.equal(await personio.load('acme', http({ en: null }), 'http://test'), null);
+});
+
+test('without filters, long lists stop once enough jobs are read', async () => {
+    let calls = 0;
+    const http = {
+        getJson: async (url) => {
+            calls += 1;
+            const offset = Number(new URL(url).searchParams.get('offset'));
+            return { totalFound: 5000, content: Array.from({ length: 100 }, (_, i) => ({ id: `${offset + i}` })) };
+        },
+        postJson: async (url, body) => {
+            calls += 1;
+            return { total: body.offset === 0 ? 1400 : 0, jobPostings: Array.from({ length: 20 }, (_, i) => ({ externalPath: `/job/${body.offset + i}` })) };
+        },
+    };
+    const sr = await smartrecruiters.load('Acme', http, 'http://test', { limit: 150 });
+    assert.equal(sr.content.length, 200);
+    assert.equal(calls, 2);
+    calls = 0;
+    const wd = await workday.load('acme.wd5/Careers', http, 'http://test', { limit: 30 });
+    assert.equal(wd.jobPostings.length, 40);
+    assert.equal(wd.total, 1400, 'the reported total is the real one');
+    assert.equal(calls, 2);
+    assert.equal(createFilter({}).keepsAll, true);
+    assert.equal(createFilter({ keywords: ['x'] }).keepsAll, false);
 });

@@ -26,11 +26,12 @@ export const smartrecruiters = {
     },
 
     /** All pages of the list. Returns null when the company does not exist. */
-    async load(slug, http, base = this.defaultBase) {
+    async load(slug, http, base = this.defaultBase, { limit = Infinity } = {}) {
         const first = await http.getJson(this.listUrl(slug, base, 0));
         if (first === null) return null;
         const content = Array.isArray(first?.content) ? [...first.content] : [];
-        const total = Math.min(Number(first?.totalFound) || 0, PAGE * MAX_PAGES);
+        // Without filters only as many jobs as can be saved are read.
+        const total = Math.min(Number(first?.totalFound) || 0, PAGE * MAX_PAGES, limit);
         for (let offset = PAGE; offset < total; offset += PAGE) {
             const page = await http.getJson(this.listUrl(slug, base, offset));
             const items = Array.isArray(page?.content) ? page.content : [];

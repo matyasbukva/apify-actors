@@ -61,20 +61,23 @@ export const workday = {
     },
 
     /** All pages of the list. Returns null when the site does not exist. */
-    async load(slug, http, base) {
+    async load(slug, http, base, { limit = Infinity } = {}) {
         if (!parts(slug)) return null;
         const url = `${this.apiRoot(slug, base)}/jobs`;
-        const page = (offset) => http.postJson(url, { appliedFacets: {}, limit: PAGE, offset, searchText: '' });
+        // An unknown tenant or site answers 422, not 404.
+        const page = (offset) =>
+            http.postJson(url, { appliedFacets: {}, limit: PAGE, offset, searchText: '' }, { notFound: [422] });
         const first = await page(0);
         if (first === null) return null;
         const postings = Array.isArray(first?.jobPostings) ? [...first.jobPostings] : [];
         // Workday reports the total on the first page only.
-        const total = Math.min(Number(first?.total) || 0, MAX_JOBS);
+        // Without filters only as many jobs as can be saved are read.
+        const total = Math.min(Number(first?.total) || 0, MAX_JOBS, limit);
         const offsets = [];
         for (let offset = PAGE; offset < total; offset += PAGE) offsets.push(offset);
-        // A few pages at a time keeps large sites fast without hammering them.
-        for (let i = 0; i < offsets.length; i += 4) {
-            const pages = await Promise.all(offsets.slice(i, i + 4).map(page));
+        // Two pages at a time: Workday answers 429 to faster clients.
+        for (let i = 0; i < offsets.length; i += 2) {
+            const pages = await Promise.all(offsets.slice(i, i + 2).map(page));
             for (const body of pages) postings.push(...(Array.isArray(body?.jobPostings) ? body.jobPostings : []));
         }
         return { total: first?.total ?? postings.length, jobPostings: postings };

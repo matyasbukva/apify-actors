@@ -22,8 +22,22 @@ export const personio = {
         return base ? `${base}/${encodeURIComponent(slug)}` : `https://${encodeURIComponent(slug)}.jobs.personio.de`;
     },
 
-    listUrl(slug, base) {
-        return `${this.host(slug, base)}/xml?language=en`;
+    listUrl(slug, base, language = 'en') {
+        return `${this.host(slug, base)}/xml${language ? `?language=${language}` : ''}`;
+    },
+
+    /**
+     * English first. Some companies publish their texts only in their own language: then the
+     * English feed lists the jobs without descriptions, and the default feed is used instead.
+     */
+    async load(slug, http, base) {
+        const english = await http.getText(this.listUrl(slug, base));
+        if (english === null) return null;
+        const jobs = this.parse(english, slug);
+        if (!jobs || jobs.length === 0 || jobs.some((item) => item.descriptionText)) return english;
+        const native = await http.getText(this.listUrl(slug, base, null));
+        const nativeJobs = native === null ? null : this.parse(native, slug);
+        return nativeJobs && nativeJobs.some((item) => item.descriptionText) ? native : english;
     },
 
     /** Parse the XML text. Returns null when the answer is not a Personio feed. */
@@ -50,7 +64,9 @@ export const personio = {
                     .toArray()
                     .map((office) => $(office).text());
                 const office = text(el, 'office');
-                const url = `https://${slug}.jobs.personio.de/job/${id}?language=en`;
+                const url = `https://${slug}.jobs.personio.de/job/${id}`;
+                const salary = $(el).children('salaryInformation').first();
+                const pay = (tag) => clean(salary.children(tag).first().text());
                 return job({
                     id: `personio:${slug}:${id}`,
                     source: 'personio',
@@ -65,9 +81,13 @@ export const personio = {
                         .filter(Boolean)
                         .join(', ')
                         .replace(/-/g, ' '),
+                    salaryMin: pay('min'),
+                    salaryMax: pay('max'),
+                    salaryCurrency: pay('currencyCode'),
+                    salaryInterval: pay('type'),
                     postedAt: text(el, 'createdAt'),
                     url,
-                    applyUrl: `${url}#apply`,
+                    applyUrl: text(el, 'applyUrl') ?? url,
                     descriptionText: htmlToText(html),
                     descriptionHtml: html,
                 });

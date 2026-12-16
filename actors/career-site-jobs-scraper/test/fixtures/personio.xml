@@ -25,6 +25,14 @@
     <schedule>full-time</schedule>
     <yearsOfExperience>2-5</yearsOfExperience>
     <createdAt>2026-12-05T08:00:00+00:00</createdAt>
+    <salaryInformation>
+      <min>55000.00</min>
+      <max>70000.00</max>
+      <currencySymbol>€</currencySymbol>
+      <currencyCode>EUR</currencyCode>
+      <type>yearly</type>
+    </salaryInformation>
+    <applyUrl>https://acme.jobs.personio.de/job/1500100</applyUrl>
   </position>
   <position>
     <id>1500101</id>

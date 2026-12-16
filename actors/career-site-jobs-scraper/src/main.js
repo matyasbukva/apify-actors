@@ -56,9 +56,9 @@ let stopReason = null;
  * One HTTP request with retries. Returns null for 404 (the board does not exist),
  * retries on network errors, 429 and 5xx.
  */
-async function request(url, { method = 'GET', body, accept = 'application/json', as = 'json' } = {}, attempts = 3) {
+async function request(url, { method = 'GET', body, accept = 'application/json', as = 'json', notFound = [] } = {}, attempts = 5) {
     for (let attempt = 1; ; attempt += 1) {
-        const wait = RETRY_BASE_MS * 2 ** (attempt - 1);
+        let wait = RETRY_BASE_MS * 2 ** (attempt - 1);
         let response;
         try {
             response = await fetch(url, {
@@ -76,7 +76,7 @@ async function request(url, { method = 'GET', body, accept = 'application/json',
             await sleep(wait);
             continue;
         }
-        if (response.status === 404 || response.status === 410) return null;
+        if (response.status === 404 || response.status === 410 || notFound.includes(response.status)) return null;
         if (response.ok) {
             try {
                 return as === 'text' ? await response.text() : await response.json();
@@ -85,6 +85,10 @@ async function request(url, { method = 'GET', body, accept = 'application/json',
             }
         }
         if ((response.status === 429 || response.status >= 500) && attempt < attempts) {
+            // Rate limits: wait at least what the server asks for, and longer than for errors.
+            const asked = Number(response.headers.get('retry-after'));
+            if (response.status === 429) wait = Math.max(wait * 2, Number.isFinite(asked) ? Math.min(asked, 30) * 1000 : 0);
+            await response.body?.cancel().catch(() => {});
             await sleep(wait);
             continue;
         }
@@ -95,7 +99,7 @@ async function request(url, { method = 'GET', body, accept = 'application/json',
 const http = {
     getJson: (url) => request(url),
     getText: (url) => request(url, { accept: 'application/xml, text/xml, */*', as: 'text' }),
-    postJson: (url, body) => request(url, { method: 'POST', body }),
+    postJson: (url, body, options = {}) => request(url, { method: 'POST', body, ...options }),
 };
 
 // Fields that can name a person (a recruiter, a hiring manager). Never stored, not even in samples.
@@ -127,10 +131,13 @@ async function storeSample(name, body) {
     await Actor.setValue(key, sample, typeof sample === 'string' ? { contentType: 'text/xml; charset=utf-8' } : undefined);
 }
 
+// Without filters there is no point reading more jobs of a company than can be saved.
+const perCompanyLimit = keep.keepsAll ? Math.min(maxItemsPerCompany > 0 ? maxItemsPerCompany : Infinity, maxItems) : Infinity;
+
 async function loadFrom(system, slug) {
     const base = baseFor(system);
     let body;
-    if (system.load) body = await system.load(slug, http, base);
+    if (system.load) body = await system.load(slug, http, base, { limit: perCompanyLimit });
     else if (system.format === 'xml') body = await http.getText(system.listUrl(slug, base));
     else body = await http.getJson(system.listUrl(slug, base));
     if (body === null) return null;
@@ -138,7 +145,8 @@ async function loadFrom(system, slug) {
     // A parser returns null when the answer is not a job board at all (for example an HTML page).
     if (jobs === null) return null;
     await storeSample(`${system.id}-${slug}`, body);
-    return { system, slug, jobs };
+    const total = typeof body === 'string' ? jobs.length : Number(body?.total ?? body?.totalFound) || jobs.length;
+    return { system, slug, jobs, total: Math.max(total, jobs.length) };
 }
 
 /**
@@ -255,7 +263,7 @@ async function handle(target) {
     const count = await withLock(() => save(jobs));
     if (count > 0) companiesWithJobs += 1;
     log.info(
-        `${target.input} (${result.system.label}): ${result.jobs.length} open jobs, ${jobs.length} matched, ${count} saved.`,
+        `${target.input} (${result.system.label}): ${result.total} open jobs, ${jobs.length} matched, ${count} saved.`,
     );
 }
 

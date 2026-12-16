@@ -61,6 +61,8 @@ before(async () => {
             });
             return undefined;
         }
+        // Workday answers an unknown tenant or site with 422.
+        if (req.method === 'POST' && pathname.startsWith('/workday/')) return res.writeHead(422).end('{}');
         const body = routes.get(pathname);
         if (!body) return res.writeHead(404, { 'content-type': 'application/json' }).end('{"ok":false}');
         return res.writeHead(200, { 'content-type': 'application/json' }).end(body);
@@ -238,13 +240,14 @@ test('collects jobs from the five newer systems, with per-job details where need
 test('does not fetch descriptions when they are switched off, and reports an unknown Personio name', async () => {
     workdayBodies.length = 0;
     const { items, log } = await runActor({
-        companies: ['https://acme.wd5.myworkdayjobs.com/AcmeCareers', 'personio:nobody'],
+        companies: ['https://acme.wd5.myworkdayjobs.com/AcmeCareers', 'personio:nobody', 'https://nobody.wd1.myworkdayjobs.com/Jobs'],
         includeDescription: false,
     });
     assert.equal(items.length, 3);
     assert.ok(items.every((item) => item.descriptionText === null));
     assert.doesNotMatch(log, /could not be loaded/);
     assert.match(log, /No job board found for "personio:nobody"/);
+    assert.match(log, /No job board found for "https:\/\/nobody\.wd1/);
 });
 
 test('fetches details only for jobs that will be saved', async () => {
