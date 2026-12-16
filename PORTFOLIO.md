@@ -16,8 +16,8 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 
 **Waiting on the owner:**
 
-- [ ] Publish `career-site-jobs-scraper` and set its price, once Claude has finished the
-      pre-publish list and given him the exact values.
+- [ ] Publish `career-site-jobs-scraper` with the values in
+      `actors/career-site-jobs-scraper/PUBLISHING.md` (given to him on 16 December 2026).
 
 **Later:**
 
@@ -45,7 +45,7 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
 
 | Actor | Status | Since | Price per 1,000 | Cost per 1,000 | Guardrail | Last checked | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `career-site-jobs-scraper` | private | 2026-12-16 | not set (propose 3 USD) | under 0.05 USD (estimate) | B | 2026-12-16 | Greenhouse, Lever, Ashby. Live run: 27 jobs from 9 boards in 5 s. See pre-publish list below. |
+| `career-site-jobs-scraper` | private | 2026-12-16 | not set (proposed 2 USD) | under 0.01 USD (estimate) | B | 2026-12-16 | Greenhouse, Lever, Ashby. Ready to publish. 29 tests, live smoke run on every deploy. |
 
 ### Pre-publish list for `career-site-jobs-scraper`
 
@@ -59,17 +59,18 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
       `isRemote`, which is true for hybrid jobs, and "Anywhere in ..." counts as remote.
 - [x] Second live run (build 0.1.2) confirmed the remote fix and that an unknown Ashby board is
       reported as not found.
-- [ ] Two more boards per system so each has five.
-- [ ] Bare company names are tried on the three systems one after another. In the second run
-      this took 17 s for one company because one system answered slowly. Try the systems in
-      parallel and keep the first, in order, that has jobs.
-- [ ] Fixtures in `test/fixtures/` are still hand-written from the documented formats. Add
-      captured responses for at least one board per system.
+- [x] Live boards with jobs: Greenhouse 6 (stripe, airbnb, greenhouse, figma, cloudflare, gitlab),
+      Ashby 6 (ashby, openai, linear, ramp, perplexity, notion), Lever 2 (leverdemo, palantir).
+      Lever and Ashby answer some unknown names with an empty list instead of 404; the Actor
+      then reports "0 open jobs".
+- [x] Bare company names are now looked up on all three systems at once (1.7 s instead of 17 s).
+- [x] Ten captured live responses are in `test/fixtures/captured/` with their own tests. CI
+      refreshes the samples on the branch `samples/career-site-jobs-scraper` at every deploy.
+- [x] Cost: a run that fetched about 3,700 jobs from 20 companies cost 0.0016 USD in total.
+- [x] Price proposed to the owner: 2 USD per 1,000 jobs. See `PUBLISHING.md` in the Actor's
+      directory for all publishing values and the reasoning.
+- [ ] Find three more live Lever boards and add them to `smoke/input.json`.
 - [ ] Check whether Greenhouse boards hosted in the EU need a different API host.
-- [ ] Measure platform cost per 1,000 saved jobs with a full run of a large board. The first run
-      fetched 2,414 jobs and saved 27 for 0.0005 USD in total, so cost is far below the price.
-- [ ] Propose the price to the owner. Comparable Actors charge 1.50 to 7 USD per 1,000; the
-      plan is 3 USD per 1,000 jobs on the default dataset item event.
 - [ ] Owner publishes and sets the price in Apify Console.
 
 Ideas for later versions, in order of likely value: more career systems (Workable,
@@ -85,6 +86,9 @@ SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated 
 
 Newest first. One line each: date, decision, who decided, why.
 
+- **2026-12-16** `career-site-jobs-scraper` is ready to publish: parallel name detection,
+  captured live fixtures, icon, publishing values. Price proposal lowered from 3 to 2 USD
+  after comparing with the closest Actors.
 - **2026-12-16** `career-site-jobs-scraper` deployed as a private Actor and run live for the first
   time. CI now smoke-tests every deploy on Apify. Remote flag corrected from live data.
 - **2026-12-16** Owner set the `APIFY_TOKEN` secret himself. Claude does not handle tokens.
