@@ -74,7 +74,11 @@ async function runActor(input, env = {}) {
             .filter((name) => /^\d+\.json$/.test(name))
             .sort();
         const items = await Promise.all(files.map(async (name) => JSON.parse(await readFile(join(datasetDir, name), 'utf8'))));
-        return { items, log: stdout + stderr };
+        const kvDir = join(storageDir, 'key_value_stores', 'default');
+        const records = (await readdir(kvDir).catch(() => [])).filter((name) => name.startsWith('RAW-') && !name.includes('__metadata__')).sort();
+        const raw = {};
+        for (const name of records) raw[name] = JSON.parse(await readFile(join(kvDir, name), 'utf8'));
+        return { items, log: stdout + stderr, raw };
     } finally {
         await rm(storageDir, { recursive: true, force: true });
     }
@@ -99,6 +103,17 @@ test('detects the system for a bare company name', async () => {
     assert.equal(items.length, 2);
     assert.ok(items.every((item) => item.source === 'ashby' && item.company === 'solo'));
     assert.match(log, /solo \(Ashby\)/);
+});
+
+test('stores trimmed raw samples only when asked', async () => {
+    const plain = await runActor({ companies: ['lever:acme'] });
+    assert.deepEqual(Object.keys(plain.raw), []);
+
+    const debug = await runActor({ companies: ['lever:acme', 'ashby:acme'], debugRawSamples: true });
+    assert.deepEqual(Object.keys(debug.raw), ['RAW-ashby-acme', 'RAW-lever-acme']);
+    assert.equal(debug.raw['RAW-lever-acme'].length, 2);
+    assert.equal(debug.raw['RAW-ashby-acme'].jobs.length, 2);
+    assert.equal(debug.items.length, 4);
 });
 
 test('applies filters and output options before saving', async () => {

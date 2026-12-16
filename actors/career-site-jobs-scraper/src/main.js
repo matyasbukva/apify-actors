@@ -3,6 +3,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
 import { Actor, log } from 'apify';
 
 import { createFilter } from './filter.js';
+import { redactEmails } from './normalize.js';
 import { resolveCompanies, SYSTEMS } from './resolve.js';
 
 // Synthetic pay-per-event event that Apify charges for every item pushed to the
@@ -27,6 +28,8 @@ const {
     maxItems = 1000,
     maxItemsPerCompany = 0,
     maxConcurrency = 5,
+    // Undocumented, for maintenance: stores a trimmed raw response per board in the key-value store.
+    debugRawSamples = false,
 } = input;
 
 const { targets, errors } = resolveCompanies(companies);
@@ -80,21 +83,40 @@ async function fetchJson(url, attempts = 3) {
     }
 }
 
+/** Keep the first two jobs of a raw response, with email addresses removed. */
+function trimSample(body) {
+    let sample = body;
+    if (Array.isArray(body)) sample = body.slice(0, 2);
+    else if (Array.isArray(body?.jobs)) sample = { ...body, jobs: body.jobs.slice(0, 2) };
+    return JSON.parse(redactEmails(JSON.stringify(sample)));
+}
+
+async function loadFrom(system, slug) {
+    const body = await fetchJson(system.listUrl(slug, baseFor(system)));
+    if (body === null) return null;
+    if (debugRawSamples) {
+        const key = `RAW-${system.id}-${slug}`.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 200);
+        await Actor.setValue(key, trimSample(body));
+    }
+    return { system, jobs: system.parse(body, slug) };
+}
+
 /**
- * Load every open job of one company. A bare company name is tried on each
- * system in turn; the first board that has jobs wins.
+ * Load every open job of one company. A bare company name is looked up on all
+ * systems at once; the first one, in order, that has jobs wins.
  */
 async function loadCompany(target) {
-    const candidates = target.system ? [target.system] : SYSTEMS;
-    let emptyBoard = null;
-    for (const system of candidates) {
-        const body = await fetchJson(system.listUrl(target.slug, baseFor(system)));
-        if (body === null) continue;
-        const jobs = system.parse(body, target.slug);
-        if (jobs.length > 0) return { system, jobs };
-        emptyBoard ??= { system, jobs };
-    }
-    return emptyBoard;
+    if (target.system) return loadFrom(target.system, target.slug);
+
+    const settled = await Promise.allSettled(SYSTEMS.map((system) => loadFrom(system, target.slug)));
+    const found = settled.filter((entry) => entry.status === 'fulfilled' && entry.value).map((entry) => entry.value);
+    const withJobs = found.find((result) => result.jobs.length > 0);
+    if (withJobs) return withJobs;
+
+    // Nothing with jobs: if a system could not be reached, "not found" would be a guess.
+    const failure = settled.find((entry) => entry.status === 'rejected');
+    if (failure) throw failure.reason;
+    return found[0] ?? null;
 }
 
 // Saving is serialized so that parallel companies can overshoot neither

@@ -117,3 +117,29 @@ jobs:
               run: |
                   apify call --silent --input-file=smoke/input.json --timeout=300 --output-dataset > "$RUNNER_TEMP/smoke.json"
                   node "$GITHUB_WORKSPACE/scripts/smoke-report.mjs" "$RUNNER_TEMP/smoke.json"
+            # When the smoke input asks for raw samples, the Actor stores them (trimmed, emails
+            # removed) in the run's key-value store. Fetch them so they can become test fixtures.
+            - name: Collect raw samples from the smoke run
+              if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
+              env:
+                  APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+                  ACTOR: ${{ matrix.actor }}
+              run: |
+                  api=https://api.apify.com/v2
+                  auth="Authorization: Bearer $APIFY_TOKEN"
+                  user=$(curl -fsS -H "$auth" "$api/users/me" | jq -r '.data.username')
+                  store="$api/acts/$user~$ACTOR/runs/last/key-value-store"
+                  mkdir -p "$RUNNER_TEMP/raw"
+                  curl -fsS -H "$auth" "$store/keys?limit=1000" | jq -r '.data.items[].key | select(startswith("RAW-"))' > "$RUNNER_TEMP/keys.txt"
+                  while read -r key; do
+                    curl -fsS -H "$auth" "$store/records/$key" -o "$RUNNER_TEMP/raw/$key.json"
+                  done < "$RUNNER_TEMP/keys.txt"
+                  echo "raw samples: $(wc -l < "$RUNNER_TEMP/keys.txt")"
+            - name: Upload raw samples
+              if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
+              uses: actions/upload-artifact@v4
+              with:
+                  name: raw-samples-${{ matrix.actor }}
+                  path: ${{ runner.temp }}/raw
+                  if-no-files-found: ignore
+                  retention-days: 7
