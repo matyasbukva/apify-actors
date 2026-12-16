@@ -9,7 +9,8 @@
         "ashby:openai",
         "ashby:linear",
         "notion",
-        "greenhouse:this-board-does-not-exist-xyz"
+        "greenhouse:this-board-does-not-exist-xyz",
+        "ashby:this-board-does-not-exist-xyz"
     ],
     "maxItemsPerCompany": 3,
     "includeDescription": true,

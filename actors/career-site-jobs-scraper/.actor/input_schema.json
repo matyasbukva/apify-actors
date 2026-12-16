@@ -62,6 +62,7 @@
             "type": "integer",
             "description": "The run stops after saving this many jobs in total. Use it to cap the cost of a run.",
             "default": 1000,
+            "prefill": 50,
             "minimum": 1
         },
         "maxItemsPerCompany": {

@@ -107,10 +107,12 @@ export function redactEmails(text) {
 export function job(fields) {
     const locations = uniqueStrings([fields.location, ...(fields.locations ?? [])]);
     const type = workplaceType(fields.workplaceType);
-    const remoteByText = locations.some((place) => /\bremote\b/i.test(place));
+    // "Anywhere in Ireland" is how some boards write a remote role.
+    const remoteByText = locations.some((place) => /\b(remote|anywhere)\b/i.test(place));
+    // An explicit workplace type wins: live Ashby data marks hybrid jobs as isRemote=true.
     let remote = null;
-    if (typeof fields.remote === 'boolean') remote = fields.remote;
-    else if (type) remote = type === 'remote';
+    if (type) remote = type === 'remote';
+    else if (typeof fields.remote === 'boolean') remote = fields.remote;
     else if (remoteByText) remote = true;
 
     return {

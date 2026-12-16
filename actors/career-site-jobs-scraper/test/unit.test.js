@@ -36,7 +36,10 @@ test('job() always returns the same keys and infers remote from the location', (
     assert.equal(item.remote, true);
     assert.equal(item.workplaceType, 'remote');
     assert.equal(item.applyUrl, null);
-    assert.equal(job({ id: 'a', source: 'x', company: 'y', location: 'Paris' }).remote, null);
+    assert.equal(job({ id: 'a', source: 'x', company: 'y', location: 'Paris' }).remote, null);    assert.equal(job({ id: 'a', source: 'x', company: 'y', location: 'Anywhere in Ireland' }).remote, true);
+    // Seen on live Ashby boards: isRemote is true while the workplace type is hybrid.
+    const hybrid = job({ id: 'a', source: 'x', company: 'y', location: 'San Francisco', remote: true, workplaceType: 'Hybrid' });
+    assert.deepEqual([hybrid.remote, hybrid.workplaceType], [false, 'hybrid']);
 });
 
 test('email addresses are removed from descriptions', () => {
