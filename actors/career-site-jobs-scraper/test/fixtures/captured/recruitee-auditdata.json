@@ -1,0 +1,821 @@
+{
+  "offers": [
+    {
+      "locations_question_required": true,
+      "careers_url": "https://auditdata.recruitee.com/o/technical-lead-net-3",
+      "category_code": "internet",
+      "position": 138,
+      "state_name": "Wielkopolskie",
+      "min_hours_per_week": null,
+      "hybrid": false,
+      "dynamic_fields": [],
+      "options_photo": "off",
+      "location_question_visible": true,
+      "slug": "technical-lead-net-3",
+      "close_at": null,
+      "experience_code": "experienced",
+      "mailbox_email": "[email removed]",
+      "country": "Poland",
+      "locations": [
+        {
+          "id": 234886,
+          "name": "Poland",
+          "state": "Wielkopolskie",
+          "country": "Poland",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Poland",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "30",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 234884,
+          "name": "Poland",
+          "state": "Małopolskie",
+          "country": "Poland",
+          "city": "Krakow",
+          "translations": {
+            "en": {
+              "name": "Poland",
+              "city": "Krakow",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "12",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 234887,
+          "name": "Poland",
+          "state": "Mazowieckie",
+          "country": "Poland",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Poland",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "14",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 234888,
+          "name": "Poland",
+          "state": "Śląskie",
+          "country": "Poland",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Poland",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "24",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 234889,
+          "name": "Poland",
+          "state": "Łódzkie",
+          "country": "Poland",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Poland",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "10",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 54695,
+          "name": "Poland Remote",
+          "state": "Dolnośląskie",
+          "country": "Poland",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Poland Remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "PL",
+          "postal_code": null,
+          "state_code": "02",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 58879,
+          "name": "Bulgaria remote",
+          "state": "Sofia",
+          "country": "Bulgaria",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Bulgaria remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "BG",
+          "postal_code": null,
+          "state_code": "23",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 184139,
+          "name": "Estonia remote",
+          "state": "Harjumaa",
+          "country": "Estonia",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Estonia remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "EE",
+          "postal_code": null,
+          "state_code": "37",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 176188,
+          "name": "EU remote",
+          "state": "Praha, Hlavní město",
+          "country": "Czechia",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "EU remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": "This is remote position. Candidate should be based in EU."
+            }
+          },
+          "country_code": "CZ",
+          "postal_code": null,
+          "state_code": "10",
+          "street": null,
+          "note": "This is remote position. Candidate should be based in EU."
+        },
+        {
+          "id": 184137,
+          "name": "Lithuania remote",
+          "state": "Vilniaus apskritis",
+          "country": "Lithuania",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Lithuania remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "LT",
+          "postal_code": null,
+          "state_code": "VL",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 184138,
+          "name": "Latvia remote",
+          "state": "Rīga",
+          "country": "Latvia",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Latvia remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "LV",
+          "postal_code": null,
+          "state_code": "RIX",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 58878,
+          "name": "Romania remote",
+          "state": "București",
+          "country": "Romania",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Romania remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "RO",
+          "postal_code": null,
+          "state_code": "B",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 58962,
+          "name": "Spain remote",
+          "state": "Andalucía",
+          "country": "Spain",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Spain remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "ES",
+          "postal_code": null,
+          "state_code": "AN",
+          "street": null,
+          "note": null
+        }
+      ],
+      "postal_code": null,
+      "translations": {
+        "en": {
+          "description": "<h4><span style=\"color:#1d3f43\">About the Role:&nbsp;</span></h4><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Auditdata builds enterprise software that hearing clinics run on: patient records, bookings, hearing tests and sales. Clinic chains and hospitals use it every day. You join the team that owns the Sales domain: quote, invoice, insurance claim and payment.</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">This role is for engineers who have grown beyond writing code alone — someone who makes the whole team better, not just the fastest committer. You’ll operate as a force multiplier: setting technical direction, growing your team’s capability, and building the stakeholder trust that lets your team move fast with confidence.&nbsp;</span></p><blockquote><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">Tech stack we use:</span></span></strong><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">&nbsp;C# / .NET 8.0, Azure Services (Azure SQL, AI Search, Service Bus, App Insights, Data Factory), Entity Framework Core, Docker, Kubernetes, MassTransit, React with TypeScript, plus growing use of Python for AI tooling and experimentation.</span></span></p></blockquote><h4><span style=\"color:#1d3f43\">What You Will Do:</span></h4><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Technical Direction</span></strong><span style=\"color:#1d3f43\">: Deciding where the architecture is going — and keeping the whole team pointed the same way.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">ADRs · coding standards · tech debt triage · architecture reviews · NFRs</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Team Capability</span></strong><span style=\"color:#1d3f43\">: Growing the skills, confidence, and autonomy of every person on the team.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">code review quality · pairing · knowledge sharing · onboarding · 1:1s</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li></ul><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Stakeholder Trust</span></strong><span style=\"color:#1d3f43\">: Building the credibility that gives your team the space to do the work well.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">estimation accuracy · sprint reviews · proactive escalation · transparency</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">In practice, this means:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Provide leadership to a scrum team of software and test engineers, acting as gatekeeper for the whole feature delivery.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Own architecture decisions for your domain — participate in discussions on technical best practices and help the team find the right solutions.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Design and develop web-based applications and components for a distributed, event-driven system across the full product portfolio (20+ microservices).&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Collaborate with technical and non-technical stakeholders throughout the product development process.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Work with other teams to synchronise releases — surfacing cross-team dependencies at planning, not mid-sprint.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Contribute to the product transformation strategy and work hands-on with the Azure cloud environment.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Treat NFRs and quality bar as part of the design, not an afterthought — own outcomes end-to-end, not just your slice.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Make the team better at AI: mentor engineers and share the instructions, checks and small tools that work.</span></p></li></ul><h4><span style=\"color:#1d3f43\">What You Will Bring:&nbsp;</span></h4><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Technical skills and experience:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Career progression from Software Engineer to a Lead-level position&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">2+ years of experience as a Tech Lead building complex solutions, ideally SaaS&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">5+ years of experience with C# and .NET Core&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Hands-on experience building microservices architecture using cloud services (Azure/AWS/GCP) and REST-based APIs&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Experience with Azure SQL or another SQL database, and Entity Framework Core&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong knowledge of architecture &amp; design and SOLID principles&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong knowledge of Clean Architecture&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Understanding of DevOps concepts</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">B2–C1+ level of spoken and written English.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">B.Sc.+ degree in Computer Science or a related field&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Leadership and ways of working:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You own outcomes end-to-end — you act without being asked, and you feel it when something goes wrong, not just when you’re told.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong leadership and decision-making skills, including experience leading a team in a remote setup.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You ask “why does this matter?” before “what does the ticket say?” — product thinking over feature-factory execution.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Problem-solving: comfortable finding a path through complex, ambiguous issues.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You are always focused on updating your own and your team's knowledge with the latest technologies and tools.</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Nice-to-haves:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Knowledge or experience with the MassTransit framework&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Python for AI tooling, evaluations and prototypes.</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Features built on LLM APIs: prompting, tool use, and measuring the quality of the results.</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Experience in regulated domains (medical devices, healthcare, finance) or with sensitive personal data.</span></p></li></ul><h4 style=\"text-align:start;\"><span style=\"color:#1d3f43\">What’s in It for You:</span></h4><ul><li><p><span style=\"color:#1D3F43\">Remote-first, async-friendly culture</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">High engineering and product standards</span></p></li><li><p><span style=\"color:#1D3F43\">A team that values depth over hype: production quality over flashy prototypes</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">A culture that values personal growth as much as business outcomes</span></p></li><li><p><span style=\"color:#1D3F43\">Long-term engagement in a stable, growing SaaS company&nbsp;</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">Flexible environment with a flat organizational structure</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">A global, diverse, and highly skilled team across Denmark, Ukraine, UK, Poland, Canada, Australia, USA, and more.&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW223518266 BCX8\" style=\"text-align:start;min-height: 1.7em;\"></p><p class=\"Paragraph SCXW223518266 BCX8\" style=\"text-align:start;\"><span style=\"color:#1d3f43\">Don't tick every box? Apply anyway.</span></p><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">We look forward to your application! </span><em><span style=\"color:#1d3f43\">(</span></em><strong><em><span style=\"color:#1d3f43\">please submit your CV in English</span></em></strong><em><span style=\"color:#1d3f43\">)</span></em></p><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\"><br>Auditdata is an equal opportunity employer that is committed to create diverse work environment free of discrimination and harassment. We make recruiting decisions based on your experience and skills.</span></em></p>",
+          "title": "Technical Lead (.Net)",
+          "highlight": null,
+          "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2819061/normal_sharing_wct5mmrbvn4t.png",
+          "requirements": null,
+          "sharing_title": "Technical Lead (.Net)",
+          "sharing_description": "This role is for engineers who have grown beyond writing code alone — someone who makes the whole team better, not just the fastest committer.",
+          "locations_question": "What is your preferred work location?"
+        }
+      },
+      "highlight": null,
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "created_at": "2026-11-06 14:51:24 UTC",
+      "location": "Remote job",
+      "options_title": "off",
+      "options_phone": "required",
+      "cover_image": null,
+      "min_hours": null,
+      "options_salutation": "off",
+      "country_code": "PL",
+      "options_cover_letter": "required",
+      "title": "Technical Lead (.Net)",
+      "guid": "7m95d",
+      "requirements": null,
+      "updated_at": "2026-11-10 15:35:48 UTC",
+      "employment_type_code": "fulltime_permanent",
+      "published_at": "2026-11-10 15:35:48 UTC",
+      "description": "<h4><span style=\"color:#1d3f43\">About the Role:&nbsp;</span></h4><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Auditdata builds enterprise software that hearing clinics run on: patient records, bookings, hearing tests and sales. Clinic chains and hospitals use it every day. You join the team that owns the Sales domain: quote, invoice, insurance claim and payment.</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">This role is for engineers who have grown beyond writing code alone — someone who makes the whole team better, not just the fastest committer. You’ll operate as a force multiplier: setting technical direction, growing your team’s capability, and building the stakeholder trust that lets your team move fast with confidence.&nbsp;</span></p><blockquote><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">Tech stack we use:</span></span></strong><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">&nbsp;C# / .NET 8.0, Azure Services (Azure SQL, AI Search, Service Bus, App Insights, Data Factory), Entity Framework Core, Docker, Kubernetes, MassTransit, React with TypeScript, plus growing use of Python for AI tooling and experimentation.</span></span></p></blockquote><h4><span style=\"color:#1d3f43\">What You Will Do:</span></h4><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Technical Direction</span></strong><span style=\"color:#1d3f43\">: Deciding where the architecture is going — and keeping the whole team pointed the same way.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">ADRs · coding standards · tech debt triage · architecture reviews · NFRs</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Team Capability</span></strong><span style=\"color:#1d3f43\">: Growing the skills, confidence, and autonomy of every person on the team.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">code review quality · pairing · knowledge sharing · onboarding · 1:1s</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li></ul><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Stakeholder Trust</span></strong><span style=\"color:#1d3f43\">: Building the credibility that gives your team the space to do the work well.&nbsp;</span></p><p class=\"Paragraph SCXW242003246 BCX8\"><em><span style=\"color:#1d3f43\">estimation accuracy · sprint reviews · proactive escalation · transparency</span></em><span style=\"color:#1d3f43\">&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">In practice, this means:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Provide leadership to a scrum team of software and test engineers, acting as gatekeeper for the whole feature delivery.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Own architecture decisions for your domain — participate in discussions on technical best practices and help the team find the right solutions.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Design and develop web-based applications and components for a distributed, event-driven system across the full product portfolio (20+ microservices).&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Collaborate with technical and non-technical stakeholders throughout the product development process.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Work with other teams to synchronise releases — surfacing cross-team dependencies at planning, not mid-sprint.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Contribute to the product transformation strategy and work hands-on with the Azure cloud environment.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Treat NFRs and quality bar as part of the design, not an afterthought — own outcomes end-to-end, not just your slice.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Make the team better at AI: mentor engineers and share the instructions, checks and small tools that work.</span></p></li></ul><h4><span style=\"color:#1d3f43\">What You Will Bring:&nbsp;</span></h4><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Technical skills and experience:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Career progression from Software Engineer to a Lead-level position&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">2+ years of experience as a Tech Lead building complex solutions, ideally SaaS&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">5+ years of experience with C# and .NET Core&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Hands-on experience building microservices architecture using cloud services (Azure/AWS/GCP) and REST-based APIs&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Experience with Azure SQL or another SQL database, and Entity Framework Core&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong knowledge of architecture &amp; design and SOLID principles&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong knowledge of Clean Architecture&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Understanding of DevOps concepts</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">B2–C1+ level of spoken and written English.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">B.Sc.+ degree in Computer Science or a related field&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Leadership and ways of working:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You own outcomes end-to-end — you act without being asked, and you feel it when something goes wrong, not just when you’re told.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Strong leadership and decision-making skills, including experience leading a team in a remote setup.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You ask “why does this matter?” before “what does the ticket say?” — product thinking over feature-factory execution.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Problem-solving: comfortable finding a path through complex, ambiguous issues.&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">You are always focused on updating your own and your team's knowledge with the latest technologies and tools.</span></p></li></ul><p class=\"Paragraph SCXW242003246 BCX8\"><strong><span style=\"color:#1d3f43\">Nice-to-haves:</span></strong><span style=\"color:#1d3f43\">&nbsp;</span></p><ul><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Knowledge or experience with the MassTransit framework&nbsp;</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Python for AI tooling, evaluations and prototypes.</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Features built on LLM APIs: prompting, tool use, and measuring the quality of the results.</span></p></li><li><p class=\"Paragraph SCXW242003246 BCX8\"><span style=\"color:#1d3f43\">Experience in regulated domains (medical devices, healthcare, finance) or with sensitive personal data.</span></p></li></ul><h4 style=\"text-align:start;\"><span style=\"color:#1d3f43\">What’s in It for You:</span></h4><ul><li><p><span style=\"color:#1D3F43\">Remote-first, async-friendly culture</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">High engineering and product standards</span></p></li><li><p><span style=\"color:#1D3F43\">A team that values depth over hype: production quality over flashy prototypes</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">A culture that values personal growth as much as business outcomes</span></p></li><li><p><span style=\"color:#1D3F43\">Long-term engagement in a stable, growing SaaS company&nbsp;</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">Flexible environment with a flat organizational structure</span></p></li><li><p class=\"Paragraph SCXW259539486 BCX0\"><span style=\"color:#1D3F43\">A global, diverse, and highly skilled team across Denmark, Ukraine, UK, Poland, Canada, Australia, USA, and more.&nbsp;</span></p></li></ul><p class=\"Paragraph SCXW223518266 BCX8\" style=\"text-align:start;min-height: 1.7em;\"></p><p class=\"Paragraph SCXW223518266 BCX8\" style=\"text-align:start;\"><span style=\"color:#1d3f43\">Don't tick every box? Apply anyway.</span></p><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">We look forward to your application! </span><em><span style=\"color:#1d3f43\">(</span></em><strong><em><span style=\"color:#1d3f43\">please submit your CV in English</span></em></strong><em><span style=\"color:#1d3f43\">)</span></em></p><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\"><br>Auditdata is an equal opportunity employer that is committed to create diverse work environment free of discrimination and harassment. We make recruiting decisions based on your experience and skills.</span></em></p>",
+      "sharing_description": "This role is for engineers who have grown beyond writing code alone — someone who makes the whole team better, not just the fastest committer.",
+      "locations_question": "What is your preferred work location?",
+      "department": "R&D",
+      "max_hours": null,
+      "open_questions": [
+        {
+          "id": 2207734,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Where are you located?",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "Where are you located?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 2207735,
+          "position": 2,
+          "options": {},
+          "required": true,
+          "body": "What are your monthly gross salary expectations for this position? Please type your salary ask in EURO",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "What are your monthly gross salary expectations for this position? Please type your salary ask in EURO"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "remote": true,
+      "tags": [],
+      "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2819061/normal_sharing_wct5mmrbvn4t.png",
+      "max_hours_per_week": null,
+      "options_cv": "required",
+      "on_site": false,
+      "careers_apply_url": "https://auditdata.recruitee.com/o/technical-lead-net-3/c/new",
+      "id": 2819061,
+      "company_name": "Auditdata",
+      "locations_question_type": "multiple_choice",
+      "education_code": "bachelor_degree",
+      "status": "published",
+      "state_code": "30",
+      "sharing_title": "Technical Lead (.Net)",
+      "city": "remote"
+    },
+    {
+      "locations_question_required": true,
+      "careers_url": "https://auditdata.recruitee.com/o/chief-product-technology-officer",
+      "category_code": "information_technology",
+      "position": 136,
+      "state_name": "Sjælland",
+      "min_hours_per_week": null,
+      "hybrid": true,
+      "dynamic_fields": [],
+      "options_photo": "off",
+      "location_question_visible": true,
+      "slug": "chief-product-technology-officer",
+      "close_at": null,
+      "experience_code": "senior_executive",
+      "mailbox_email": "[email removed]",
+      "country": "Denmark",
+      "locations": [
+        {
+          "id": 54702,
+          "name": "Copenhagen hybrid",
+          "state": "Sjælland",
+          "country": "Denmark",
+          "city": "Copenhagen",
+          "translations": {
+            "en": {
+              "name": "Copenhagen hybrid",
+              "city": "Copenhagen",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "DK",
+          "postal_code": null,
+          "state_code": "85",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 293698,
+          "name": "London, UK",
+          "state": "Greater London",
+          "country": "United Kingdom",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "London, UK",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "GB",
+          "postal_code": null,
+          "state_code": "LND",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 170356,
+          "name": "UK remote",
+          "state": "England",
+          "country": "United Kingdom",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "UK remote",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "GB",
+          "postal_code": null,
+          "state_code": "ENG",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 275922,
+          "name": "UK remote",
+          "state": "Bristol, City of",
+          "country": "United Kingdom",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "UK remote",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "GB",
+          "postal_code": null,
+          "state_code": "BST",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 275916,
+          "name": "Switzerland remote",
+          "state": "Basel-Landschaft",
+          "country": "Switzerland",
+          "city": "Basel",
+          "translations": {
+            "en": {
+              "name": "Switzerland remote",
+              "city": "Basel",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "CH",
+          "postal_code": null,
+          "state_code": "BL",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 275917,
+          "name": "Switzerland remote",
+          "state": "Zürich",
+          "country": "Switzerland",
+          "city": "Zurich",
+          "translations": {
+            "en": {
+              "name": "Switzerland remote",
+              "city": "Zurich",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "CH",
+          "postal_code": null,
+          "state_code": "ZH",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 303943,
+          "name": "Benelux remote",
+          "state": "Luxembourg",
+          "country": "Luxembourg",
+          "city": "Luxembourg remote",
+          "translations": {
+            "en": {
+              "name": "Benelux remote",
+              "city": "Luxembourg remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "LU",
+          "postal_code": null,
+          "state_code": "LU",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 307352,
+          "name": "Benelux remote",
+          "state": "Brussels",
+          "country": "Belgium",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Benelux remote",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "BE",
+          "postal_code": null,
+          "state_code": "BRU",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 275918,
+          "name": "Netherlands (amsterdam)",
+          "state": "Noord-Holland",
+          "country": "Netherlands",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Netherlands (amsterdam)",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "NL",
+          "postal_code": null,
+          "state_code": "NH",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 115915,
+          "name": "Netherlands",
+          "state": "Noord-Brabant",
+          "country": "Netherlands",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Netherlands",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "NL",
+          "postal_code": null,
+          "state_code": "NB",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 275919,
+          "name": "Netherlands remote",
+          "state": "Zuid-Holland",
+          "country": "Netherlands",
+          "city": "remote",
+          "translations": {
+            "en": {
+              "name": "Netherlands remote",
+              "city": "remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "NL",
+          "postal_code": null,
+          "state_code": "ZH",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 202087,
+          "name": "Sweden",
+          "state": "Skåne län",
+          "country": "Sweden",
+          "city": "Copenhagen, hybrid",
+          "translations": {
+            "en": {
+              "name": "Sweden",
+              "city": "Copenhagen, hybrid",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "SE",
+          "postal_code": null,
+          "state_code": "M",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 184137,
+          "name": "Lithuania remote",
+          "state": "Vilniaus apskritis",
+          "country": "Lithuania",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Lithuania remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "LT",
+          "postal_code": null,
+          "state_code": "VL",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 184139,
+          "name": "Estonia remote",
+          "state": "Harjumaa",
+          "country": "Estonia",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Estonia remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "EE",
+          "postal_code": null,
+          "state_code": "37",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 273539,
+          "name": "Austria",
+          "state": "Wien",
+          "country": "Austria",
+          "city": "Vienna",
+          "translations": {
+            "en": {
+              "name": "Austria",
+              "city": "Vienna",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "AT",
+          "postal_code": null,
+          "state_code": "9",
+          "street": null,
+          "note": null
+        },
+        {
+          "id": 307423,
+          "name": "Norway remote",
+          "state": "Oslo",
+          "country": "Norway",
+          "city": "Remote",
+          "translations": {
+            "en": {
+              "name": "Norway remote",
+              "city": "Remote",
+              "postal_code": null,
+              "street": null,
+              "note": null
+            }
+          },
+          "country_code": "NO",
+          "postal_code": null,
+          "state_code": "03",
+          "street": null,
+          "note": null
+        }
+      ],
+      "postal_code": null,
+      "translations": {
+        "en": {
+          "description": "<blockquote><p style=\"text-align:center;\"><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">We're now looking for a </span></span><strong><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">Chief Product &amp; Technology Officer </span></span></strong><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">to lead our next chapter.</span></span></p></blockquote><p style=\"text-align:center;\"><span style=\"color:#1d3f43\">One accountable leader for what we build, why we build it and how we release it.</span></p><h3><span style=\"color:#1d3f43\">The Role:</span></h3><p><span style=\"color:#1d3f43\">The role translates the company’s growth ambition into an AI-first portfolio built on a scalable, secure and coherent platform, and ensures that it reaches customers predictably and at a high quality bar. The CPTO is both the architect of the portfolio and its foremost ambassador, internally and externally. </span></p><p><span style=\"color:#1D3F43\">You'll own product strategy, technology, architecture and release cadence across our full product portfolio, leading an international product and R&amp;D organization globally.</span></p><p><span style=\"color:#1d3f43\">Reports to Chief Executive Officer; member of the Executive Management Team.</span></p><p><span style=\"color:#1d3f43\">Direct reporst - VP of Technology Engineering; VP Product Management.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#1d3f43\">📍 Copenhagen HQ preferred · international role, approx. 40–50 travel days a year.<br></span></p><h3><span style=\"color:#1d3f43\">What You'll Drive:</span></h3><ul><li><p><span style=\"color:#1d3f43\">Scale Retail platform solution for global enterprise customers and lead our entry into new markets.</span></p></li><li><p><span style=\"color:#1d3f43\">Set the direction for our next-generation platform.</span></p></li><li><p><span style=\"color:#1d3f43\">Take AI from roadmap to recurring revenue, built into the core platform and delivered responsibly.</span></p></li><li><p><span style=\"color:#1d3f43\">Bring several legacy systems together into one coherent, secure cloud platform.</span></p></li><li><p><span style=\"color:#1d3f43\">Build a predictable release rhythm and a data-driven, AI-first engineering culture.</span></p></li><li><p><span style=\"color:#1d3f43\">Shape build, partner or buy decisions and lead product and technical due diligence.</span></p></li></ul><h4><em><span style=\"color:#1d3f43\">Strategic Priorities:</span></em></h4><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">Three agendas connect directly to growth along two vectors: winning more clinics and customers (points of sale) and expanding what each customer uses and pays for (product depth and ASP). Platform consolidation underpins all three.</span></p><ol><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">Retail Practice Management Solutions:</span></strong><span style=\"color:#1d3f43\"> Global Scaling to Enterprise &amp; New Markets. Evolve Manage for enterprise scalability, security, integrations and governance, with standardised workflows across clinics and regions. Sequence market entry deliberately rather than opportunistically.</span></p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">Next-Generation Software:</span></strong><span style=\"color:#1d3f43\"> </span>Lead the modernisation of products that need a technology or product uplift, building future-proof platforms that support global expansion while keeping the depth customers rely on.</p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">AI:</span></strong><span style=\"color:#1d3f43\"> From Roadmap to Recurring Revenue Move planned AI categories from build to commercial launch on time and to a high quality bar. Drive attachment until AI is a differentiator in every deal and a recurring contributor to ARR.</span></p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">One Coherent Platform:</span></strong><span style=\"color:#1d3f43\"> Reduce the number of legacy systems and build the shared foundation that makes the three agendas above deliverable.</span></p></li></ol><h4><em><span style=\"color:#1d3f43\">Success Criteria:</span></em></h4><p style=\"text-align:start;\"><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">First 6–12 Months</span></span><span style=\"font-size:1.2em\"><span style=\"color:#1d3f43\">:</span></span></p><ul><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A clear, prioritised and communicated product and technology roadmap addressing; Enterprise Expansion &amp; new Markets Entry, understood and supported by the Executive Management Team and the Board.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A decided and initiated plan for next-generation software, built on one coherent foundation.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A defined target architecture and a legacy consolidation plan with milestones.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A defined AI approach across the portfolio, with concrete initiatives linked to customer value and ARR potential.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">Clear build-versus-buy principles and a product-led view on M&amp;A opportunities.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A product and technology organisation with clear roles, one planning rhythm and agreed delivery metrics to increase velocity and throughput.</span></p></li></ul><h3><span style=\"color:#1d3f43\">What You Bring:</span></h3><ul><li><p><strong><span style=\"color:#1d3f43\">Senior leadership</span></strong><span style=\"color:#1d3f43\"> of both product management and engineering (CPTO, CPO, CTO or SVP level) in B2B SaaS or vertical software.</span></p></li><li><p><span style=\"color:#1d3f43\">A record of turning market insight into a portfolio strategy that </span><strong><span style=\"color:#1d3f43\">grows ARR</span></strong><span style=\"color:#1d3f43\">, including pricing and packaging.</span></p></li><li><p><span style=\"color:#1d3f43\">Experience </span><strong><span style=\"color:#1d3f43\">building and leading</span></strong><span style=\"color:#1d3f43\"> multinational, distributed teams and developing strong leaders.</span></p></li><li><p><span style=\"color:#1d3f43\">Platform </span><strong><span style=\"color:#1d3f43\">modernisation</span></strong><span style=\"color:#1d3f43\">, legacy consolidation and M&amp;A integration experience.</span></p></li><li><p><span style=\"color:#1d3f43\">Hands-on understanding of where </span><strong><span style=\"color:#1d3f43\">AI</span></strong><span style=\"color:#1d3f43\"> creates real customer and business </span><strong><span style=\"color:#1d3f43\">value</span></strong><span style=\"color:#1d3f43\">.</span></p></li><li><p><span style=\"color:#1d3f43\">Credibility with engineers and in C-level customer conversations.</span></p></li><li><p><span style=\"color:#1d3f43\">PE-backed or high-growth experience is a clear advantage; healthtech or regulated industries a plus.</span></p></li></ul><p style=\"text-align:start;\"><u><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">Personal Qualities:</span></span></u></p><ul><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Strategic:</span></em><span style=\"color:#1d3f43\"> Think in wholes, long horizons and business value, and turn this into concrete, prioritised choices.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Technology fluent:</span></em><span style=\"color:#1d3f43\"> Credible with architects and engineers, and able to explain technical trade-offs in business terms.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Commercial:</span></em><span style=\"color:#1d3f43\"> Understand the link between product, sales and earnings, and drive growth through the product.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Execution-strong:</span></em><span style=\"color:#1d3f43\"> Balance ambition with pragmatic delivery and measurable results.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Clear communicator:</span></em><span style=\"color:#1d3f43\"> Explain product and technology choices simply and convincingly, and builds buy-in from the Board to the team.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Empowering leader:</span></em><span style=\"color:#1d3f43\"> Build strong teams and develop people, in line with our values: Cutting-edge, Attentive, Resourceful, Ethical/Transparent.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Purpose-driven:</span></em><span style=\"color:#1d3f43\"> Motivated by improving access to hearing healthcare.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Robust:</span></em><span style=\"color:#1d3f43\"> Collaborative, and able to make clear choices when priorities compete.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"font-size:1.2em\"><span style=\"color:#1d3f43\">How We Work:</span></span></p><p><span style=\"color:#1d3f43\">Agile, direct and non-political. We say it like it is, make the tough calls and like to see people grow and deliver results. Our values are all about C. A. R. E. - Cutting-edge, Attentive, Resourceful, Ethical/Transparent.</span></p><h3><span style=\"color:#1d3f43\">What We Offer:</span></h3><p><span style=\"color:#1d3f43\">A central value-creation role in an Insight Partners-backed software company with an ambitious growth plan and a clear purpose. The CPTO owns the full product and technology agenda, takes a defining role in the growth journey, and has access to Auditdata’s Management Incentive Programme.</span></p><p style=\"min-height: 1.7em;\"></p><h4><span style=\"color:#1d3f43\">Your journey with us:</span></h4><p><span style=\"color:#1d3f43\">We want you to get to know us as well as we get to know you.</span></p><ol><li><p><strong><span style=\"color:#1d3f43\">Introductory call (online)</span></strong><span style=\"color:#1d3f43\"> with our Talent Partner;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Value fit meeting (online)</span></strong><span style=\"color:#1d3f43\"> with our Chief People Officer, followed by a behavioural profile (such as DISC);</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Executive interview (online)</span></strong><span style=\"color:#1d3f43\"> with our Chief Executive Officer;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Copenhagen visit (in-person):</span></strong><span style=\"color:#1d3f43\"> meet the team at our HQ and present a case on a real challenge we’re tackling;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Final interview (online)</span></strong><span style=\"color:#1d3f43\"> with the Board.</span></p></li></ol><p><span style=\"color:#1d3f43\">Throughout, you’ll get timely feedback and plenty of room to ask your own </span>questions.</p><p style=\"min-height: 1.7em;\"></p><p>We<span style=\"color:#1d3f43\"> look forward to your application! (</span><strong><em><span style=\"color:#1d3f43\">please submit your CV in English and why this role interests you</span></em></strong><span style=\"color:#1d3f43\">)</span></p><p style=\"min-height: 1.7em;\"></p><p class=\"Paragraph SCXW259539486 BCX0\" style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Auditdata is an equal opportunity employer that is committed to create diverse work environment free of discrimination and harassment. We make recruiting decisions based on your experience and skills.</span></em><span style=\"color:#5D566C\">&nbsp;</span></p>",
+          "title": "Chief Product & Technology Officer",
+          "highlight": "<p style=\"min-height: 1.7em;\"></p><p style=\"min-height: 1.7em;\"></p>",
+          "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2817742/normal_sharing_p3m3713ytkr6.png",
+          "requirements": null,
+          "sharing_title": "Chief Product & Technology Officer",
+          "sharing_description": "We're now looking for a Chief Product &amp; Technology Officer to lead our next chapter - one accountable leader for what we build, why we build it and how we deliver it.",
+          "locations_question": "What is your preferred work location?"
+        }
+      },
+      "highlight": "<p style=\"min-height: 1.7em;\"></p><p style=\"min-height: 1.7em;\"></p>",
+      "salary": {
+        "max": null,
+        "min": null,
+        "period": null,
+        "currency": null
+      },
+      "created_at": "2026-11-06 07:25:15 UTC",
+      "location": "Remote job",
+      "options_title": "off",
+      "options_phone": "required",
+      "cover_image": null,
+      "min_hours": null,
+      "options_salutation": "off",
+      "country_code": "DK",
+      "options_cover_letter": "required",
+      "title": "Chief Product & Technology Officer",
+      "guid": "p1bm7",
+      "requirements": null,
+      "updated_at": "2026-11-23 14:35:08 UTC",
+      "employment_type_code": "fulltime_permanent",
+      "published_at": "2026-11-06 14:31:12 UTC",
+      "description": "<blockquote><p style=\"text-align:center;\"><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">We're now looking for a </span></span><strong><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">Chief Product &amp; Technology Officer </span></span></strong><span style=\"font-size:1.3em\"><span style=\"color:#1d3f43\">to lead our next chapter.</span></span></p></blockquote><p style=\"text-align:center;\"><span style=\"color:#1d3f43\">One accountable leader for what we build, why we build it and how we release it.</span></p><h3><span style=\"color:#1d3f43\">The Role:</span></h3><p><span style=\"color:#1d3f43\">The role translates the company’s growth ambition into an AI-first portfolio built on a scalable, secure and coherent platform, and ensures that it reaches customers predictably and at a high quality bar. The CPTO is both the architect of the portfolio and its foremost ambassador, internally and externally. </span></p><p><span style=\"color:#1D3F43\">You'll own product strategy, technology, architecture and release cadence across our full product portfolio, leading an international product and R&amp;D organization globally.</span></p><p><span style=\"color:#1d3f43\">Reports to Chief Executive Officer; member of the Executive Management Team.</span></p><p><span style=\"color:#1d3f43\">Direct reporst - VP of Technology Engineering; VP Product Management.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#1d3f43\">📍 Copenhagen HQ preferred · international role, approx. 40–50 travel days a year.<br></span></p><h3><span style=\"color:#1d3f43\">What You'll Drive:</span></h3><ul><li><p><span style=\"color:#1d3f43\">Scale Retail platform solution for global enterprise customers and lead our entry into new markets.</span></p></li><li><p><span style=\"color:#1d3f43\">Set the direction for our next-generation platform.</span></p></li><li><p><span style=\"color:#1d3f43\">Take AI from roadmap to recurring revenue, built into the core platform and delivered responsibly.</span></p></li><li><p><span style=\"color:#1d3f43\">Bring several legacy systems together into one coherent, secure cloud platform.</span></p></li><li><p><span style=\"color:#1d3f43\">Build a predictable release rhythm and a data-driven, AI-first engineering culture.</span></p></li><li><p><span style=\"color:#1d3f43\">Shape build, partner or buy decisions and lead product and technical due diligence.</span></p></li></ul><h4><em><span style=\"color:#1d3f43\">Strategic Priorities:</span></em></h4><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">Three agendas connect directly to growth along two vectors: winning more clinics and customers (points of sale) and expanding what each customer uses and pays for (product depth and ASP). Platform consolidation underpins all three.</span></p><ol><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">Retail Practice Management Solutions:</span></strong><span style=\"color:#1d3f43\"> Global Scaling to Enterprise &amp; New Markets. Evolve Manage for enterprise scalability, security, integrations and governance, with standardised workflows across clinics and regions. Sequence market entry deliberately rather than opportunistically.</span></p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">Next-Generation Software:</span></strong><span style=\"color:#1d3f43\"> </span>Lead the modernisation of products that need a technology or product uplift, building future-proof platforms that support global expansion while keeping the depth customers rely on.</p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">AI:</span></strong><span style=\"color:#1d3f43\"> From Roadmap to Recurring Revenue Move planned AI categories from build to commercial launch on time and to a high quality bar. Drive attachment until AI is a differentiator in every deal and a recurring contributor to ARR.</span></p></li><li><p style=\"text-align:start;\"><strong><span style=\"color:#1d3f43\">One Coherent Platform:</span></strong><span style=\"color:#1d3f43\"> Reduce the number of legacy systems and build the shared foundation that makes the three agendas above deliverable.</span></p></li></ol><h4><em><span style=\"color:#1d3f43\">Success Criteria:</span></em></h4><p style=\"text-align:start;\"><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">First 6–12 Months</span></span><span style=\"font-size:1.2em\"><span style=\"color:#1d3f43\">:</span></span></p><ul><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A clear, prioritised and communicated product and technology roadmap addressing; Enterprise Expansion &amp; new Markets Entry, understood and supported by the Executive Management Team and the Board.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A decided and initiated plan for next-generation software, built on one coherent foundation.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A defined target architecture and a legacy consolidation plan with milestones.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A defined AI approach across the portfolio, with concrete initiatives linked to customer value and ARR potential.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">Clear build-versus-buy principles and a product-led view on M&amp;A opportunities.</span></p></li><li><p style=\"text-align:start;\"><span style=\"color:#1d3f43\">A product and technology organisation with clear roles, one planning rhythm and agreed delivery metrics to increase velocity and throughput.</span></p></li></ul><h3><span style=\"color:#1d3f43\">What You Bring:</span></h3><ul><li><p><strong><span style=\"color:#1d3f43\">Senior leadership</span></strong><span style=\"color:#1d3f43\"> of both product management and engineering (CPTO, CPO, CTO or SVP level) in B2B SaaS or vertical software.</span></p></li><li><p><span style=\"color:#1d3f43\">A record of turning market insight into a portfolio strategy that </span><strong><span style=\"color:#1d3f43\">grows ARR</span></strong><span style=\"color:#1d3f43\">, including pricing and packaging.</span></p></li><li><p><span style=\"color:#1d3f43\">Experience </span><strong><span style=\"color:#1d3f43\">building and leading</span></strong><span style=\"color:#1d3f43\"> multinational, distributed teams and developing strong leaders.</span></p></li><li><p><span style=\"color:#1d3f43\">Platform </span><strong><span style=\"color:#1d3f43\">modernisation</span></strong><span style=\"color:#1d3f43\">, legacy consolidation and M&amp;A integration experience.</span></p></li><li><p><span style=\"color:#1d3f43\">Hands-on understanding of where </span><strong><span style=\"color:#1d3f43\">AI</span></strong><span style=\"color:#1d3f43\"> creates real customer and business </span><strong><span style=\"color:#1d3f43\">value</span></strong><span style=\"color:#1d3f43\">.</span></p></li><li><p><span style=\"color:#1d3f43\">Credibility with engineers and in C-level customer conversations.</span></p></li><li><p><span style=\"color:#1d3f43\">PE-backed or high-growth experience is a clear advantage; healthtech or regulated industries a plus.</span></p></li></ul><p style=\"text-align:start;\"><u><span style=\"font-size:1.1em\"><span style=\"color:#1d3f43\">Personal Qualities:</span></span></u></p><ul><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Strategic:</span></em><span style=\"color:#1d3f43\"> Think in wholes, long horizons and business value, and turn this into concrete, prioritised choices.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Technology fluent:</span></em><span style=\"color:#1d3f43\"> Credible with architects and engineers, and able to explain technical trade-offs in business terms.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Commercial:</span></em><span style=\"color:#1d3f43\"> Understand the link between product, sales and earnings, and drive growth through the product.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Execution-strong:</span></em><span style=\"color:#1d3f43\"> Balance ambition with pragmatic delivery and measurable results.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Clear communicator:</span></em><span style=\"color:#1d3f43\"> Explain product and technology choices simply and convincingly, and builds buy-in from the Board to the team.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Empowering leader:</span></em><span style=\"color:#1d3f43\"> Build strong teams and develop people, in line with our values: Cutting-edge, Attentive, Resourceful, Ethical/Transparent.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Purpose-driven:</span></em><span style=\"color:#1d3f43\"> Motivated by improving access to hearing healthcare.</span></p></li><li><p style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Robust:</span></em><span style=\"color:#1d3f43\"> Collaborative, and able to make clear choices when priorities compete.</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><span style=\"font-size:1.2em\"><span style=\"color:#1d3f43\">How We Work:</span></span></p><p><span style=\"color:#1d3f43\">Agile, direct and non-political. We say it like it is, make the tough calls and like to see people grow and deliver results. Our values are all about C. A. R. E. - Cutting-edge, Attentive, Resourceful, Ethical/Transparent.</span></p><h3><span style=\"color:#1d3f43\">What We Offer:</span></h3><p><span style=\"color:#1d3f43\">A central value-creation role in an Insight Partners-backed software company with an ambitious growth plan and a clear purpose. The CPTO owns the full product and technology agenda, takes a defining role in the growth journey, and has access to Auditdata’s Management Incentive Programme.</span></p><p style=\"min-height: 1.7em;\"></p><h4><span style=\"color:#1d3f43\">Your journey with us:</span></h4><p><span style=\"color:#1d3f43\">We want you to get to know us as well as we get to know you.</span></p><ol><li><p><strong><span style=\"color:#1d3f43\">Introductory call (online)</span></strong><span style=\"color:#1d3f43\"> with our Talent Partner;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Value fit meeting (online)</span></strong><span style=\"color:#1d3f43\"> with our Chief People Officer, followed by a behavioural profile (such as DISC);</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Executive interview (online)</span></strong><span style=\"color:#1d3f43\"> with our Chief Executive Officer;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Copenhagen visit (in-person):</span></strong><span style=\"color:#1d3f43\"> meet the team at our HQ and present a case on a real challenge we’re tackling;</span></p></li><li><p><strong><span style=\"color:#1d3f43\">Final interview (online)</span></strong><span style=\"color:#1d3f43\"> with the Board.</span></p></li></ol><p><span style=\"color:#1d3f43\">Throughout, you’ll get timely feedback and plenty of room to ask your own </span>questions.</p><p style=\"min-height: 1.7em;\"></p><p>We<span style=\"color:#1d3f43\"> look forward to your application! (</span><strong><em><span style=\"color:#1d3f43\">please submit your CV in English and why this role interests you</span></em></strong><span style=\"color:#1d3f43\">)</span></p><p style=\"min-height: 1.7em;\"></p><p class=\"Paragraph SCXW259539486 BCX0\" style=\"text-align:start;\"><em><span style=\"color:#1d3f43\">Auditdata is an equal opportunity employer that is committed to create diverse work environment free of discrimination and harassment. We make recruiting decisions based on your experience and skills.</span></em><span style=\"color:#5D566C\">&nbsp;</span></p>",
+      "sharing_description": "We're now looking for a Chief Product &amp; Technology Officer to lead our next chapter - one accountable leader for what we build, why we build it and how we deliver it.",
+      "locations_question": "What is your preferred work location?",
+      "department": null,
+      "max_hours": null,
+      "open_questions": [
+        {
+          "id": 4488085,
+          "position": 1,
+          "options": {},
+          "required": true,
+          "body": "Where are you located?",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "Where are you located?"
+            }
+          },
+          "open_question_options": []
+        },
+        {
+          "id": 4488086,
+          "position": 2,
+          "options": {},
+          "required": true,
+          "body": "What are your annual gross salary expectations for this position? Please type your salary ask in EURO/DKK",
+          "kind": "string",
+          "translations": {
+            "en": {
+              "body": "What are your annual gross salary expectations for this position? Please type your salary ask in EURO/DKK"
+            }
+          },
+          "open_question_options": []
+        }
+      ],
+      "remote": true,
+      "tags": [],
+      "sharing_image": "https://recruitee-main.s3.eu-central-1.amazonaws.com/offers/2817742/normal_sharing_p3m3713ytkr6.png",
+      "max_hours_per_week": null,
+      "options_cv": "required",
+      "on_site": false,
+      "careers_apply_url": "https://auditdata.recruitee.com/o/chief-product-technology-officer/c/new",
+      "id": 2817742,
+      "company_name": "Auditdata",
+      "locations_question_type": "multiple_choice",
+      "education_code": "master_degree",
+      "status": "published",
+      "state_code": "85",
+      "sharing_title": "Chief Product & Technology Officer",
+      "city": "Copenhagen"
+    }
+  ]
+}

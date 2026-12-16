@@ -7,7 +7,7 @@
         "companies": {
             "title": "Companies",
             "type": "array",
-            "description": "One company per line. Paste a career page URL (boards.greenhouse.io/acme, jobs.lever.co/acme, jobs.ashbyhq.com/acme), or write system:company (for example greenhouse:acme), or just the company's board name and the system is detected for you.",
+            "description": "One company per line. Paste a career page URL from Workday (acme.wd5.myworkdayjobs.com/Careers), Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee or Personio, or write system:company (for example greenhouse:acme), or just the company's name and the system is detected for you (not for Workday, which needs the URL).",
             "editor": "stringList",
             "prefill": ["https://jobs.ashbyhq.com/ashby", "greenhouse:greenhouse"]
         },

@@ -1,5 +1,16 @@
 import { clean, htmlToText, job } from '../normalize.js';
 
+/** "fulltime_permanent" -> "Full-time, permanent" */
+function employment(code) {
+    const text = clean(code);
+    if (!text) return null;
+    return text
+        .split('_')
+        .map((part) => ({ fulltime: 'full-time', parttime: 'part-time' })[part] ?? part)
+        .join(', ')
+        .replace(/^./, (first) => first.toUpperCase());
+}
+
 /**
  * Recruitee Careers Site API (public, documented, no authentication):
  * GET https://{company}.recruitee.com/api/offers/
@@ -46,7 +57,7 @@ export const recruitee = {
                     country: item.country,
                     remote: typeof item.remote === 'boolean' ? item.remote : undefined,
                     workplaceType: workplace,
-                    employmentType: item.employment_type_code?.replace(/_/g, ' '),
+                    employmentType: employment(item.employment_type_code),
                     salaryMin: salary.min,
                     salaryMax: salary.max,
                     salaryCurrency: salary.currency,

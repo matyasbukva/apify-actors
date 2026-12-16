@@ -16,7 +16,9 @@ const systems = new Map(SYSTEMS.map((system) => [system.id, system]));
 
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/;
-const EMPTY_BOARDS = new Set(['ashby-deel.json', 'lever-spotify.json']);
+const EMPTY_BOARDS = new Set(['ashby-deel.json', 'lever-spotify.json', 'smartrecruiters-Visa.json', 'smartrecruiters-katmai.json']);
+// These Personio companies publish no texts in their feed, in any language.
+const NO_DESCRIPTION = new Set(['personio-1komma5grad.xml', 'personio-teamative.xml']);
 
 /** System and slug from a sample file name. Workday slugs had their "/" stored as "_". */
 function identify(name) {
@@ -70,8 +72,9 @@ for (const name of files) {
             assert.match(item.applyUrl, /^https:\/\//);
             assert.ok(item.location, 'location');
             assert.ok(item.locations.includes(item.location));
-            assert.ok(item.descriptionText.length > 200, 'description text');
-            assert.ok(!/<\/?(p|div|li|ul|span|strong)\b/i.test(item.descriptionText), 'no HTML tags in plain text');
+            if (NO_DESCRIPTION.has(name)) assert.equal(item.descriptionText, null);
+            else assert.ok(item.descriptionText.length > 200, 'description text');
+            assert.ok(!/<\/?(p|div|li|ul|span|strong)\b/i.test(item.descriptionText ?? ''), 'no HTML tags in plain text');
             if (item.salaryMin !== null) {
                 assert.ok(item.salaryMin > 0 && item.salaryMax >= item.salaryMin, 'salary range');
                 assert.match(item.salaryCurrency, /^[A-Z]{3}$/);

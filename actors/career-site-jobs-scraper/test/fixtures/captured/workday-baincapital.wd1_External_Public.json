@@ -1,0 +1,23 @@
+{
+  "total": 28,
+  "jobPostings": [
+    {
+      "title": "Analyst, ABF",
+      "externalPath": "/job/Boston/Analyst--ABF_REQ_108459",
+      "locationsText": "Boston",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+        "REQ_108459"
+      ]
+    },
+    {
+      "title": "Senior Finance Associate - Real Estate",
+      "externalPath": "/job/Boston/Finance-Manager---Real-Estate_REQ_108400-4",
+      "locationsText": "Boston",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+        "REQ_108400"
+      ]
+    }
+  ]
+}

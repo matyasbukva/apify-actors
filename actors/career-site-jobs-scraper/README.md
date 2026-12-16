@@ -1,18 +1,30 @@
-# Career Site Jobs Scraper: Greenhouse, Lever & Ashby
+# Career Site Jobs Scraper: Workday, Greenhouse, Lever, Ashby & more
 
 ## What does Career Site Jobs Scraper do?
 
-It collects every open job from company career sites that run on **Greenhouse**, **Lever** or
-**Ashby**, and returns them in one consistent format: title, department, location, remote flag,
-salary range, posting date, apply link and the full job description.
+It collects every open job from company career sites and returns them in one consistent format:
+title, department, location, remote flag, salary range, posting date, apply link and the full
+job description. Eight career systems are supported:
 
-Give it company names or career page URLs. It reads the job boards' public APIs directly, so
-there is no login, no API key, no browser and no proxy involved.
+| System | Typical employers | What to enter |
+| --- | --- | --- |
+| **Workday** | large enterprises, banks, hospitals, universities | the career site URL |
+| **Greenhouse** | tech companies and scale-ups | URL or name |
+| **Lever** | tech companies and scale-ups | URL or name |
+| **Ashby** | startups and AI companies | URL or name |
+| **SmartRecruiters** | international enterprises | URL or name |
+| **Workable** | small and mid-sized companies | URL or name |
+| **Recruitee** | European small and mid-sized companies | URL or name |
+| **Personio** | German, Austrian and Swiss companies | URL or name |
+
+Give it company names or career page URLs. It reads the career systems' public job data
+directly, so there is no login, no API key, no browser and no proxy involved.
 
 ## Why use it?
 
-- **One format for three systems.** Greenhouse, Lever and Ashby each describe jobs differently.
-  You get the same fields for all of them, with dates in ISO 8601 and salaries as numbers.
+- **One format for eight systems.** Every career system describes jobs differently. You get
+  the same fields for all of them, with dates in ISO 8601 and salaries as numbers. One Actor
+  instead of eight, in one dataset.
 - **Job boards and aggregators:** pull fresh postings straight from the employer, not from a
   reposting site.
 - **Recruiting and sales teams:** watch which companies are hiring, for which roles and where.
@@ -24,10 +36,14 @@ there is no login, no API key, no browser and no proxy involved.
 ## How to use it
 
 1. Add the companies, one per line. Any of these work:
-   - a career page URL such as `https://boards.greenhouse.io/acme`, `https://jobs.lever.co/acme`
-     or `https://jobs.ashbyhq.com/acme`
-   - `greenhouse:acme`, `lever:acme` or `ashby:acme`
-   - just `acme`, and the system is detected for you
+   - a career page URL, for example `https://acme.wd5.myworkdayjobs.com/en-US/Careers`,
+     `https://boards.greenhouse.io/acme`, `https://jobs.lever.co/acme`,
+     `https://jobs.ashbyhq.com/acme`, `https://jobs.smartrecruiters.com/Acme`,
+     `https://apply.workable.com/acme`, `https://acme.recruitee.com` or
+     `https://acme.jobs.personio.de`
+   - `system:name`, for example `greenhouse:acme`, `smartrecruiters:Acme` or `personio:acme`
+   - just `acme`, and the system is detected for you (all systems except Workday, which needs
+     the career site URL)
 2. Optionally set filters: title keywords, locations, remote only, posted within N days.
 3. Click **Start**, then download the results as JSON, CSV or Excel, or read them through the API.
 
@@ -91,20 +107,28 @@ charge of the run, to cap what a run can cost. The Actor stops cleanly when eith
 
 ## Limitations
 
-- Supported systems: Greenhouse, Lever and Ashby. Other career systems are not read yet.
-- Salary is returned only when the company publishes a pay range in the job board data.
+- Salary is returned only when the company publishes a pay range in the job data.
 - Greenhouse does not state the employment type, so that field is `null` for Greenhouse jobs.
+- Workday and SmartRecruiters list jobs without descriptions, so the Actor makes one more
+  request per job for the description. Only jobs that pass your filters and fit your limits are
+  fetched. Switch descriptions off for the fastest runs.
+- Workday shows posting dates as "Posted 3 Days Ago". With descriptions on, the exact date is
+  read from the job page; with them off, the date is approximate (to the day).
+- Some very large Workday sites limit how fast they can be read. If a site keeps refusing, the
+  run reports it as failed, saves nothing for it and charges nothing for it.
+- Some Personio companies publish their job texts only on their website, not in their job
+  feed. For them the description is empty.
 - A bare company name is tried on each system in turn. If two different companies use the same
   board name on different systems, paste the career page URL to pick the right one.
 - The Actor reads the companies you name. It is not a search across all companies.
 
 ## Is it legal?
 
-The Actor reads the public job board APIs that these systems provide so that open positions can
+The Actor reads the public job data that these systems provide so that open positions can
 be displayed and shared. It collects job postings only. It does **not** collect personal data:
 no recruiter names, emails or phone numbers are extracted into fields, and email addresses that
 appear inside a job description are removed. This Actor is not affiliated with or endorsed by
-Greenhouse, Lever or Ashby. You are responsible for how you use the data.
+Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee or Personio. You are responsible for how you use the data.
 
 ## Support
 

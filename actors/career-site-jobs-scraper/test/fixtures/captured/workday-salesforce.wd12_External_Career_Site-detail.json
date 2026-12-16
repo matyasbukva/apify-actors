@@ -1,0 +1,84 @@
+{
+  "jobPostingInfo": {
+    "id": "822b038a03a11001616f304df73b0000",
+    "title": "Experimentation Developer, Lead",
+    "jobDescription": "<p style=\"text-align:left\"><i>To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.</i></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\">Job Category</span></p>Marketing &amp; Communications<p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\">Job Details</span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\"><b><b>About Salesforce</b></b></span></p><p>Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we&#39;re looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce&#39;s core values at the heart of it all.</p><p></p><p>Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.</p><p></p><p></p><p></p><p><b>Experimentation Developer, Lead</b><br />Mexico City - Hybrid<br /><br /><b>About The Opportunity</b></p><p>As a Lead Experimentation Developer at Salesforce, you will focus on end-to-end A/B and multivariate testing development to drive high-velocity offer optimization (as well as other experimentation development requests as needed) across our digital properties. You will provide dedicated development capacity to increase our offer testing velocity and safeguard conversion rates during major web architecture evolutions. Beyond day-to-day test execution, you will prototype AI-driven, adaptive form experiences that streamline user journeys and accelerate pipeline conversion.</p><br /><p>This is a hands-on, individual contributor front-end engineering role centered on building, testing, and iterating on high-performing form experiences. You will routinely develop multi-step form flows, conditional logic, client-side routing variations, and personalized interaction loops, where strong JavaScript, HTML, and CSS skills, sharp UX instincts, and a commitment to runtime speed are essential. You will own deliverables across test implementation, native headless CMS integrations, Core Web Vitals protection, and form-level event tracking.</p><p>While our Experimentation &amp; Experience Development team is agile, we partner closely with stakeholders across Salesforce to turn form optimization hypotheses into measurable conversion gains. You will collaborate closely with Strategy, UX, Product, Analytics, Accessibility, and Core Web Engineering teams, as well as external partners, to accelerate speed from concept to live test.</p><br /><p><b>What You’ll </b>Do</p><p>Accelerate High-Velocity Experimentation: Own the end-to-end technical build and execution of complex A/B and multivariate tests across dynamic form flows, client-side routing, and real-time personalization, dramatically reducing cycle time from idea to live deployment.</p><p>Build Native Testing Architecture: Architect experimentation frameworks natively within our modern tech stack to ensure testing capabilities scale cleanly without accumulating technical debt.</p><p>Prototype &amp; Ship Intelligent Form Experiences: Drive technical prototyping, experiment development, and QA for conversational interfaces, progressive profiling, and real-time enriched forms to accelerate lead velocity, reduce form friction, and materially increase high-intent pipeline conversion across core digital journeys.</p><p>Set Technical Standards &amp; Governance: Establish reusable component libraries, accessible form patterns, code review practices, and post-test cleanup workflows across internal developers and external partners.</p><p>Collaborate with Analytics to Standardize Experiment Tracking: Embed clean, reliable tracking directly into every experiment build, ensuring accurate event attribution across every experiment.</p><p>Optimize Site Speed &amp; Runtime Performance: Engineer lightweight, non-blocking experiment code and asset loading strategies to prevent layout shifts, minimize flicker, and protect Core Web Vitals across high-traffic user journeys.</p><p>Protect &amp; Grow Core Conversion: Partner closely with teammates across Experimentation, Experience Development, Strategy, Product, and UX to deliver smooth user journeys, maintain site performance, and prevent conversion dips during platform migrations.</p><br /><p><b>What We’re Looking For</b></p><p><b>Required Qualification</b>s</p><p>Front-End &amp; Experimentation Experience: 6&#43; years of front-end development experience with strong proficiency in modern JavaScript, React, HTML, and CSS. Proven experience building complex client-side and server-side A/B or multivariate tests in Optimizely (or similar tools such as VWO or GrowthBook) without degrading Core Web Vitals.</p><p>Form Optimization &amp; Interactive Engineering: Hands-on experience building and testing a wide range of form variations, including fast-turnaround copy and visual updates, conditional multi-step flows, client-side routing changes, and novel interactive user experiences.</p><p>AI-Assisted Development &amp; Conversational UI: Hands-on fluency using AI-assisted development tools and workflows (such as Claude Code, Codex, and GitHub) to accelerate prototyping and test velocity, along with experience building LLM-powered or conversational web interfaces.</p><p>Experiment Tracking &amp; Analytics: Experience instrumenting custom event schemas for GA4 and ensuring accurate experiment exposure and conversion tracking.</p><p>Accessibility &amp; Enterprise Web Standards: Strong command of semantic HTML, WCAG accessibility standards for interactive forms, and privacy-conscious handling of user data across global web properties.</p><p>Collaborative Builder Mindset: Comfortable operating autonomously as an individual contributor on complex builds, moving quickly from rough hypothesis to production-grade experiment, and balancing speed with clean, extensible architecture.</p><br /><p><b>Preferred Qualifications</b></p><p>Headless CMS &amp; Contentful Expertise: Hands-on experience with Contentful’s ecosystem, specifically content modeling, webhooks, and building custom apps via the Contentful App Framework to support modular experimentation.</p><p>Applied AI &amp; Real-Time Enrichment: Proven experience integrating third-party APIs, real-time data enrichment services, or adaptive AI logic into responsive front-end flows to personalize user experiences.</p><p>Cloud Data Warehouse Fluency: Experience structuring telemetry that feeds into Snowflake or similar enterprise data warehouses.</p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\">Unleash Your Potential</span></p><p style=\"text-align:left\"><span>When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and<span> </span></span><i>be your best</i><span>, and our AI agents accelerate your impact so you can<span> </span></span><i>do your best</i><span>. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.</span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\">Accommodations</span></p><p><span style=\"font-size:inherit\">If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this </span><a target=\"_blank\" href=\"https://careers.mail.salesforce.com/accommodations-request-form?_ga&#61;2.139086459.912759425.1690463420-976932181.1684251251\"><span style=\"color:#0000ff\"><u><span style=\"font-size:inherit\">Accommodations Request Form</span></u></span></a><span style=\"font-size:inherit\">.</span></p><p></p><p><span style=\"font-size:inherit\">Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our </span><a target=\"_blank\" href=\"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Privacy/salesforce-candidate-privacy-statement-december-2024.pdf\"><span style=\"color:#0000ff\"><u><span style=\"font-size:inherit\">Candidate Privacy Statement</span></u></span></a><span style=\"font-size:inherit\"> for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options.</span></p><p></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span class=\"emphasis-3\">Posting Statement</span></p><p style=\"text-align:left\"><span><span>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. </span></span><a target=\"_blank\" href=\"https://www.eeoc.gov/know-your-rights-workplace-discrimination-illegal\">Know your rights: workplace discrimination is illegal.</a><span><span> Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</span></span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><h3></h3><h3></h3><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><h3></h3><h3></h3><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><h3></h3><h3></h3><h3></h3><h3></h3><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p>",
+    "location": "Mexico - Mexico City",
+    "postedOn": "Posted Today",
+    "startDate": "2026-12-16",
+    "timeType": "Full time",
+    "jobReqId": "JR370401",
+    "jobPostingId": "Experimentation-Developer--Lead_JR370401",
+    "jobPostingSiteId": "External_Career_Site",
+    "country": {
+      "descriptor": "Mexico",
+      "id": "e2adff9272454660ac4fdb56fc70bb51"
+    },
+    "canApply": true,
+    "posted": true,
+    "includeResumeParsing": true,
+    "jobRequisitionLocation": {
+      "descriptor": "Mexico - Mexico City",
+      "country": {
+        "descriptor": "Mexico",
+        "id": "e2adff9272454660ac4fdb56fc70bb51",
+        "alpha2Code": "MX"
+      }
+    },
+    "remoteType": "Office - Flexible",
+    "externalUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
+    "questionnaireId": "1ef900a9627d1000c75d72fcbe2e0000"
+  },
+  "hiringOrganization": {
+    "name": "120 SFDC Mexico S. de R.L. de C.V.",
+    "url": ""
+  },
+  "similarJobs": [
+    {
+      "title": "AI Lead, Flex Creative Team",
+      "externalPath": "/job/Mexico---Mexico-City/AI-Lead--Flex-Creative-Team_JR356995",
+      "timeType": "Full time",
+      "locationsText": "Mexico - Mexico City",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-08-24",
+      "remoteType": "Office - Flexible"
+    },
+    {
+      "title": "Web Designer for Slack",
+      "externalPath": "/job/Mexico---Mexico-City/Web-Designer-for-Slack_JR367942",
+      "timeType": "Full time",
+      "locationsText": "Mexico - Mexico City",
+      "postedOn": "Posted 29 Days Ago",
+      "startDate": "2026-11-17",
+      "remoteType": "Office - Flexible"
+    },
+    {
+      "title": "Imaging Production, Lead, Global Design Production Studio",
+      "externalPath": "/job/Mexico---Mexico-City/Imaging-Production--Lead--Global-Design-Production-Studio_JR359255",
+      "timeType": "Full time",
+      "locationsText": "Mexico - Mexico City",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-09-08",
+      "remoteType": "Office Tech-Flexible"
+    },
+    {
+      "title": "Creative Operations Specialist (Product Launches) for Slack",
+      "externalPath": "/job/Mexico---Mexico-City/Creative-Operations-Specialist--Product-Launches--for-Slack_JR369520",
+      "timeType": "Full time",
+      "locationsText": "Mexico - Mexico City",
+      "postedOn": "Posted 19 Days Ago",
+      "startDate": "2026-11-27",
+      "remoteType": "Office - Flexible"
+    },
+    {
+      "title": "Creative Operations Specialist (Web) for Slack",
+      "externalPath": "/job/Mexico---Mexico-City/Creative-Operations-Specialist--Web--for-Slack_JR369522",
+      "timeType": "Full time",
+      "locationsText": "Mexico - Mexico City",
+      "postedOn": "Posted 19 Days Ago",
+      "startDate": "2026-11-27",
+      "remoteType": "Office - Flexible"
+    }
+  ],
+  "userAuthenticated": false
+}

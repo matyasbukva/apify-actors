@@ -5,17 +5,15 @@ Keep this file in step with what is live.
 
 ## Display information
 
-- **Title:** Career Site Jobs Scraper: Greenhouse, Lever & Ashby
-- **Description:** Get every open job from company career sites on Greenhouse, Lever and Ashby
-  in one clean format: title, department, location, remote flag, salary range, posting date,
-  apply link and full description. Filter by keyword, location, remote and date. No login or
-  API key.
+- **Title:** Career Site Jobs Scraper: Workday, Greenhouse, Lever & more
+- **Description:** Every open job from company career sites on Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee and Personio, in one clean format: title, location, remote flag, salary, posting date, apply link and description. Filters. No login or API key.
+  (Until 16 December 2026 the title named only Greenhouse, Lever & Ashby.)
 - **Logo:** `assets/icon.png` from this directory (original artwork, 512 x 512).
 - **Categories:** assigned by Apify automatically (use case: B2B prospect lists, leads, market
   research; industry: Job platforms; output: Job Listings). Nothing to set.
-- **SEO title** (if asked): Greenhouse, Lever & Ashby Jobs Scraper | Career Site Job Postings
-- **SEO description** (if asked): Scrape open jobs from Greenhouse, Lever and Ashby career
-  sites into one format with salary, location, remote flag and apply link. No login needed.
+- **SEO title** (if asked): Workday, Greenhouse & Lever Jobs Scraper | Career Site Job Postings
+- **SEO description** (if asked): Scrape open jobs from Workday, Greenhouse, Lever, Ashby,
+  SmartRecruiters, Workable, Recruitee and Personio career sites into one format. No login.
 - **Source code:** leave hidden.
 
 ## Monetization

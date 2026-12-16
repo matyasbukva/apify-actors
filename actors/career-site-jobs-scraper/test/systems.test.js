@@ -69,7 +69,7 @@ test('Recruitee offers are parsed, drafts left out, salary and work model kept',
     assert.equal(first.remote, false);
     assert.deepEqual([first.salaryMin, first.salaryMax, first.salaryCurrency, first.salaryInterval], [4000, 5200, 'EUR', 'month']);
     assert.equal(first.postedAt, '2026-12-10T09:30:00.000Z');
-    assert.equal(first.employmentType, 'fulltime permanent');
+    assert.equal(first.employmentType, 'Full-time, permanent');
     assert.equal(first.descriptionText, 'Analyse our numbers.\n\nSQL');
     assert.equal(second.remote, true);
     assert.equal(second.workplaceType, 'remote');

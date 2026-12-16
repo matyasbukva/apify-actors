@@ -6,7 +6,7 @@
         "type": "object",
         "properties": {
             "id": { "type": "string", "description": "Stable identifier: system, company and the job's ID in that system." },
-            "source": { "type": "string", "description": "Career system the job was read from: greenhouse, lever or ashby." },
+            "source": { "type": "string", "description": "Career system the job was read from: workday, greenhouse, lever, ashby, smartrecruiters, workable, recruitee or personio." },
             "company": { "type": "string", "description": "The company's board name in the career system." },
             "companyName": { "type": ["string", "null"], "description": "Company display name, when the system provides it." },
             "title": { "type": ["string", "null"], "description": "Job title." },
