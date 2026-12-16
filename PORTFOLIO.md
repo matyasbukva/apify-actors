@@ -57,7 +57,12 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
       prefilled with 50 so a trial run stays cheap.
 - [x] Remote flag fixed after the live run: an explicit workplace type now wins over Ashby's
       `isRemote`, which is true for hybrid jobs, and "Anywhere in ..." counts as remote.
-- [ ] Two more boards per system so each has five, and check an unknown board on Ashby.
+- [x] Second live run (build 0.1.2) confirmed the remote fix and that an unknown Ashby board is
+      reported as not found.
+- [ ] Two more boards per system so each has five.
+- [ ] Bare company names are tried on the three systems one after another. In the second run
+      this took 17 s for one company because one system answered slowly. Try the systems in
+      parallel and keep the first, in order, that has jobs.
 - [ ] Fixtures in `test/fixtures/` are still hand-written from the documented formats. Add
       captured responses for at least one board per system.
 - [ ] Check whether Greenhouse boards hosted in the EU need a different API host.
