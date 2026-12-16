@@ -107,3 +107,13 @@ jobs:
                   BUILD_ID: ${{ steps.push.outputs.build-id }}
                   BUILD_STATUS: ${{ steps.push.outputs.build-status }}
               run: echo "Build $BUILD_ID finished with status $BUILD_STATUS"
+            # Runs the freshly built Actor on Apify with a small real input, when the
+            # Actor has smoke/input.json. This is the only test against live sources.
+            - name: Smoke run on Apify
+              if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
+              working-directory: actors/${{ matrix.actor }}
+              env:
+                  APIFY_CLI_DISABLE_TELEMETRY: '1'
+              run: |
+                  apify call --silent --input-file=smoke/input.json --timeout=300 --output-dataset > "$RUNNER_TEMP/smoke.json"
+                  node "$GITHUB_WORKSPACE/scripts/smoke-report.mjs" "$RUNNER_TEMP/smoke.json"

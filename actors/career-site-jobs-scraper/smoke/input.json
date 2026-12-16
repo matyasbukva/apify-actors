@@ -1,0 +1,18 @@
+{
+    "companies": [
+        "greenhouse:stripe",
+        "greenhouse:airbnb",
+        "greenhouse:greenhouse",
+        "lever:leverdemo",
+        "lever:palantir",
+        "ashby:ashby",
+        "ashby:openai",
+        "ashby:linear",
+        "notion",
+        "greenhouse:this-board-does-not-exist-xyz"
+    ],
+    "maxItemsPerCompany": 3,
+    "includeDescription": true,
+    "maxItems": 40,
+    "maxConcurrency": 3
+}
