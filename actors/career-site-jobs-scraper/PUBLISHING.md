@@ -5,7 +5,7 @@ Keep this file in step with what is live.
 
 ## Display information
 
-- **Title:** Career Site Jobs Scraper: Workday, Greenhouse, Lever & more
+- **Title:** Career Site Jobs Scraper: Greenhouse, Lever, Ashby & 5 more
 - **Description:** Every open job from company career sites on Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee and Personio, in one clean format: title, location, remote flag, salary, posting date, apply link and description. Filters. No login or API key.
   (Until 16 December 2026 the title named only Greenhouse, Lever & Ashby.)
 - **Logo:** `assets/icon.png` from this directory (original artwork, 512 x 512).

@@ -2,7 +2,7 @@
     "$schema": "https://apify.com/schemas/v1/actor.ide.json",
     "actorSpecification": 1,
     "name": "career-site-jobs-scraper",
-    "title": "Career Site Jobs Scraper: Workday, Greenhouse, Lever & more",
+    "title": "Career Site Jobs Scraper: Greenhouse, Lever, Ashby & 5 more",
     "description": "Every open job from company career sites on Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee and Personio, in one clean format: title, location, remote flag, salary, posting date, apply link and description. Filters. No login or API key.",
     "version": "0.1",
     "buildTag": "latest",

@@ -1,4 +1,4 @@
-# Career Site Jobs Scraper: Workday, Greenhouse, Lever, Ashby & more
+# Career Site Jobs Scraper: Greenhouse, Lever, Ashby, Workday & more
 
 ## What does Career Site Jobs Scraper do?
 
@@ -114,8 +114,9 @@ charge of the run, to cap what a run can cost. The Actor stops cleanly when eith
   fetched. Switch descriptions off for the fastest runs.
 - Workday shows posting dates as "Posted 3 Days Ago". With descriptions on, the exact date is
   read from the job page; with them off, the date is approximate (to the day).
-- Some very large Workday sites limit how fast they can be read. If a site keeps refusing, the
-  run reports it as failed, saves nothing for it and charges nothing for it.
+- Some Workday sites refuse requests from cloud servers (they answer "too many requests" even
+  to a single, slow reader). The Actor waits and retries for about a minute; if the site keeps
+  refusing, the run reports it as failed and charges nothing for it. Most Workday sites work.
 - Some Personio companies publish their job texts only on their website, not in their job
   feed. For them the description is empty.
 - A bare company name is tried on each system in turn. If two different companies use the same
