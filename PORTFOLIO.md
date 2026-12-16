@@ -18,6 +18,8 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 
 - [x] Published `career-site-jobs-scraper` with monetization (16 December 2026).
 - [ ] Replace the "Hello world" template text on his Apify profile.
+- [ ] Update the Store title and description of `career-site-jobs-scraper` to the new values in
+      its `PUBLISHING.md` (eight systems since 16 December 2026). The README is already live.
 
 **Later:**
 
@@ -28,6 +30,11 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 the owner the publishing and pricing values. After that, start the Microsoft ad library Actor:
 first inspect the site's access method, terms and robots.txt, and drop it if it needs a browser
 plus paid proxies.
+
+**Staging:** to try a change on live data without touching the public Actor, push a branch and
+run `gh workflow run actors.yml --ref <branch> -f actor=<name> -f staging=true`. CI deploys it as
+the private Actor `<name>-staging`, smoke-runs it, and pushes raw samples to the branch
+`samples/<name>-staging`. Merge to `main` only after that run is clean.
 
 **How live testing works:** every deploy from `main` runs the Actor once on Apify with
 `actors/<name>/smoke/input.json` and prints a report in the GitHub Actions log
@@ -45,7 +52,7 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
 
 | Actor | Status | Since | Price per 1,000 | Cost per 1,000 | Guardrail | Last checked | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `career-site-jobs-scraper` | public | 2026-12-16 | 2 USD (PPE, tier discounts to 1.40) | under 0.01 USD (estimate) | B | 2026-12-16 | Greenhouse, Lever, Ashby. Ready to publish. 29 tests, live smoke run on every deploy. |
+| `career-site-jobs-scraper` | public | 2026-12-16 | 2 USD (PPE, tier discounts to 1.40) | under 0.01 USD (estimate) | B | 2026-12-16 | Eight systems: Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio. 60 tests, live smoke run on every deploy. |
 
 ### Pre-publish list for `career-site-jobs-scraper`
 
@@ -73,8 +80,13 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
 - [ ] Check whether Greenhouse boards hosted in the EU need a different API host.
 - [x] Owner published and set the price (16 December 2026). Listing check pending.
 
-Ideas for later versions, in order of likely value: more career systems (Workable,
-SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated company lists.
+Known limits from live runs (16 December 2026): some Workday sites answer HTTP 429 to Apify's
+cloud addresses even after a minute of slow retries (NVIDIA wd5 and Bain Capital wd1 did,
+Salesforce wd12 never did). Some Personio companies publish no texts in their feed.
+
+Ideas for later versions, in order of likely value: an only-new-since-last-run mode, more
+systems (iCIMS, Teamtailor, BambooHR, Jobvite), curated company lists. Workday reliability
+would need proxies, which cost money: owner decision.
 
 ## Monthly numbers
 
@@ -85,6 +97,8 @@ SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated 
 ## Decision log
 
 Newest first. One line each: date, decision, who decided, why.
+
+- **2026-12-16** Owner approved extending `career-site-jobs-scraper` ("bővítsd amivel lehet"). Claude added Workday, SmartRecruiters, Workable, Recruitee and Personio, tested each on live data through a private staging Actor, and shipped to the public Actor. Price unchanged. Microsoft ad library dropped.
 
 - **2026-12-16** Microsoft ad library recheck: five Actors appeared, the best has 9 monthly users. Claude proposes dropping it; waiting for the owner. Alternative offered: add more career systems to `career-site-jobs-scraper`.
 
