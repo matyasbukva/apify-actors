@@ -11,7 +11,8 @@ Keep this file in step with what is live.
   apply link and full description. Filter by keyword, location, remote and date. No login or
   API key.
 - **Logo:** `assets/icon.png` from this directory (original artwork, 512 x 512).
-- **Categories:** Jobs, Automation.
+- **Categories:** assigned by Apify automatically (use case: B2B prospect lists, leads, market
+  research; industry: Job platforms; output: Job Listings). Nothing to set.
 - **SEO title** (if asked): Greenhouse, Lever & Ashby Jobs Scraper | Career Site Job Postings
 - **SEO description** (if asked): Scrape open jobs from Greenhouse, Lever and Ashby career
   sites into one format with salary, location, remote flag and apply link. No login needed.

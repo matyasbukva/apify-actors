@@ -17,7 +17,6 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 **Waiting on the owner:**
 
 - [x] Published `career-site-jobs-scraper` with monetization (16 December 2026).
-- [ ] Set its categories (Jobs, Automation): still empty after publishing.
 - [ ] Replace the "Hello world" template text on his Apify profile.
 
 **Later:**
