@@ -84,10 +84,15 @@ async function request(url, { method = 'GET', body, accept = 'application/json',
                 throw new Error('the job board returned an unreadable response');
             }
         }
-        if ((response.status === 429 || response.status >= 500) && attempt < attempts) {
+        // Rate limits get more patience than errors: Workday in particular slows down shared
+        // cloud addresses for a minute or so.
+        const limit = response.status === 429 ? attempts + 2 : attempts;
+        if ((response.status === 429 || response.status >= 500) && attempt < limit) {
             // Rate limits: wait at least what the server asks for, and longer than for errors.
             const asked = Number(response.headers.get('retry-after'));
-            if (response.status === 429) wait = Math.max(wait * 2, Number.isFinite(asked) ? Math.min(asked, 30) * 1000 : 0);
+            if (response.status === 429) {
+                wait = Math.min(Math.max(wait * 2, Number.isFinite(asked) ? asked * 1000 : 0), TEST_BASE ? 50 : 30_000);
+            }
             await response.body?.cancel().catch(() => {});
             await sleep(wait);
             continue;
