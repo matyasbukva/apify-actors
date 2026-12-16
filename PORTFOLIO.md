@@ -4,7 +4,7 @@ Source of truth for the state of the experiment. Update it at the end of every s
 
 ## Status
 
-**Phase:** pre-publish. The first Actor runs on Apify as a private Actor and passed its first live run.
+**Phase:** first Actor published (16 December 2026), listing check pending (up to 3 business days).
 
 **Done by the owner:**
 
@@ -16,8 +16,9 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 
 **Waiting on the owner:**
 
-- [ ] Publish `career-site-jobs-scraper` with the values in
-      `actors/career-site-jobs-scraper/PUBLISHING.md` (given to him on 16 December 2026).
+- [x] Published `career-site-jobs-scraper` with monetization (16 December 2026).
+- [ ] Set its categories (Jobs, Automation): still empty after publishing.
+- [ ] Replace the "Hello world" template text on his Apify profile.
 
 **Later:**
 
@@ -45,7 +46,7 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
 
 | Actor | Status | Since | Price per 1,000 | Cost per 1,000 | Guardrail | Last checked | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `career-site-jobs-scraper` | private | 2026-12-16 | not set (proposed 2 USD) | under 0.01 USD (estimate) | B | 2026-12-16 | Greenhouse, Lever, Ashby. Ready to publish. 29 tests, live smoke run on every deploy. |
+| `career-site-jobs-scraper` | public | 2026-12-16 | 2 USD (PPE, tier discounts to 1.40) | under 0.01 USD (estimate) | B | 2026-12-16 | Greenhouse, Lever, Ashby. Ready to publish. 29 tests, live smoke run on every deploy. |
 
 ### Pre-publish list for `career-site-jobs-scraper`
 
@@ -71,7 +72,7 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
       directory for all publishing values and the reasoning.
 - [ ] Find three more live Lever boards and add them to `smoke/input.json`.
 - [ ] Check whether Greenhouse boards hosted in the EU need a different API host.
-- [ ] Owner publishes and sets the price in Apify Console.
+- [x] Owner published and set the price (16 December 2026). Listing check pending.
 
 Ideas for later versions, in order of likely value: more career systems (Workable,
 SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated company lists.
@@ -85,6 +86,8 @@ SmartRecruiters, Recruitee, Personio), an only-new-since-last-run mode, curated 
 ## Decision log
 
 Newest first. One line each: date, decision, who decided, why.
+
+- **2026-12-16** Owner published `career-site-jobs-scraper` at 2 USD per 1,000 jobs. `.actorignore` added so pushes upload only the running code.
 
 - **2026-12-16** `career-site-jobs-scraper` is ready to publish: parallel name detection,
   captured live fixtures, icon, publishing values. Price proposal lowered from 3 to 2 USD
