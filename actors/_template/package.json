@@ -1,0 +1,21 @@
+{
+    "name": "template-actor",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "description": "Template for the Actors in this portfolio. Copy it with `npm run new-actor -- <name>` from the repository root.",
+    "engines": {
+        "node": ">=22.15"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "@crawlee/cheerio": "^4.0.0",
+        "apify": "^4.0.0"
+    },
+    "devDependencies": {
+        "cheerio": "^1.2.0"
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "Template Actor input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Pages to process. Each URL produces one result.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://crawlee.dev"
+                }
+            ]
+        },
+        "maxItems": {
+            "title": "Maximum results",
+            "type": "integer",
+            "description": "The run stops after saving this many results. Use it to cap the cost of a run.",
+            "default": 100,
+            "minimum": 1
+        },
+        "maxConcurrency": {
+            "title": "Maximum concurrency",
+            "type": "integer",
+            "description": "How many pages are processed in parallel. Lower it if the target site is slow or rate-limits requests.",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 50
+        },
+        "proxyConfiguration": {
+            "title": "Proxy configuration",
+            "type": "object",
+            "description": "Optional. Leave empty to connect directly, which is cheapest. Turn on a proxy only when the target site blocks direct requests.",
+            "editor": "proxy"
+        }
+    },
+    "required": ["startUrls"]
+}

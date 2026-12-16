@@ -1,0 +1,109 @@
+name: Actors
+
+# Tests every changed Actor. On main, pushes the changed Actors to Apify.
+# A push creates or updates a PRIVATE Actor. Publishing to Apify Store and
+# pricing are set by the owner in Apify Console and never happen from here.
+
+on:
+    pull_request:
+    push:
+        branches: [main]
+    workflow_dispatch:
+        inputs:
+            actor:
+                description: 'Actor directory to test and deploy. Leave empty for all.'
+                required: false
+                default: ''
+
+permissions:
+    contents: read
+
+concurrency:
+    group: actors-${{ github.ref }}
+    cancel-in-progress: false
+
+jobs:
+    plan:
+        name: Validate and plan
+        runs-on: ubuntu-latest
+        outputs:
+            test: ${{ steps.plan.outputs.test }}
+            deploy: ${{ steps.plan.outputs.deploy }}
+            has_token: ${{ steps.token.outputs.has_token }}
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  fetch-depth: 0
+            - uses: actions/setup-node@v7
+              with:
+                  node-version: 24
+            - name: Check repository structure
+              run: npm run validate
+            - name: Test tooling
+              run: npm test
+            - name: Decide what to test and deploy
+              id: plan
+              env:
+                  EVENT: ${{ github.event_name }}
+                  BEFORE: ${{ github.event.before }}
+                  BASE_SHA: ${{ github.event.pull_request.base.sha }}
+                  AFTER: ${{ github.sha }}
+                  REQUESTED: ${{ inputs.actor }}
+              run: node scripts/plan.mjs | tee -a "$GITHUB_OUTPUT"
+            - name: Check for the Apify token
+              id: token
+              env:
+                  APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+              run: |
+                  if [ -n "$APIFY_TOKEN" ]; then
+                    echo "has_token=true" >> "$GITHUB_OUTPUT"
+                  else
+                    echo "has_token=false" >> "$GITHUB_OUTPUT"
+                    echo "::notice::The APIFY_TOKEN secret is not set, so nothing is deployed."
+                  fi
+
+    test:
+        name: Test ${{ matrix.actor }}
+        needs: plan
+        if: ${{ needs.plan.outputs.test != '[]' }}
+        runs-on: ubuntu-latest
+        strategy:
+            fail-fast: false
+            matrix:
+                actor: ${{ fromJSON(needs.plan.outputs.test) }}
+        defaults:
+            run:
+                working-directory: actors/${{ matrix.actor }}
+        steps:
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
+              with:
+                  node-version: 24
+                  cache: npm
+                  cache-dependency-path: actors/${{ matrix.actor }}/package-lock.json
+            - run: npm ci
+            - run: npm test
+
+    deploy:
+        name: Deploy ${{ matrix.actor }}
+        needs: [plan, test]
+        if: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.plan.outputs.has_token == 'true' && needs.plan.outputs.deploy != '[]' }}
+        runs-on: ubuntu-latest
+        strategy:
+            fail-fast: false
+            max-parallel: 2
+            matrix:
+                actor: ${{ fromJSON(needs.plan.outputs.deploy) }}
+        steps:
+            - uses: actions/checkout@v7
+            - name: Push Actor to Apify
+              id: push
+              uses: apify/push-actor-action@v1
+              with:
+                  token: ${{ secrets.APIFY_TOKEN }}
+                  working-directory: actors/${{ matrix.actor }}
+            - name: Report build
+              env:
+                  BUILD_ID: ${{ steps.push.outputs.build-id }}
+                  BUILD_STATUS: ${{ steps.push.outputs.build-status }}
+              run: echo "Build $BUILD_ID finished with status $BUILD_STATUS"

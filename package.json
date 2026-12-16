@@ -1,0 +1,14 @@
+{
+    "name": "apify-actors",
+    "private": true,
+    "type": "module",
+    "description": "Portfolio of Apify Store Actors with shared tooling.",
+    "engines": {
+        "node": ">=22.15"
+    },
+    "scripts": {
+        "validate": "node scripts/validate.mjs",
+        "new-actor": "node scripts/new-actor.mjs",
+        "test": "node --test \"scripts/test/*.test.mjs\""
+    }
+}

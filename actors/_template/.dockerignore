@@ -1,0 +1,14 @@
+# local storage
+apify_storage
+crawlee_storage
+storage
+
+# installed files
+node_modules
+
+# not needed in the image
+.git
+.github
+test
+*.md
+!README.md
