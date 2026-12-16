@@ -87,6 +87,8 @@ jobs:
     deploy:
         name: Deploy ${{ matrix.actor }}
         needs: [plan, test]
+        permissions:
+            contents: write
         if: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.plan.outputs.has_token == 'true' && needs.plan.outputs.deploy != '[]' }}
         runs-on: ubuntu-latest
         strategy:
@@ -135,11 +137,24 @@ jobs:
                     curl -fsS -H "$auth" "$store/records/$key" -o "$RUNNER_TEMP/raw/$key.json"
                   done < "$RUNNER_TEMP/keys.txt"
                   echo "raw samples: $(wc -l < "$RUNNER_TEMP/keys.txt")"
-            - name: Upload raw samples
+            # Push the samples as a single commit to the branch samples/<actor>, replacing the
+            # previous ones. Nothing on main changes.
+            - name: Publish raw samples branch
               if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
-              uses: actions/upload-artifact@v4
-              with:
-                  name: raw-samples-${{ matrix.actor }}
-                  path: ${{ runner.temp }}/raw
-                  if-no-files-found: ignore
-                  retention-days: 7
+              env:
+                  ACTOR: ${{ matrix.actor }}
+                  GIT_AUTHOR_NAME: github-actions[bot]
+                  GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+                  GIT_COMMITTER_NAME: github-actions[bot]
+                  GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+              run: |
+                  shopt -s nullglob
+                  files=("$RUNNER_TEMP"/raw/*.json)
+                  if [ ${#files[@]} -eq 0 ]; then echo "no samples"; exit 0; fi
+                  export GIT_INDEX_FILE="$RUNNER_TEMP/samples.index"
+                  for file in "${files[@]}"; do
+                    blob=$(git hash-object -w "$file")
+                    git update-index --add --cacheinfo "100644,$blob,$(basename "$file")"
+                  done
+                  commit=$(git commit-tree "$(git write-tree)" -m "Raw samples from the smoke run of $GITHUB_SHA")
+                  git push -f origin "$commit:refs/heads/samples/$ACTOR"
