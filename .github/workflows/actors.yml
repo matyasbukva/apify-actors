@@ -14,6 +14,11 @@ on:
                 description: 'Actor directory to test and deploy. Leave empty for all.'
                 required: false
                 default: ''
+            staging:
+                description: 'Deploy as a separate PRIVATE Actor named <actor>-staging, from any branch. Public Actors are not touched.'
+                type: boolean
+                required: false
+                default: false
 
 permissions:
     contents: read
@@ -83,21 +88,35 @@ jobs:
                   cache-dependency-path: actors/${{ matrix.actor }}/package-lock.json
             - run: npm ci
             - run: npm test
+              env:
+                  # A staging run exists to capture live samples for new sources, so tests
+                  # that demand those samples are relaxed there and only there.
+                  STAGING: ${{ inputs.staging && '1' || '' }}
 
     deploy:
         name: Deploy ${{ matrix.actor }}
         needs: [plan, test]
         permissions:
             contents: write
-        if: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.plan.outputs.has_token == 'true' && needs.plan.outputs.deploy != '[]' }}
+        if: ${{ ((github.ref == 'refs/heads/main' && github.event_name != 'pull_request') || inputs.staging) && needs.plan.outputs.has_token == 'true' && needs.plan.outputs.deploy != '[]' }}
         runs-on: ubuntu-latest
         strategy:
             fail-fast: false
             max-parallel: 2
             matrix:
                 actor: ${{ fromJSON(needs.plan.outputs.deploy) }}
+        env:
+            # The Actor name on Apify: <actor>, or <actor>-staging for a staging run.
+            TARGET: ${{ inputs.staging && format('{0}-staging', matrix.actor) || matrix.actor }}
         steps:
             - uses: actions/checkout@v7
+            - name: Rename to the staging Actor
+              if: ${{ inputs.staging }}
+              working-directory: actors/${{ matrix.actor }}
+              run: |
+                  node -e "const f='.actor/actor.json';const fs=require('fs');const a=JSON.parse(fs.readFileSync(f,'utf8'));a.name=process.env.TARGET;a.title=a.title+' (staging)';fs.writeFileSync(f,JSON.stringify(a,null,4))"
+                  if [ -f smoke/staging-input.json ]; then cp smoke/staging-input.json smoke/input.json; fi
+                  echo "Deploying as the private Actor $TARGET"
             - name: Push Actor to Apify
               id: push
               uses: apify/push-actor-action@v1
@@ -125,7 +144,7 @@ jobs:
               if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
               env:
                   APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-                  ACTOR: ${{ matrix.actor }}
+                  ACTOR: ${{ env.TARGET }}
               run: |
                   api=https://api.apify.com/v2
                   auth="Authorization: Bearer $APIFY_TOKEN"
@@ -135,6 +154,8 @@ jobs:
                   curl -fsS -H "$auth" "$store/keys?limit=1000" | jq -r '.data.items[].key | select(startswith("RAW-"))' > "$RUNNER_TEMP/keys.txt"
                   while read -r key; do
                     curl -fsS -H "$auth" "$store/records/$key" -o "$RUNNER_TEMP/raw/$key.json"
+                    # XML feeds (Personio) are stored as text.
+                    if head -c 1 "$RUNNER_TEMP/raw/$key.json" | grep -q '<'; then mv "$RUNNER_TEMP/raw/$key.json" "$RUNNER_TEMP/raw/$key.xml"; fi
                   done < "$RUNNER_TEMP/keys.txt"
                   echo "raw samples: $(wc -l < "$RUNNER_TEMP/keys.txt")"
             # Push the samples as a single commit to the branch samples/<actor>, replacing the
@@ -142,14 +163,14 @@ jobs:
             - name: Publish raw samples branch
               if: ${{ hashFiles(format('actors/{0}/smoke/input.json', matrix.actor)) != '' }}
               env:
-                  ACTOR: ${{ matrix.actor }}
+                  ACTOR: ${{ env.TARGET }}
                   GIT_AUTHOR_NAME: github-actions[bot]
                   GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
                   GIT_COMMITTER_NAME: github-actions[bot]
                   GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
               run: |
                   shopt -s nullglob
-                  files=("$RUNNER_TEMP"/raw/*.json)
+                  files=("$RUNNER_TEMP"/raw/*)
                   if [ ${#files[@]} -eq 0 ]; then echo "no samples"; exit 0; fi
                   export GIT_INDEX_FILE="$RUNNER_TEMP/samples.index"
                   for file in "${files[@]}"; do

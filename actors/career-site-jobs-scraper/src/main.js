@@ -4,7 +4,7 @@ import { Actor, log } from 'apify';
 
 import { createFilter } from './filter.js';
 import { redactEmails } from './normalize.js';
-import { resolveCompanies, SYSTEMS } from './resolve.js';
+import { DETECTABLE, resolveCompanies } from './resolve.js';
 
 // Synthetic pay-per-event event that Apify charges for every item pushed to the
 // default dataset. If monetization uses a custom per-job event instead, pass that
@@ -52,14 +52,23 @@ let notFound = 0;
 let failed = 0;
 let stopReason = null;
 
-/** GET a JSON document. Returns null for 404, retries on 429 and 5xx. */
-async function fetchJson(url, attempts = 3) {
+/**
+ * One HTTP request with retries. Returns null for 404 (the board does not exist),
+ * retries on network errors, 429 and 5xx.
+ */
+async function request(url, { method = 'GET', body, accept = 'application/json', as = 'json' } = {}, attempts = 3) {
     for (let attempt = 1; ; attempt += 1) {
         const wait = RETRY_BASE_MS * 2 ** (attempt - 1);
         let response;
         try {
             response = await fetch(url, {
-                headers: { accept: 'application/json', 'user-agent': USER_AGENT },
+                method,
+                headers: {
+                    accept,
+                    'user-agent': USER_AGENT,
+                    ...(body === undefined ? {} : { 'content-type': 'application/json' }),
+                },
+                body: body === undefined ? undefined : JSON.stringify(body),
                 signal: AbortSignal.timeout(30_000),
             });
         } catch (error) {
@@ -67,10 +76,10 @@ async function fetchJson(url, attempts = 3) {
             await sleep(wait);
             continue;
         }
-        if (response.status === 404) return null;
+        if (response.status === 404 || response.status === 410) return null;
         if (response.ok) {
             try {
-                return await response.json();
+                return as === 'text' ? await response.text() : await response.json();
             } catch {
                 throw new Error('the job board returned an unreadable response');
             }
@@ -83,22 +92,53 @@ async function fetchJson(url, attempts = 3) {
     }
 }
 
-/** Keep the first two jobs of a raw response, with email addresses removed. */
+const http = {
+    getJson: (url) => request(url),
+    getText: (url) => request(url, { accept: 'application/xml, text/xml, */*', as: 'text' }),
+    postJson: (url, body) => request(url, { method: 'POST', body }),
+};
+
+// Fields that can name a person (a recruiter, a hiring manager). Never stored, not even in samples.
+const PERSONAL_KEYS = new Set(['creator', 'recruiter', 'hiringManager', 'hiring_manager', 'contact', 'contactPerson']);
+
+/** Keep the first two jobs of a raw response, with email addresses and named people removed. */
 function trimSample(body) {
+    if (typeof body === 'string') {
+        // XML: keep the first two positions.
+        const positions = body.match(/<position>[\s\S]*?<\/position>/g) ?? [];
+        const head = body.slice(0, body.indexOf('<position>') === -1 ? body.length : body.indexOf('<position>'));
+        return redactEmails(positions.length > 0 ? `${head}${positions.slice(0, 2).join('\n')}\n</workzag-jobs>\n` : body);
+    }
     let sample = body;
     if (Array.isArray(body)) sample = body.slice(0, 2);
-    else if (Array.isArray(body?.jobs)) sample = { ...body, jobs: body.jobs.slice(0, 2) };
-    return JSON.parse(redactEmails(JSON.stringify(sample)));
+    else {
+        for (const key of ['jobs', 'content', 'offers', 'jobPostings']) {
+            if (Array.isArray(body?.[key])) sample = { ...sample, [key]: body[key].slice(0, 2) };
+        }
+    }
+    const json = JSON.stringify(sample, (key, value) => (PERSONAL_KEYS.has(key) ? undefined : value));
+    return JSON.parse(redactEmails(json));
+}
+
+async function storeSample(name, body) {
+    if (!debugRawSamples) return;
+    const key = `RAW-${name}`.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 200);
+    const sample = trimSample(body);
+    await Actor.setValue(key, sample, typeof sample === 'string' ? { contentType: 'text/xml; charset=utf-8' } : undefined);
 }
 
 async function loadFrom(system, slug) {
-    const body = await fetchJson(system.listUrl(slug, baseFor(system)));
+    const base = baseFor(system);
+    let body;
+    if (system.load) body = await system.load(slug, http, base);
+    else if (system.format === 'xml') body = await http.getText(system.listUrl(slug, base));
+    else body = await http.getJson(system.listUrl(slug, base));
     if (body === null) return null;
-    if (debugRawSamples) {
-        const key = `RAW-${system.id}-${slug}`.replace(/[^A-Za-z0-9._-]/g, '_').slice(0, 200);
-        await Actor.setValue(key, trimSample(body));
-    }
-    return { system, jobs: system.parse(body, slug) };
+    const jobs = system.parse(body, slug);
+    // A parser returns null when the answer is not a job board at all (for example an HTML page).
+    if (jobs === null) return null;
+    await storeSample(`${system.id}-${slug}`, body);
+    return { system, slug, jobs };
 }
 
 /**
@@ -108,7 +148,7 @@ async function loadFrom(system, slug) {
 async function loadCompany(target) {
     if (target.system) return loadFrom(target.system, target.slug);
 
-    const settled = await Promise.allSettled(SYSTEMS.map((system) => loadFrom(system, target.slug)));
+    const settled = await Promise.allSettled(DETECTABLE.map((system) => loadFrom(system, target.slug)));
     const found = settled.filter((entry) => entry.status === 'fulfilled' && entry.value).map((entry) => entry.value);
     const withJobs = found.find((result) => result.jobs.length > 0);
     if (withJobs) return withJobs;
@@ -147,6 +187,42 @@ async function save(jobs) {
     return batch.length;
 }
 
+/**
+ * Some systems list jobs without their descriptions and need one more request per job.
+ * Only jobs that can still be saved are fetched, a few at a time. A job whose detail
+ * cannot be loaded is kept without a description.
+ */
+async function withDetails(system, slug, jobs) {
+    const room = Math.max(0, Math.min(maxItems - saved, affordableItems()));
+    const wanted = jobs.slice(0, room);
+    let sampled = false;
+    let missing = 0;
+    const out = new Array(wanted.length);
+    let next = 0;
+    async function detailWorker() {
+        while (next < wanted.length && !stopReason) {
+            const index = next++;
+            const item = wanted[index];
+            try {
+                const body = await http.getJson(system.detailUrl(item.__ref, slug, baseFor(system)));
+                if (body === null) throw new Error('not found');
+                // Sample the first job's detail, so it matches the first job of the list sample.
+                if (index === 0 && !sampled) {
+                    sampled = true;
+                    await storeSample(`${system.id}-${slug}-detail`, body);
+                }
+                out[index] = system.applyDetail(item, body);
+            } catch {
+                missing += 1;
+                out[index] = item;
+            }
+        }
+    }
+    await Promise.all(Array.from({ length: Math.min(4, wanted.length) }, detailWorker));
+    if (missing > 0) log.warning(`${slug} (${system.label}): ${missing} job description${missing === 1 ? '' : 's'} could not be loaded.`);
+    return out.filter(Boolean);
+}
+
 async function handle(target) {
     let result;
     try {
@@ -162,10 +238,14 @@ async function handle(target) {
         return;
     }
 
-    const scrapedAt = new Date().toISOString();
     let jobs = result.jobs.filter(keep);
     if (maxItemsPerCompany > 0) jobs = jobs.slice(0, maxItemsPerCompany);
-    jobs = jobs.map((item) => ({
+    if (result.system.hasDetails && includeDescription && jobs.length > 0) {
+        jobs = await withDetails(result.system, result.slug, jobs);
+    }
+
+    const scrapedAt = new Date().toISOString();
+    jobs = jobs.map(({ __ref, ...item }) => ({
         ...item,
         descriptionText: includeDescription ? item.descriptionText : null,
         descriptionHtml: includeDescription && includeDescriptionHtml ? item.descriptionHtml : null,

@@ -1,0 +1,16 @@
+{
+    "jobPostingInfo": {
+        "id": "abc123",
+        "title": "Senior Mechanical Engineer",
+        "jobDescription": "<p>Design cooling systems.</p><ul><li>CAD</li></ul>",
+        "location": "US, CA, Santa Clara",
+        "additionalLocations": ["US, TX, Austin"],
+        "postedOn": "Posted 3 Days Ago",
+        "startDate": "2026-12-13",
+        "timeType": "Full time",
+        "jobReqId": "JR100",
+        "country": { "descriptor": "United States of America", "id": "bc33aa3152ec42d4995f4791a106ed09" },
+        "externalUrl": "https://acme.wd5.myworkdayjobs.com/AcmeCareers/job/US-CA-Santa-Clara/Senior-Mechanical-Engineer_JR100"
+    },
+    "hiringOrganization": { "name": "Acme Corporation", "url": "" }
+}

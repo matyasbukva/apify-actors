@@ -1,10 +1,18 @@
 import { ashby } from './systems/ashby.js';
 import { greenhouse } from './systems/greenhouse.js';
 import { lever } from './systems/lever.js';
+import { personio } from './systems/personio.js';
+import { recruitee } from './systems/recruitee.js';
+import { smartrecruiters } from './systems/smartrecruiters.js';
+import { workable } from './systems/workable.js';
+import { workday } from './systems/workday.js';
 
-/** Supported career systems, in the order they are tried for a bare company name. */
-export const SYSTEMS = [greenhouse, lever, ashby];
+/** Supported career systems. For a bare company name they are tried in this order. */
+export const SYSTEMS = [greenhouse, lever, ashby, workable, recruitee, smartrecruiters, personio, workday];
+/** Systems that can be found from a company name alone. */
+export const DETECTABLE = SYSTEMS.filter((system) => system.detectable !== false);
 const BY_ID = new Map(SYSTEMS.map((system) => [system.id, system]));
+const NAMES = 'Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee or Personio';
 
 const SLUG = /^[A-Za-z0-9][A-Za-z0-9._ -]{0,99}$/;
 
@@ -27,9 +35,9 @@ export function resolveCompany(raw) {
         }
         for (const system of SYSTEMS) {
             const slug = system.slugFromUrl(url);
-            if (slug && SLUG.test(slug)) return { input, slug, system };
+            if (slug && (system.slugPattern ?? SLUG).test(slug)) return { input, slug, system };
         }
-        return { input, error: 'URL is not a Greenhouse, Lever or Ashby job board' };
+        return { input, error: `URL is not a ${NAMES} job board` };
     }
 
     const prefixed = /^([a-z]+):(.+)$/i.exec(input);
@@ -37,7 +45,10 @@ export function resolveCompany(raw) {
         const system = BY_ID.get(prefixed[1].toLowerCase());
         const slug = prefixed[2].trim();
         if (!system) return { input, error: `unknown system "${prefixed[1]}"` };
-        if (!SLUG.test(slug)) return { input, error: 'company name has unsupported characters' };
+        if (system.slugPattern && !system.slugPattern.test(slug)) {
+            return { input, error: 'for Workday, paste the career site URL (https://company.wd5.myworkdayjobs.com/Site)' };
+        }
+        if (!(system.slugPattern ?? SLUG).test(slug)) return { input, error: 'company name has unsupported characters' };
         return { input, slug, system };
     }
 

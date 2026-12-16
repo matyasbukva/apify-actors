@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+  <position>
+    <id>1500100</id>
+    <subcompany>Acme GmbH</subcompany>
+    <office>Berlin</office>
+    <additionalOffices>
+      <office>Hamburg</office>
+    </additionalOffices>
+    <department>Engineering</department>
+    <recruitingCategory>Software</recruitingCategory>
+    <name>Frontend Developer (m/w/d)</name>
+    <jobDescriptions>
+      <jobDescription>
+        <name>Your tasks</name>
+        <value><![CDATA[<ul><li>Build the web app</li></ul>]]></value>
+      </jobDescription>
+      <jobDescription>
+        <name>Your profile</name>
+        <value><![CDATA[<p>TypeScript &amp; React. Questions: hr@acme.example</p>]]></value>
+      </jobDescription>
+    </jobDescriptions>
+    <employmentType>permanent</employmentType>
+    <seniority>experienced</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>2-5</yearsOfExperience>
+    <createdAt>2026-12-05T08:00:00+00:00</createdAt>
+  </position>
+  <position>
+    <id>1500101</id>
+    <subcompany>Acme GmbH</subcompany>
+    <office>Remote</office>
+    <department>People</department>
+    <name>Working Student HR</name>
+    <jobDescriptions>
+      <jobDescription>
+        <name>About</name>
+        <value><![CDATA[<p>Support our HR team.</p>]]></value>
+      </jobDescription>
+    </jobDescriptions>
+    <employmentType>working_student</employmentType>
+    <schedule>part-time</schedule>
+    <createdAt>2026-09-01T08:00:00+00:00</createdAt>
+  </position>
+</workzag-jobs>

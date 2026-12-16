@@ -19,6 +19,8 @@ const fixture = (name) => readFile(new URL(`./fixtures/${name}.json`, import.met
 let server;
 let baseUrl;
 let flakyHits = 0;
+const WORKDAY = '/workday/acme.wd5.myworkdayjobs.com/wday/cxs/acme/AcmeCareers';
+const workdayBodies = [];
 
 before(async () => {
     const routes = new Map([
@@ -28,7 +30,14 @@ before(async () => {
         // "solo" exists only on Ashby, to exercise system detection for a bare name.
         ['/ashby/posting-api/job-board/solo', await fixture('ashby')],
         ['/greenhouse/v1/boards/empty/jobs', JSON.stringify({ jobs: [] })],
+        ['/workable/api/v1/widget/accounts/acme', await fixture('workable')],
+        ['/recruitee/acme/api/offers/', await fixture('recruitee')],
+        ['/smartrecruiters/v1/companies/acme/postings', await fixture('smartrecruiters')],
+        ['/smartrecruiters/v1/companies/acme/postings/744000100000001', await fixture('smartrecruiters-detail')],
+        [`${WORKDAY}/job/US-CA-Santa-Clara/Senior-Mechanical-Engineer_JR100`, await fixture('workday-detail')],
     ]);
+    routes.set('workday-list', await fixture('workday'));
+    const xml = await readFile(new URL('./fixtures/personio.xml', import.meta.url), 'utf8');
     server = createServer((req, res) => {
         const { pathname } = new URL(req.url, 'http://localhost');
         if (pathname === '/lever/v0/postings/flaky') {
@@ -38,6 +47,20 @@ before(async () => {
             return res.writeHead(200, { 'content-type': 'application/json' }).end(routes.get('/lever/v0/postings/acme'));
         }
         if (pathname === '/lever/v0/postings/broken') return res.writeHead(500).end('error');
+        if (pathname === '/personio/acme/xml') return res.writeHead(200, { 'content-type': 'text/xml' }).end(xml);
+        // An unknown Personio name answers with an ordinary web page, not a 404.
+        if (pathname.startsWith('/personio/')) return res.writeHead(200, { 'content-type': 'text/html' }).end('<html>Not found</html>');
+        if (req.method === 'POST' && pathname === `${WORKDAY}/jobs`) {
+            let raw = '';
+            req.on('data', (chunk) => {
+                raw += chunk;
+            });
+            req.on('end', () => {
+                workdayBodies.push(JSON.parse(raw));
+                res.writeHead(200, { 'content-type': 'application/json' }).end(routes.get('workday-list'));
+            });
+            return undefined;
+        }
         const body = routes.get(pathname);
         if (!body) return res.writeHead(404, { 'content-type': 'application/json' }).end('{"ok":false}');
         return res.writeHead(200, { 'content-type': 'application/json' }).end(body);
@@ -77,7 +100,10 @@ async function runActor(input, env = {}) {
         const kvDir = join(storageDir, 'key_value_stores', 'default');
         const records = (await readdir(kvDir).catch(() => [])).filter((name) => name.startsWith('RAW-') && !name.includes('__metadata__')).sort();
         const raw = {};
-        for (const name of records) raw[name] = JSON.parse(await readFile(join(kvDir, name), 'utf8'));
+        for (const name of records) {
+            const content = await readFile(join(kvDir, name), 'utf8');
+            raw[name.replace(/\.(json|xml)$/, '')] = content.trimStart().startsWith('<') ? content : JSON.parse(content);
+        }
         return { items, log: stdout + stderr, raw };
     } finally {
         await rm(storageDir, { recursive: true, force: true });
@@ -173,4 +199,62 @@ test('fails with a clear message when no usable company is given', async () => {
         assert.match(`${error.stdout}${error.stderr}`, /"companies" must contain at least one company name or job board URL/);
         return true;
     });
+});
+
+test('collects jobs from the five newer systems, with per-job details where needed', async () => {
+    const { items, log } = await runActor({
+        companies: [
+            'https://apply.workable.com/acme/',
+            'https://acme.recruitee.com/',
+            'smartrecruiters:acme',
+            'https://acme.jobs.personio.de/',
+            'https://acme.wd5.myworkdayjobs.com/en-US/AcmeCareers',
+        ],
+    });
+    const bySource = (source) => items.filter((item) => item.source === source);
+    assert.equal(bySource('workable').length, 2);
+    assert.equal(bySource('recruitee').length, 2);
+    assert.equal(bySource('smartrecruiters').length, 2);
+    assert.equal(bySource('personio').length, 2);
+    assert.equal(bySource('workday').length, 3);
+    for (const item of items) {
+        assert.ok(!('__ref' in item), 'internal fields are not saved');
+        assert.ok(item.title && item.url);
+    }
+
+    const [account] = bySource('smartrecruiters');
+    assert.match(account.descriptionText, /Close deals/);
+    assert.equal(bySource('smartrecruiters')[1].descriptionText, null, 'a missing detail keeps the job');
+
+    const engineer = bySource('workday').find((item) => item.title === 'Senior Mechanical Engineer');
+    assert.equal(engineer.descriptionText, 'Design cooling systems.\nCAD');
+    assert.equal(engineer.companyName, 'Acme Corporation');
+    assert.ok(workdayBodies.every((body) => body.limit === 20 && body.searchText === ''));
+    assert.match(log, /2 job descriptions could not be loaded/);
+    assert.match(log, /Saved 11 jobs from 5 of 5 companies\./);
+    assert.ok(!JSON.stringify(items).includes('Recruiter'));
+});
+
+test('does not fetch descriptions when they are switched off, and reports an unknown Personio name', async () => {
+    workdayBodies.length = 0;
+    const { items, log } = await runActor({
+        companies: ['https://acme.wd5.myworkdayjobs.com/AcmeCareers', 'personio:nobody'],
+        includeDescription: false,
+    });
+    assert.equal(items.length, 3);
+    assert.ok(items.every((item) => item.descriptionText === null));
+    assert.doesNotMatch(log, /could not be loaded/);
+    assert.match(log, /No job board found for "personio:nobody"/);
+});
+
+test('fetches details only for jobs that will be saved', async () => {
+    const { items } = await runActor({ companies: ['https://acme.wd5.myworkdayjobs.com/AcmeCareers'], maxItems: 1 });
+    assert.equal(items.length, 1);
+    assert.equal(items[0].descriptionText, 'Design cooling systems.\nCAD');
+});
+
+test('stores samples of list and detail answers without named people', async () => {
+    const { raw } = await runActor({ companies: ['smartrecruiters:acme', 'personio:acme'], debugRawSamples: true });
+    assert.deepEqual(Object.keys(raw).sort(), ['RAW-personio-acme', 'RAW-smartrecruiters-acme', 'RAW-smartrecruiters-acme-detail']);
+    assert.ok(!JSON.stringify(raw).includes('Recruiter'));
 });

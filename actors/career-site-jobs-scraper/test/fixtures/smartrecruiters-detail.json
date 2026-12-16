@@ -1,0 +1,15 @@
+{
+    "id": "744000100000001",
+    "name": "Account Executive",
+    "postingUrl": "https://jobs.smartrecruiters.com/Acme/744000100000001-account-executive",
+    "applyUrl": "https://jobs.smartrecruiters.com/Acme/744000100000001-account-executive?oga=true",
+    "jobAd": {
+        "sections": {
+            "companyDescription": { "title": "Company Description", "text": "<p>We make anvils.</p>" },
+            "jobDescription": { "title": "Job Description", "text": "<p>Close deals.</p>" },
+            "qualifications": { "title": "Qualifications", "text": "<ul><li>3 years in sales</li></ul>" },
+            "additionalInformation": { "title": "Additional Information", "text": "" }
+        }
+    },
+    "creator": { "name": "Jane Recruiter" }
+}

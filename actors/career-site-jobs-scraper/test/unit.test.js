@@ -125,8 +125,9 @@ test('company inputs are resolved from URLs, prefixes and bare names', () => {
     assert.deepEqual(pick(resolveCompany('acme')), [null, 'acme']);
     assert.deepEqual(pick(resolveCompany({ url: 'https://jobs.lever.co/acme' })), ['lever', 'acme']);
 
-    assert.match(resolveCompany('https://example.com/careers').error, /not a Greenhouse, Lever or Ashby/);
-    assert.match(resolveCompany('workday:acme').error, /unknown system/);
+    assert.match(resolveCompany('https://example.com/careers').error, /not a Greenhouse, Lever, Ashby, Workday/);
+    assert.match(resolveCompany('taleo:acme').error, /unknown system/);
+    assert.match(resolveCompany('workday:acme').error, /paste the career site URL/);
     assert.match(resolveCompany('acme/../x').error, /unsupported characters/);
     assert.match(resolveCompany('').error, /empty/);
 

@@ -1,0 +1,28 @@
+{
+    "total": 3,
+    "jobPostings": [
+        {
+            "title": "Senior Mechanical Engineer",
+            "externalPath": "/job/US-CA-Santa-Clara/Senior-Mechanical-Engineer_JR100",
+            "locationsText": "US, CA, Santa Clara",
+            "postedOn": "Posted 3 Days Ago",
+            "bulletFields": ["JR100"]
+        },
+        {
+            "title": "Supply Chain Analyst",
+            "externalPath": "/job/Germany-Munich/Supply-Chain-Analyst_JR101",
+            "locationsText": "2 Locations",
+            "postedOn": "Posted 30+ Days Ago",
+            "remoteType": "Hybrid",
+            "bulletFields": ["JR101"]
+        },
+        {
+            "title": "Technical Writer",
+            "externalPath": "/job/Remote-US/Technical-Writer_JR102",
+            "locationsText": "Remote, US",
+            "postedOn": "Posted Today",
+            "remoteType": "Fully Remote",
+            "bulletFields": ["JR102"]
+        }
+    ]
+}
