@@ -1,4 +1,4 @@
-import { decodeEntities, htmlToText, job } from '../normalize.js';
+import { decodeEntities, htmlToText, job, payInterval } from '../normalize.js';
 
 /**
  * Greenhouse Job Board API (public, documented, no authentication):
@@ -38,7 +38,8 @@ export const greenhouse = {
                 salaryMin: pay?.min_cents != null ? Number(pay.min_cents) / 100 : null,
                 salaryMax: pay?.max_cents != null ? Number(pay.max_cents) / 100 : null,
                 salaryCurrency: pay?.currency_type,
-                salaryInterval: pay ? 'year' : null,
+                // The range has no unit field; its title usually says ("Annual Base Pay", "Hourly Rate").
+                salaryInterval: pay ? (payInterval(pay.title) ?? 'year') : null,
                 postedAt: item.first_published ?? item.updated_at,
                 updatedAt: item.updated_at,
                 url: item.absolute_url,
