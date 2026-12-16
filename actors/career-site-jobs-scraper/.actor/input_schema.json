@@ -1,0 +1,84 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "Career Site Jobs Scraper input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "companies": {
+            "title": "Companies",
+            "type": "array",
+            "description": "One company per line. Paste a career page URL (boards.greenhouse.io/acme, jobs.lever.co/acme, jobs.ashbyhq.com/acme), or write system:company (for example greenhouse:acme), or just the company's board name and the system is detected for you.",
+            "editor": "stringList",
+            "prefill": ["https://jobs.ashbyhq.com/ashby", "greenhouse:greenhouse"]
+        },
+        "keywords": {
+            "title": "Title keywords",
+            "type": "array",
+            "description": "Keep only jobs whose title contains at least one of these words or phrases. Not case sensitive. Leave empty for all jobs.",
+            "editor": "stringList",
+            "sectionCaption": "Filters",
+            "sectionDescription": "Jobs removed by a filter are not saved and not charged."
+        },
+        "excludeKeywords": {
+            "title": "Exclude title keywords",
+            "type": "array",
+            "description": "Drop jobs whose title contains any of these words or phrases.",
+            "editor": "stringList"
+        },
+        "locations": {
+            "title": "Locations",
+            "type": "array",
+            "description": "Keep only jobs whose location or country contains at least one of these, for example Berlin, Germany or United States.",
+            "editor": "stringList"
+        },
+        "remoteOnly": {
+            "title": "Remote jobs only",
+            "type": "boolean",
+            "description": "Keep only jobs that the company marks as remote.",
+            "default": false
+        },
+        "postedWithinDays": {
+            "title": "Posted within days",
+            "type": "integer",
+            "description": "Keep only jobs published in the last N days. Leave empty for no date limit. Jobs without a posting date are left out when this is set.",
+            "minimum": 1,
+            "unit": "days"
+        },
+        "includeDescription": {
+            "title": "Include job description",
+            "type": "boolean",
+            "description": "Add the full description as plain text. Turn off for smaller, faster results.",
+            "default": true,
+            "sectionCaption": "Output"
+        },
+        "includeDescriptionHtml": {
+            "title": "Also include description as HTML",
+            "type": "boolean",
+            "description": "Add the original HTML of the description next to the plain text.",
+            "default": false
+        },
+        "maxItems": {
+            "title": "Maximum jobs",
+            "type": "integer",
+            "description": "The run stops after saving this many jobs in total. Use it to cap the cost of a run.",
+            "default": 1000,
+            "minimum": 1
+        },
+        "maxItemsPerCompany": {
+            "title": "Maximum jobs per company",
+            "type": "integer",
+            "description": "Save at most this many jobs for each company. 0 means no limit.",
+            "default": 0,
+            "minimum": 0
+        },
+        "maxConcurrency": {
+            "title": "Companies in parallel",
+            "type": "integer",
+            "description": "How many companies are loaded at the same time.",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 20
+        }
+    },
+    "required": ["companies"]
+}

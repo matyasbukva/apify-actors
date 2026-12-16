@@ -1,0 +1,17 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "career-site-jobs-scraper",
+    "title": "Career Site Jobs Scraper: Greenhouse, Lever & Ashby",
+    "description": "Get every open job from company career sites on Greenhouse, Lever and Ashby in one clean format: title, department, location, remote flag, salary range, posting date, apply link and full description. Filter by keyword, location, remote and date. No login or API key.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024,
+    "inputSchema": "./input_schema.json",
+    "outputSchema": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

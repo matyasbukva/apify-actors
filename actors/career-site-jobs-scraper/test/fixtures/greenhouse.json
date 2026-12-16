@@ -1,0 +1,31 @@
+{
+    "jobs": [
+        {
+            "id": 4011,
+            "title": "Senior Data Engineer ",
+            "updated_at": "2026-12-10T09:15:00-05:00",
+            "first_published": "2026-11-28T08:00:00-05:00",
+            "absolute_url": "https://boards.greenhouse.io/acme/jobs/4011",
+            "company_name": "Acme Robotics",
+            "location": { "name": "Berlin, Germany" },
+            "departments": [{ "id": 1, "name": "Engineering" }],
+            "offices": [{ "id": 9, "name": "Berlin", "location": "Berlin, Germany" }],
+            "content": "&lt;p&gt;Build &amp;amp; run our data platform.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Python&lt;/li&gt;&lt;li&gt;SQL&lt;/li&gt;&lt;/ul&gt;",
+            "pay_input_ranges": [
+                { "min_cents": 9000000, "max_cents": 12000000, "currency_type": "EUR", "title": "Base salary" }
+            ]
+        },
+        {
+            "id": 4012,
+            "title": "Support Specialist",
+            "updated_at": "2026-10-01T10:00:00-04:00",
+            "absolute_url": "https://boards.greenhouse.io/acme/jobs/4012",
+            "company_name": "Acme Robotics",
+            "location": { "name": "Remote - US" },
+            "departments": [],
+            "offices": [],
+            "content": "&lt;p&gt;Help customers.&lt;/p&gt;"
+        }
+    ],
+    "meta": { "total": 2 }
+}

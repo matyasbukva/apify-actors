@@ -1,0 +1,18 @@
+{
+    "name": "career-site-jobs-scraper",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "description": "Open jobs from company career sites on Greenhouse, Lever and Ashby in one format.",
+    "engines": {
+        "node": ">=22.15"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "apify": "^4.0.0",
+        "cheerio": "^1.2.0"
+    }
+}

@@ -1,0 +1,34 @@
+[
+    {
+        "id": "0a1b2c3d-0000-4000-8000-000000000001",
+        "text": "Product Designer",
+        "categories": {
+            "commitment": "Full-time",
+            "department": "Design",
+            "team": "Product Design",
+            "location": "London",
+            "allLocations": ["London", "Amsterdam"]
+        },
+        "country": "GB",
+        "workplaceType": "hybrid",
+        "createdAt": 1796083200000,
+        "description": "<div>Design our apps.</div>",
+        "descriptionPlain": "Design our apps.",
+        "lists": [{ "text": "You will", "content": "<li>Run research</li><li>Ship designs</li>" }],
+        "additional": "<div>We are an equal opportunity employer.</div>",
+        "additionalPlain": "We are an equal opportunity employer.",
+        "hostedUrl": "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-000000000001",
+        "applyUrl": "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-000000000001/apply",
+        "salaryRange": { "min": 60000, "max": 80000, "currency": "gbp", "interval": "per-year-salary" }
+    },
+    {
+        "id": "0a1b2c3d-0000-4000-8000-000000000002",
+        "text": "Backend Engineer",
+        "categories": { "commitment": "Contract", "team": "Platform", "location": "Remote" },
+        "workplaceType": "remote",
+        "createdAt": 1790812800000,
+        "description": "<div>Build APIs.</div>",
+        "hostedUrl": "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-000000000002",
+        "applyUrl": "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-000000000002/apply"
+    }
+]
