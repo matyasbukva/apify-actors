@@ -109,3 +109,20 @@ For comparison, the Store-wide median price of the main result event was 2.50 US
 
 Cover the categories not reached this time, and look inside the jobs market for a framing that
 is not yet crowded (region, seniority, or industry feeds built on the same engine).
+
+## Scan of 16 December 2026, afternoon: demand among the most used Actors
+
+Method: the 135 most popular Store Actors (positions 46 to 180), read through the connector,
+filtered by the guardrails (no personal data, no logins, no paid proxies).
+
+- **Jobs are the strongest market that passes the guardrails.** LinkedIn job Actors have
+  11,197, 4,553 and 3,303 monthly users; Indeed Actors 1,777 (rated 3.01 from 66 reviews),
+  1,465 and 1,449; `fantastic-jobs/career-site-job-listing-api` 1,652 monthly users at
+  12 USD per 1,000. LinkedIn and Indeed need anti-bot work or proxies, so they stay out.
+- **Proposal:** extend `career-site-jobs-scraper` with Workday (public JSON endpoint, the
+  system most large employers use), then SmartRecruiters, Workable, Recruitee and Personio.
+  Pitch: the coverage of the 12 USD Actors at 2 USD.
+- Google Ads Transparency now has two strong Actors (1,755 and 1,592 monthly users). Candidate
+  3 stays on hold.
+- Strong demand but blocked by the guardrails: Amazon reviews (login wall), YouTube transcripts
+  (residential proxies), review sites (reviewer names), social media (personal data).
