@@ -1,0 +1,306 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 5000,
+  "content": [
+    {
+      "id": "744000167812259",
+      "name": "Monteur und Lagerist (w/m/div.) – befristet",
+      "uuid": "86568b4e-c97f-4ae4-bd0d-cbd3f04f4c03",
+      "jobAdId": "87615d89-3286-4369-be8b-2425b0bfeeb6",
+      "defaultJobAd": true,
+      "refNumber": "REF303638S",
+      "company": {
+        "identifier": "BoschGroup",
+        "name": "Bosch Group"
+      },
+      "releasedDate": "2026-12-18T06:54:50.488Z",
+      "location": {
+        "city": "Wernau (Neckar)",
+        "region": "BW",
+        "country": "de",
+        "address": "Junkersstraße 20-24",
+        "postalCode": "73249",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "48.6880154",
+        "longitude": "9.42005",
+        "fullLocation": "Wernau (Neckar), BW, Germany"
+      },
+      "industry": {
+        "id": "mechanical_engineering",
+        "label": "Mechanical Or Industrial Engineering"
+      },
+      "department": {},
+      "function": {
+        "id": "production",
+        "label": "Production"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "associate",
+        "label": "Associate"
+      },
+      "customField": [
+        {
+          "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+          "fieldLabel": "Contract type",
+          "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+          "valueLabel": "Limited"
+        },
+        {
+          "fieldId": "5abe28e96d8bc56863dd9746",
+          "fieldLabel": "Tariff Area",
+          "valueId": "91e4d6ce-4a5d-4c76-9549-402fdd4a626c",
+          "valueLabel": "Baden-Württemberg"
+        },
+        {
+          "fieldId": "586a99b5e4b0daa006ae1079",
+          "fieldLabel": "Working Location",
+          "valueId": "4bff25fb-1275-4bea-aa34-15a84a58aff0",
+          "valueLabel": "Wernau"
+        },
+        {
+          "fieldId": "5abe295a6d8bc56863dd9747",
+          "fieldLabel": "Global Salary Level",
+          "valueId": "4319a4d2-6690-4a34-ac0f-9d8c126f1af2",
+          "valueLabel": "Junior/ Lower Tariff"
+        },
+        {
+          "fieldId": "69ca83a2489188782a1e9f87",
+          "fieldLabel": "Direct Or Indirect",
+          "valueId": "0d8b2ae9-fc67-447b-9165-201f59f71e90",
+          "valueLabel": "Direct"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "de",
+          "valueLabel": "Germany"
+        },
+        {
+          "fieldId": "6463ef12c9dd3a37c45b3d41",
+          "fieldLabel": "Select one of the following StepStone products",
+          "valueId": "5399d0d4-956e-436e-ba81-842047ab2b2f",
+          "valueLabel": "Blue Collar: Select Plus"
+        },
+        {
+          "fieldId": "586a9b22e4b05fd937b8609a",
+          "fieldLabel": "Local Grade",
+          "valueId": "efb82f53-76c8-4125-9112-0b23d290bbf1",
+          "valueLabel": "03 (BW)"
+        },
+        {
+          "fieldId": "5aca30e46d8bc56863dd98d8",
+          "fieldLabel": "Tags",
+          "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+          "valueLabel": "Please enter Career Site Tags"
+        },
+        {
+          "fieldId": "586a997ee4b05fd937b86098",
+          "fieldLabel": "Legal Entity(acronym)",
+          "valueId": "19c582cd-f2eb-4da7-97eb-eda833b01536",
+          "valueLabel": "HCDE"
+        },
+        {
+          "fieldId": "6463ee88f4ba4e3063baf201",
+          "fieldLabel": "Do you want to publish on StepStone?",
+          "valueId": "2237b973-e7eb-4ef8-af79-18f23b23d8a3",
+          "valueLabel": "Yes"
+        },
+        {
+          "fieldId": "5abe29f9b60a5e486a2d9b1c",
+          "fieldLabel": "Working hours",
+          "valueId": "ff7c69f3-f89c-498c-9a0e-25f4dad301d4",
+          "valueLabel": "Full-time and/or part-time"
+        },
+        {
+          "fieldId": "586a9995e4b0daa006ae1078",
+          "fieldLabel": "Legal Entity",
+          "valueId": "504e3e05-91a3-4db3-b9f9-a80efd5d3f84",
+          "valueLabel": "Bosch Thermotechnik GmbH"
+        },
+        {
+          "fieldId": "691cf1c93001c782b9560ab7",
+          "fieldLabel": "Division full name",
+          "valueId": "65a82db8-6dd3-40f0-a812-01522dc95503",
+          "valueLabel": "Home Comfort"
+        },
+        {
+          "fieldId": "5abe27936d8bc56863dd9745",
+          "fieldLabel": "Position type",
+          "valueId": "e1a146c4-6212-4f0d-b2f6-060dd801354f",
+          "valueLabel": "Blue-collar workers"
+        },
+        {
+          "fieldId": "586a971ee4b0daa006ae1077",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "Bosch Group"
+        },
+        {
+          "fieldId": "586a996ce4b05fd937b86097",
+          "fieldLabel": "Working Country",
+          "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+          "valueLabel": "Germany"
+        },
+        {
+          "fieldId": "586a99a5e4b05fd937b86099",
+          "fieldLabel": "Division",
+          "valueId": "TT",
+          "valueLabel": "HC"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167812259",
+      "language": {
+        "code": "de",
+        "label": "German",
+        "labelNative": "Deutsch"
+      }
+    },
+    {
+      "id": "744000167811419",
+      "name": "Marketing & Business Strategy Manager_BMG",
+      "uuid": "27f1f401-e7c6-4d04-a65d-f54c6c861dbb",
+      "jobAdId": "7923f5bd-bc07-40a6-b35f-f8b7db874f01",
+      "defaultJobAd": true,
+      "refNumber": "REF303669F",
+      "company": {
+        "identifier": "BoschGroup",
+        "name": "Bosch Group"
+      },
+      "releasedDate": "2026-12-18T06:43:01.626Z",
+      "location": {
+        "city": "Suzhou",
+        "region": "Jiangsu",
+        "country": "cn",
+        "postalCode": "215000",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "31.299",
+        "longitude": "120.5853",
+        "fullLocation": "Suzhou, Jiangsu, China"
+      },
+      "industry": {
+        "id": "automotive",
+        "label": "Automotive"
+      },
+      "department": {},
+      "function": {
+        "id": "engineering",
+        "label": "Engineering"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "associate",
+        "label": "Associate"
+      },
+      "customField": [
+        {
+          "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+          "fieldLabel": "Contract type",
+          "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+          "valueLabel": "Limited"
+        },
+        {
+          "fieldId": "5abe28e96d8bc56863dd9746",
+          "fieldLabel": "Tariff Area",
+          "valueId": "33fa4f4b-08d7-4ea6-b5fe-d0ce453f899d",
+          "valueLabel": "China Local Grades"
+        },
+        {
+          "fieldId": "586a99b5e4b0daa006ae1079",
+          "fieldLabel": "Working Location",
+          "valueId": "Suzhou",
+          "valueLabel": "Suzhou"
+        },
+        {
+          "fieldId": "5abe295a6d8bc56863dd9747",
+          "fieldLabel": "Global Salary Level",
+          "valueId": "f7d1bb24-614b-4890-bceb-5a77a4d98279",
+          "valueLabel": "SL1"
+        },
+        {
+          "fieldId": "69ca83a2489188782a1e9f87",
+          "fieldLabel": "Direct Or Indirect",
+          "valueId": "1aefbf4c-c10a-422e-a975-a504a7117792",
+          "valueLabel": "Indirect"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "cn",
+          "valueLabel": "China"
+        },
+        {
+          "fieldId": "586a9b22e4b05fd937b8609a",
+          "fieldLabel": "Local Grade",
+          "valueId": "CN_SL1",
+          "valueLabel": "CN_SL1"
+        },
+        {
+          "fieldId": "586a997ee4b05fd937b86098",
+          "fieldLabel": "Legal Entity(acronym)",
+          "valueId": "RBAC",
+          "valueLabel": "RBAC"
+        },
+        {
+          "fieldId": "5abe29f9b60a5e486a2d9b1c",
+          "fieldLabel": "Working hours",
+          "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+          "valueLabel": "Full-time"
+        },
+        {
+          "fieldId": "586a9995e4b0daa006ae1078",
+          "fieldLabel": "Legal Entity",
+          "valueId": "Bosch Automotive Products (Suzhou) Co., Ltd.",
+          "valueLabel": "Bosch Automotive Products (Suzhou) Co., Ltd."
+        },
+        {
+          "fieldId": "691cf1c93001c782b9560ab7",
+          "fieldLabel": "Division full name",
+          "valueId": "7d61f9d5-490d-4a6d-8789-ce2c3807725c",
+          "valueLabel": "Bosch Manufacturing Solutions"
+        },
+        {
+          "fieldId": "5abe27936d8bc56863dd9745",
+          "fieldLabel": "Position type",
+          "valueId": "c7b4da31-6f38-405a-b2e8-08a76e3c3f2c",
+          "valueLabel": "Professional"
+        },
+        {
+          "fieldId": "586a971ee4b0daa006ae1077",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "Bosch Group"
+        },
+        {
+          "fieldId": "586a996ce4b05fd937b86097",
+          "fieldLabel": "Working Country",
+          "valueId": "CN",
+          "valueLabel": "China"
+        },
+        {
+          "fieldId": "586a99a5e4b05fd937b86099",
+          "fieldLabel": "Division",
+          "valueId": "debdf1c8-fafc-4094-a037-8997edcb3f0f",
+          "valueLabel": "BMG"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167811419",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    }
+  ]
+}

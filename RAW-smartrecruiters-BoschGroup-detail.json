@@ -1,0 +1,188 @@
+{
+  "id": "744000167812259",
+  "name": "Monteur und Lagerist (w/m/div.) – befristet",
+  "uuid": "86568b4e-c97f-4ae4-bd0d-cbd3f04f4c03",
+  "jobId": "b4e17ab1-3109-4f45-89be-f7430fb5bd68",
+  "jobAdId": "87615d89-3286-4369-be8b-2425b0bfeeb6",
+  "defaultJobAd": true,
+  "refNumber": "REF303638S",
+  "company": {
+    "name": "Bosch Group",
+    "identifier": "BoschGroup"
+  },
+  "location": {
+    "city": "Wernau (Neckar)",
+    "region": "BW",
+    "country": "de",
+    "address": "Junkersstraße 20-24",
+    "postalCode": "73249",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "48.6880154",
+    "longitude": "9.42005",
+    "fullLocation": "Wernau (Neckar), BW, Germany"
+  },
+  "customField": [
+    {
+      "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+      "fieldLabel": "Contract type",
+      "valueId": "98487475-2a49-44f5-a615-408b525b3821",
+      "valueLabel": "Limited"
+    },
+    {
+      "fieldId": "5abe28e96d8bc56863dd9746",
+      "fieldLabel": "Tariff Area",
+      "valueId": "91e4d6ce-4a5d-4c76-9549-402fdd4a626c",
+      "valueLabel": "Baden-Württemberg"
+    },
+    {
+      "fieldId": "5aca30e46d8bc56863dd98d8",
+      "fieldLabel": "Tags",
+      "valueId": "f8aadd7e-9952-41c5-af48-02debb3e9010",
+      "valueLabel": "Please enter Career Site Tags"
+    },
+    {
+      "fieldId": "586a997ee4b05fd937b86098",
+      "fieldLabel": "Legal Entity(acronym)",
+      "valueId": "19c582cd-f2eb-4da7-97eb-eda833b01536",
+      "valueLabel": "HCDE"
+    },
+    {
+      "fieldId": "6463ee88f4ba4e3063baf201",
+      "fieldLabel": "Do you want to publish on StepStone?",
+      "valueId": "2237b973-e7eb-4ef8-af79-18f23b23d8a3",
+      "valueLabel": "Yes"
+    },
+    {
+      "fieldId": "586a99b5e4b0daa006ae1079",
+      "fieldLabel": "Working Location",
+      "valueId": "4bff25fb-1275-4bea-aa34-15a84a58aff0",
+      "valueLabel": "Wernau"
+    },
+    {
+      "fieldId": "5abe295a6d8bc56863dd9747",
+      "fieldLabel": "Global Salary Level",
+      "valueId": "4319a4d2-6690-4a34-ac0f-9d8c126f1af2",
+      "valueLabel": "Junior/ Lower Tariff"
+    },
+    {
+      "fieldId": "69ca83a2489188782a1e9f87",
+      "fieldLabel": "Direct Or Indirect",
+      "valueId": "0d8b2ae9-fc67-447b-9165-201f59f71e90",
+      "valueLabel": "Direct"
+    },
+    {
+      "fieldId": "5abe29f9b60a5e486a2d9b1c",
+      "fieldLabel": "Working hours",
+      "valueId": "ff7c69f3-f89c-498c-9a0e-25f4dad301d4",
+      "valueLabel": "Full-time and/or part-time"
+    },
+    {
+      "fieldId": "586a9995e4b0daa006ae1078",
+      "fieldLabel": "Legal Entity",
+      "valueId": "504e3e05-91a3-4db3-b9f9-a80efd5d3f84",
+      "valueLabel": "Bosch Thermotechnik GmbH"
+    },
+    {
+      "fieldId": "691cf1c93001c782b9560ab7",
+      "fieldLabel": "Division full name",
+      "valueId": "65a82db8-6dd3-40f0-a812-01522dc95503",
+      "valueLabel": "Home Comfort"
+    },
+    {
+      "fieldId": "5abe27936d8bc56863dd9745",
+      "fieldLabel": "Position type",
+      "valueId": "e1a146c4-6212-4f0d-b2f6-060dd801354f",
+      "valueLabel": "Blue-collar workers"
+    },
+    {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "de",
+      "valueLabel": "Germany"
+    },
+    {
+      "fieldId": "6463ef12c9dd3a37c45b3d41",
+      "fieldLabel": "Select one of the following StepStone products",
+      "valueId": "5399d0d4-956e-436e-ba81-842047ab2b2f",
+      "valueLabel": "Blue Collar: Select Plus"
+    },
+    {
+      "fieldId": "586a971ee4b0daa006ae1077",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Bosch Group"
+    },
+    {
+      "fieldId": "586a996ce4b05fd937b86097",
+      "fieldLabel": "Working Country",
+      "valueId": "34525254-83b2-42bc-9932-cf9f16db5281",
+      "valueLabel": "Germany"
+    },
+    {
+      "fieldId": "586a9b22e4b05fd937b8609a",
+      "fieldLabel": "Local Grade",
+      "valueId": "efb82f53-76c8-4125-9112-0b23d290bbf1",
+      "valueLabel": "03 (BW)"
+    },
+    {
+      "fieldId": "586a99a5e4b05fd937b86099",
+      "fieldLabel": "Division",
+      "valueId": "TT",
+      "valueLabel": "HC"
+    }
+  ],
+  "releasedDate": "2026-12-18T06:54:50.488Z",
+  "postingUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167812259-monteur-und-lagerist-w-m-div-befristet",
+  "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167812259-monteur-und-lagerist-w-m-div-befristet?oga=true",
+  "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/BoschGroup/publication/86568b4e-c97f-4ae4-bd0d-cbd3f04f4c03?dcr_ci=BoschGroup",
+  "jobAd": {
+    "sections": {
+      "companyDescription": {
+        "title": "Unternehmensbeschreibung",
+        "text": "<p><strong>Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeiterinnen und Mitarbeiter steht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig. Willkommen bei Bosch.</strong></p><p>Die&#xa0;Bosch Home Comfort Group&#xa0;freut sich auf Ihre Bewerbung!</p>"
+      },
+      "jobDescription": {
+        "title": "Stellenbeschreibung",
+        "text": "<ul><li>Sie montieren&#xa0;Bauteile und Baugruppen mit hoher Präzision an verschiedenen Arbeitsplätzen entlang unserer Montagebänder im Produktionsbereich.</li><li>Gewissenhaft übernehmen Sie&#xa0;das Einlagern, Vereinzeln, Kommissionieren und Auslagern von Waren, um eine lückenlose Materialversorgung zu gewährleisten.</li><li>Des Weiteren sorgen Sie&#xa0;für den reibungslosen Materialfluss, indem Sie&#xa0;Transporttätigkeiten im Warenlager und zur Versorgung der Produktionsbereiche ausführen.</li></ul>"
+      },
+      "qualifications": {
+        "title": "Qualifikationen",
+        "text": "<ul><li><strong>Erfahrungen und Know-how</strong>: in der Montage von Bauteilen in einer Serienfertigung bzw. im Logistikbereich;&#xa0;geübter Umgang mit Fluförderfahrzeugen</li><li><strong>Persönlichkeit</strong> <strong>und Arbeitsweise:</strong> Sie erledigen Aufgaben termingerecht, genau und eigenverantwortlich, wobei Sie auch unter hoher Belastung konzentriert bleiben; neue Anforderungen erfassen Sie schnell und passen sich flexibel an verändernde Aufgaben an</li><li><strong>Sprachen</strong>: gute Deutschkenntnisse</li></ul>"
+      },
+      "additionalInformation": {
+        "title": "Zusätzliche Informationen",
+        "text": "<p>Die Stelle ist befristet für 6 Monate zu besetzen.</p><p>Vielfalt und Inklusion sind für uns keine Trends, sondern fest verankert in unserer Unternehmenskultur. Daher freuen wir uns über alle Bewerbungen: unabhängig von Geschlecht, Alter, Behinderung, Religion, ethnischer Herkunft oder sexueller Identität.</p><p><strong>Sie haben Fragen zum Bewerbungsprozess?</strong><br>\nSandra Kurzer&#xa0;(Personalabteilung)<br>\n+49 7153 306 7053</p><p><strong>Sie haben fachliche Fragen zum Job?</strong><br>\nCaner Akseki (Fachabteilung)<br>\n+49 7153 306 8897</p>"
+      },
+      "videos": {
+        "title": "Videos To Watch",
+        "urls": [
+          "https://www.youtube.com/watch?v=pPLkolZ2bTY"
+        ]
+      }
+    }
+  },
+  "active": true,
+  "visibility": "PUBLIC",
+  "industry": {
+    "id": "mechanical_engineering",
+    "label": "Mechanical Or Industrial Engineering"
+  },
+  "function": {
+    "id": "production",
+    "label": "Production"
+  },
+  "experienceLevel": {
+    "id": "associate",
+    "label": "Associate"
+  },
+  "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+  },
+  "language": {
+    "code": "de",
+    "label": "German",
+    "labelNative": "Deutsch"
+  }
+}
