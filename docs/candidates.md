@@ -126,3 +126,15 @@ filtered by the guardrails (no personal data, no logins, no paid proxies).
   3 stays on hold.
 - Strong demand but blocked by the guardrails: Amazon reviews (login wall), YouTube transcripts
   (residential proxies), review sites (reviewer names), social media (personal data).
+
+## 2026-12-18: statistics engine for AI agents (owner's idea, research only)
+
+- Apify Store: no statistics-analysis Actor exists (searched "statistics", "statistical analysis",
+  "data analysis", "hypothesis test", "A/B test significance"). Comparable compute-only Actors
+  have little use: AI content detectors 2-8 monthly users, lottery analyzer 0.
+- Outside Apify, free open-source MCP servers already cover it: RMCP (52 R-based tools),
+  r-stats-mcp, rigor-mcp ("verified statistical inference for AI agents"). Paid API: oanor
+  Statistical Inference API from 5 EUR/month.
+- Verdict: weak as a pay-per-call Actor. Need is real, but free local alternatives exist and
+  Apify buyers come for data, not computation. Not recommended unless narrowed to a niche the
+  free tools do not serve (e.g. clinical reporting: Table 1, CONSORT flow, reviewer-ready text).
