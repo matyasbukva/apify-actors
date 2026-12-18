@@ -18,7 +18,7 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 
 - [x] Published `career-site-jobs-scraper` with monetization (16 December 2026).
 - [ ] Replace the "Hello world" template text on his Apify profile.
-- [ ] Confirm a Store category is set (API showed `categories: []` on 18 December 2026).
+- [x] Store categories are auto-assigned by Apify (Build B2B prospect lists, Generate leads, Research markets & competitors; Job platforms; Job Listings). The connector shows `categories: []` anyway; ignore it.
 - [ ] Update the Store title and description of `career-site-jobs-scraper` to the new values in
       its `PUBLISHING.md` (eight systems since 16 December 2026). The README is already live.
 
