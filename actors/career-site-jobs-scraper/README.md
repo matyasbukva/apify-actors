@@ -47,7 +47,20 @@ directly, so there is no login, no API key, no browser and no proxy involved.
 2. Optionally set filters: title keywords, locations, remote only, posted within N days.
 3. Click **Start**, then download the results as JSON, CSV or Excel, or read them through the API.
 
-Schedule the Actor with "Posted within days" set to 1 to get a daily feed of new jobs.
+### Get only new jobs on a schedule
+
+Turn on **Only new jobs** and schedule the Actor (daily or weekly). The first run saves every
+matching job and remembers it. Every later run saves only the jobs that appeared since, so you
+pay only for new postings. This works even for systems that do not publish a posting date, such
+as some Workday sites, which "Posted within days" cannot filter.
+
+- The memory is kept per company in a key-value store named `career-site-jobs-seen` in your
+  account. Delete that store to start over.
+- Runs with the same **Memory name** share their memory. Give each schedule its own name if they
+  should not affect each other.
+- Jobs cut off by "Maximum jobs" or by your spending limit are not remembered, so the next run
+  still delivers them.
+- A job that closes and is posted again later counts as new.
 
 ## Input
 
@@ -59,6 +72,8 @@ Schedule the Actor with "Posted within days" set to 1 to get a daily feed of new
 | `locations` | array | Keep jobs whose location or country contains any of these. |
 | `remoteOnly` | boolean | Keep only jobs marked as remote. |
 | `postedWithinDays` | integer | Keep only jobs published in the last N days. |
+| `onlyNewJobs` | boolean | Save only jobs that earlier runs have not delivered. Default: false. |
+| `memoryName` | string | Runs with the same name share their memory. Default: "default". |
 | `includeDescription` | boolean | Include the description as plain text. Default: true. |
 | `includeDescriptionHtml` | boolean | Also include the description as HTML. Default: false. |
 | `maxItems` | integer | Stop after this many jobs in total. Default: 1000. |

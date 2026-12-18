@@ -1,0 +1,109 @@
+<p>If you want job postings straight from employers (not reposted by an aggregator three days later), the good news is that you almost never need to scrape HTML. Most company career pages are hosted by an applicant tracking system (ATS), and most of these systems publish the open jobs as structured data, because they want the jobs to be shared.</p>
+<p>The bad news is that every one of them does it differently.</p>
+<p>I wrote a scraper that covers eight of them and returns every job in the same shape. This post is about what I learned on the way: where the public data lives, what each system gets wrong, and what a normalized record ends up looking like.</p>
+<h2>Where the jobs actually live</h2>
+<p>Here are the public endpoints, with <code>acme</code> standing in for the company's board name:</p>
+<ul>
+<li><strong>Greenhouse</strong> (JSON): <code>boards-api.greenhouse.io/v1/boards/acme/jobs?content=true</code></li>
+<li><strong>Lever</strong> (JSON): <code>api.lever.co/v0/postings/acme?mode=json</code></li>
+<li><strong>Ashby</strong> (JSON): <code>api.ashbyhq.com/posting-api/job-board/acme?includeCompensation=true</code></li>
+<li><strong>SmartRecruiters</strong> (JSON, paged): <code>api.smartrecruiters.com/v1/companies/acme/postings</code></li>
+<li><strong>Workable</strong> (JSON): <code>apply.workable.com/api/v1/widget/accounts/acme</code></li>
+<li><strong>Recruitee</strong> (JSON): <code>acme.recruitee.com/api/offers/</code></li>
+<li><strong>Personio</strong> (XML): <code>acme.jobs.personio.de/xml</code></li>
+<li><strong>Workday</strong> (JSON, paged): <code>POST acme.wd5.myworkdayjobs.com/wday/cxs/acme/Careers/jobs</code></li>
+</ul>
+<p>No login, no API key, no headless browser. A plain HTTP client is enough.</p>
+<h2>What is annoying about each one</h2>
+<p>Getting the data is easy. Making it comparable is where the time goes.</p>
+<p><strong>Greenhouse</strong> returns the description as HTML that is itself HTML-escaped, so you decode it twice. It also has no employment type field at all, so "full time" vs "contract" is simply unknown.</p>
+<p><strong>Lever</strong> gives timestamps in milliseconds and puts salary in a separate <code>salaryRange</code> object that is only there when the company fills it in.</p>
+<p><strong>Ashby</strong> is the nicest of the bunch: clean JSON, an <code>isRemote</code> flag, and structured compensation if you ask for it with <code>includeCompensation=true</code>.</p>
+<p><strong>SmartRecruiters</strong> lists jobs without descriptions. You page through the list (100 per page) and then make one more request per job for the text. If you filter by title or location, filter <em>before</em> fetching the details, or you pay for thousands of requests you throw away.</p>
+<p><strong>Workday</strong> is the big one, because it is what large enterprises, banks, hospitals and universities use. It has a JSON API behind the career page, but:</p>
+<ul>
+<li>you need the tenant, the data-center number (<code>wd1</code>, <code>wd5</code>...) and the site name, so a bare company name is not enough; you need the career site URL;</li>
+<li>the list endpoint is a <code>POST</code> that returns 20 jobs per page;</li>
+<li>the list gives dates as text like <code>Posted 3 Days Ago</code> or <code>Posted 30+ Days Ago</code>; the exact date is only on the job detail page;</li>
+<li>some tenants answer <code>429 Too Many Requests</code> to cloud IPs even at a slow pace. The polite answer is to back off, retry for a while, and then give up and report it, not to rotate user agents.</li>
+</ul>
+<p><strong>Workable</strong> and <strong>Recruitee</strong> are straightforward, but use their own names for everything (<code>telecommuting</code>, <code>remote</code>, <code>location.city</code>, <code>city</code>...).</p>
+<p><strong>Personio</strong> returns XML, and the job text is often only in the company's local language. Ask for English, fall back to German (or whatever exists), and accept that a few companies publish descriptions only on their own website.</p>
+<h2>One record per job</h2>
+<p>After all that, every job becomes the same object, whatever system it came from:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;ashby:acme:11111111-aaaa-4bbb-8ccc-000000000001&quot;,
+  &quot;source&quot;: &quot;ashby&quot;,
+  &quot;company&quot;: &quot;acme&quot;,
+  &quot;title&quot;: &quot;Machine Learning Engineer&quot;,
+  &quot;department&quot;: &quot;Engineering&quot;,
+  &quot;location&quot;: &quot;New York&quot;,
+  &quot;locations&quot;: [&quot;New York&quot;, &quot;Toronto&quot;],
+  &quot;country&quot;: &quot;United States&quot;,
+  &quot;remote&quot;: false,
+  &quot;workplaceType&quot;: &quot;onsite&quot;,
+  &quot;employmentType&quot;: &quot;Full time&quot;,
+  &quot;salaryMin&quot;: 180000,
+  &quot;salaryMax&quot;: 220000,
+  &quot;salaryCurrency&quot;: &quot;USD&quot;,
+  &quot;salaryInterval&quot;: &quot;year&quot;,
+  &quot;postedAt&quot;: &quot;2026-12-01T12:00:00.000Z&quot;,
+  &quot;url&quot;: &quot;https://jobs.ashbyhq.com/acme/...&quot;,
+  &quot;applyUrl&quot;: &quot;https://jobs.ashbyhq.com/acme/.../application&quot;,
+  &quot;descriptionText&quot;: &quot;...&quot;
+}
+</code></pre>
+<p>A few rules that made this work:</p>
+<ul>
+<li><strong>Every record has every key.</strong> If the company did not publish something, it is <code>null</code>, not missing. Downstream code (and LLM pipelines) stays simple.</li>
+<li><strong>Dates are ISO 8601, salaries are numbers.</strong> No <code>"$180k – $220k"</code> strings.</li>
+<li><strong>No personal data.</strong> Several systems include the recruiter's or hiring manager's name and email in the payload. Those are dropped, and email addresses inside descriptions are removed. You want jobs, not people.</li>
+<li><strong>Test on saved responses.</strong> Each system's parser is a pure function, tested against real responses saved as fixtures. When a system changes its format, a test fails before users notice.</li>
+</ul>
+<h2>Using it without writing any of this</h2>
+<p>I packaged it as an Apify Actor, <a href="https://apify.com/b16f10/career-site-jobs-scraper">Career Site Jobs Scraper</a>. You give it company names or career page URLs, optionally some filters, and get back the records above as JSON, CSV or Excel.</p>
+<p>The input accepts any of these, one per line:</p>
+<pre><code class="language-text">https://acme.wd5.myworkdayjobs.com/en-US/Careers
+https://boards.greenhouse.io/acme
+greenhouse:acme
+acme
+</code></pre>
+<p>A bare name is tried on each system in turn (Workday needs the URL).</p>
+<p>From code, with the official client:</p>
+<pre><code class="language-js">import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: process.env.APIFY_TOKEN });
+
+const run = await client.actor('b16f10/career-site-jobs-scraper').call({
+  companies: ['greenhouse:acme', 'https://jobs.lever.co/acme'],
+  keywords: ['engineer', 'data'],
+  remoteOnly: true,
+  postedWithinDays: 7,
+  maxItems: 200,
+});
+
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items.length, items[0]?.title);
+</code></pre>
+<p>Or with a single HTTP call that runs it and returns the jobs:</p>
+<pre><code class="language-bash">curl -X POST \
+  &quot;https://api.apify.com/v2/acts/b16f10~career-site-jobs-scraper/run-sync-get-dataset-items?token=$APIFY_TOKEN&quot; \
+  -H 'Content-Type: application/json' \
+  -d '{&quot;companies&quot;: [&quot;greenhouse:acme&quot;], &quot;postedWithinDays&quot;: 1}'
+</code></pre>
+<p>Schedule that with <code>postedWithinDays: 1</code> and you have a daily feed of new postings from the companies you care about.</p>
+<p>It is priced per saved job (2 USD per 1,000), and jobs removed by your filters are not charged, so a narrow filter keeps runs cheap.</p>
+<h2>What people use this kind of data for</h2>
+<ul>
+<li><strong>Job boards and newsletters</strong> that want postings directly from the source.</li>
+<li><strong>Sales and recruiting teams</strong> watching who is hiring, for what, and where. Hiring is one of the clearest public signals that a company is growing or moving into a new area.</li>
+<li><strong>Market and salary research</strong>, now that more companies publish pay ranges.</li>
+<li><strong>AI agents</strong> that need small, predictable records instead of raw career pages.</li>
+</ul>
+<h2>Limits, honestly</h2>
+<ul>
+<li>It reads the companies you name. It does not search across all companies.</li>
+<li>Salary only appears when the employer publishes it.</li>
+<li>A few Workday tenants refuse cloud traffic; those runs are reported as failed and not charged.</li>
+</ul>
+<p>If you need another ATS or find a job that was parsed wrong, open an issue on the Actor page with the company name. I would especially like to hear which systems you run into that are not on the list.</p>

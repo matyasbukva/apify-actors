@@ -74,8 +74,13 @@ before(async () => {
 after(() => new Promise((resolve) => server.close(resolve)));
 
 /** Run the Actor with the given input in a fresh local storage directory. */
-async function runActor(input, env = {}) {
-    const storageDir = await mkdtemp(join(tmpdir(), 'actor-e2e-'));
+async function runActor(input, env = {}, sharedDir = null) {
+    const storageDir = sharedDir ?? (await mkdtemp(join(tmpdir(), 'actor-e2e-')));
+    // A shared directory keeps named stores between runs; the default storages start empty.
+    if (sharedDir) {
+        await rm(join(storageDir, 'datasets', 'default'), { recursive: true, force: true });
+        await rm(join(storageDir, 'key_value_stores', 'default'), { recursive: true, force: true });
+    }
     const inputDir = join(storageDir, 'key_value_stores', 'default');
     await mkdir(inputDir, { recursive: true });
     await writeFile(join(inputDir, 'INPUT.json'), JSON.stringify(input));
@@ -108,7 +113,7 @@ async function runActor(input, env = {}) {
         }
         return { items, log: stdout + stderr, raw };
     } finally {
-        await rm(storageDir, { recursive: true, force: true });
+        if (!sharedDir) await rm(storageDir, { recursive: true, force: true });
     }
 }
 
@@ -260,4 +265,43 @@ test('stores samples of list and detail answers without named people', async () 
     const { raw } = await runActor({ companies: ['smartrecruiters:acme', 'personio:acme'], debugRawSamples: true });
     assert.deepEqual(Object.keys(raw).sort(), ['RAW-personio-acme', 'RAW-smartrecruiters-acme', 'RAW-smartrecruiters-acme-detail']);
     assert.ok(!JSON.stringify(raw).includes('Recruiter'));
+});
+
+test('only new jobs: the second run skips jobs the first run delivered', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'actor-e2e-seen-'));
+    try {
+        const input = { companies: ['greenhouse:acme', 'lever:acme'], onlyNewJobs: true, memoryName: 'daily test' };
+        const first = await runActor(input, {}, dir);
+        assert.equal(first.items.length, 4);
+
+        const second = await runActor(input, {}, dir);
+        assert.equal(second.items.length, 0);
+        assert.match(second.log, /4 already delivered in earlier runs skipped/);
+
+        // Another memory name starts from scratch.
+        const other = await runActor({ ...input, memoryName: 'weekly' }, {}, dir);
+        assert.equal(other.items.length, 4);
+
+        // Without the option nothing is skipped and nothing changes.
+        const plain = await runActor({ companies: ['greenhouse:acme'] }, {}, dir);
+        assert.equal(plain.items.length, 2);
+    } finally {
+        await rm(dir, { recursive: true, force: true });
+    }
+});
+
+test('only new jobs: jobs cut by the run limit stay new for the next run', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'actor-e2e-seen-'));
+    try {
+        const input = { companies: ['greenhouse:acme'], onlyNewJobs: true, maxItems: 1 };
+        const first = await runActor(input, {}, dir);
+        assert.equal(first.items.length, 1);
+        const second = await runActor(input, {}, dir);
+        assert.equal(second.items.length, 1);
+        assert.notEqual(second.items[0].id, first.items[0].id);
+        const third = await runActor(input, {}, dir);
+        assert.equal(third.items.length, 0);
+    } finally {
+        await rm(dir, { recursive: true, force: true });
+    }
 });

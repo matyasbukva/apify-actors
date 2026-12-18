@@ -44,6 +44,20 @@
             "minimum": 1,
             "unit": "days"
         },
+        "onlyNewJobs": {
+            "title": "Only new jobs",
+            "type": "boolean",
+            "description": "Save only jobs that earlier runs with this option have not delivered yet. The first run saves every matching job and remembers them; later runs save only jobs that appeared since. Made for scheduled runs. Skipped jobs are not charged.",
+            "default": false,
+            "sectionCaption": "New jobs only",
+            "sectionDescription": "Turn this on for a daily or weekly schedule to get only the jobs posted since the last run."
+        },
+        "memoryName": {
+            "title": "Memory name",
+            "type": "string",
+            "description": "Runs that use the same memory name share what they have already delivered. Give each schedule its own name (for example engineering-daily) if they should not affect each other. Leave empty for \"default\".",
+            "editor": "textfield"
+        },
         "includeDescription": {
             "title": "Include job description",
             "type": "boolean",

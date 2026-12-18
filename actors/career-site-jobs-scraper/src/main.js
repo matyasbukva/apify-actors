@@ -5,6 +5,7 @@ import { Actor, log } from 'apify';
 import { createFilter } from './filter.js';
 import { redactEmails } from './normalize.js';
 import { DETECTABLE, resolveCompanies } from './resolve.js';
+import { SEEN_STORE, nextIds, onlyUnseen, readIds, seenKey } from './seen.js';
 
 // Synthetic pay-per-event event that Apify charges for every item pushed to the
 // default dataset. If monetization uses a custom per-job event instead, pass that
@@ -28,6 +29,8 @@ const {
     maxItems = 1000,
     maxItemsPerCompany = 0,
     maxConcurrency = 5,
+    onlyNewJobs = false,
+    memoryName = '',
     // Undocumented, for maintenance: stores a trimmed raw response per board in the key-value store.
     debugRawSamples = false,
 } = input;
@@ -39,6 +42,10 @@ if (targets.length === 0) {
 }
 
 const keep = createFilter(input);
+
+// "Only new jobs": a named store keeps, per company, the IDs already delivered.
+const seenStore = onlyNewJobs ? await Actor.openKeyValueStore(SEEN_STORE) : null;
+let skippedSeen = 0;
 
 // How many more jobs the user's spending limit still pays for.
 // Infinity when the run is not pay-per-event or has no limit.
@@ -137,7 +144,8 @@ async function storeSample(name, body) {
 }
 
 // Without filters there is no point reading more jobs of a company than can be saved.
-const perCompanyLimit = keep.keepsAll ? Math.min(maxItemsPerCompany > 0 ? maxItemsPerCompany : Infinity, maxItems) : Infinity;
+// With "only new jobs" the full list is needed to know which jobs are still open.
+const perCompanyLimit = keep.keepsAll && !onlyNewJobs ? Math.min(maxItemsPerCompany > 0 ? maxItemsPerCompany : Infinity, maxItems) : Infinity;
 
 async function loadFrom(system, slug) {
     const base = baseFor(system);
@@ -252,6 +260,15 @@ async function handle(target) {
     }
 
     let jobs = result.jobs.filter(keep);
+    let key = null;
+    let seen = null;
+    if (seenStore) {
+        key = seenKey(memoryName, result.system.id, result.slug);
+        seen = readIds(await seenStore.getValue(key));
+        const fresh = onlyUnseen(jobs, seen);
+        skippedSeen += jobs.length - fresh.length;
+        jobs = fresh;
+    }
     if (maxItemsPerCompany > 0) jobs = jobs.slice(0, maxItemsPerCompany);
     if (result.system.hasDetails && includeDescription && jobs.length > 0) {
         jobs = await withDetails(result.system, result.slug, jobs);
@@ -267,8 +284,12 @@ async function handle(target) {
 
     const count = await withLock(() => save(jobs));
     if (count > 0) companiesWithJobs += 1;
+    if (seenStore) {
+        const ids = nextIds(seen, result.jobs.map((job) => job.id), jobs.slice(0, count).map((job) => job.id));
+        await seenStore.setValue(key, { updatedAt: new Date().toISOString(), ids });
+    }
     log.info(
-        `${target.input} (${result.system.label}): ${result.total} open jobs, ${jobs.length} matched, ${count} saved.`,
+        `${target.input} (${result.system.label}): ${result.total} open jobs, ${jobs.length} ${seenStore ? 'new and ' : ''}matched, ${count} saved.`,
     );
 }
 
@@ -289,6 +310,7 @@ await Promise.all(Array.from({ length: workers }, worker));
 const summary = [
     `Saved ${saved} job${saved === 1 ? '' : 's'} from ${companiesWithJobs} of ${targets.length} compan${targets.length === 1 ? 'y' : 'ies'}`,
 ];
+if (seenStore) summary.push(`${skippedSeen} already delivered in earlier runs skipped`);
 if (notFound > 0) summary.push(`${notFound} not found`);
 if (failed > 0) summary.push(`${failed} failed`);
 if (errors.length > 0) summary.push(`${errors.length} invalid input${errors.length === 1 ? '' : 's'} skipped`);

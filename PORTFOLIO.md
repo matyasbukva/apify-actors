@@ -18,6 +18,7 @@ the free plan. The Creator plan is not needed yet: the first live run cost 0.000
 
 - [x] Published `career-site-jobs-scraper` with monetization (16 December 2026).
 - [ ] Replace the "Hello world" template text on his Apify profile.
+- [ ] Confirm a Store category is set (API showed `categories: []` on 18 December 2026).
 - [ ] Update the Store title and description of `career-site-jobs-scraper` to the new values in
       its `PUBLISHING.md` (eight systems since 16 December 2026). The README is already live.
 
@@ -52,7 +53,7 @@ Status values: `idea`, `building`, `private` (deployed, not listed), `public`, `
 
 | Actor | Status | Since | Price per 1,000 | Cost per 1,000 | Guardrail | Last checked | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `career-site-jobs-scraper` | public | 2026-12-16 | 2 USD (PPE, tier discounts to 1.40) | under 0.01 USD (estimate) | B | 2026-12-16 | Eight systems: Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio. 60 tests, live smoke run on every deploy. |
+| `career-site-jobs-scraper` | public | 2026-12-16 | 2 USD (PPE, tier discounts to 1.40) | under 0.01 USD (estimate) | B | 2026-12-16 | Eight systems: Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio. "Only new jobs" mode (named store `career-site-jobs-seen`, per-company IDs) since 0.2 (18 Dec). 65 tests, live smoke run on every deploy. |
 
 ### Pre-publish list for `career-site-jobs-scraper`
 
@@ -97,6 +98,8 @@ would need proxies, which cost money: owner decision.
 ## Decision log
 
 Newest first. One line each: date, decision, who decided, why.
+
+- **2026-12-18** Owner asked for the "only new jobs" mode. Claude added it as an opt-in input (`onlyNewJobs`, `memoryName`), backwards compatible, version 0.2. Dev.to article published 17 Dec; Medium copy with canonical link prepared.
 
 - **2026-12-16** Owner approved extending `career-site-jobs-scraper` ("bővítsd amivel lehet"). Claude added Workday, SmartRecruiters, Workable, Recruitee and Personio, tested each on live data through a private staging Actor, and shipped to the public Actor. Price unchanged. Microsoft ad library dropped.
 

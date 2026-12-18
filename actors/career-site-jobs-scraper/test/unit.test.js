@@ -157,3 +157,25 @@ test('filters match title, location, remote flag and posting date', async () => 
 function pick(target) {
     return [target.system?.id ?? null, target.slug];
 }
+
+import { memoryName, nextIds, onlyUnseen, readIds, seenKey } from '../src/seen.js';
+
+test('seen: keys are valid and separate per memory, system and board', () => {
+    assert.equal(memoryName(''), 'default');
+    assert.equal(memoryName('  engineering daily '), 'engineering_daily');
+    assert.equal(seenKey('', 'workday', 'acme.wd5/Careers'), 'default--workday--acme.wd5_Careers');
+    assert.notEqual(seenKey('a', 'lever', 'x'), seenKey('b', 'lever', 'x'));
+    assert.match(seenKey('x'.repeat(500), 'greenhouse', 'y'.repeat(500)), /^[A-Za-z0-9!\-_.'()]{1,256}$/);
+});
+
+test('seen: damaged records read as empty, unseen jobs pass', () => {
+    assert.equal(readIds(null).size, 0);
+    assert.equal(readIds({ ids: 'nope' }).size, 0);
+    const seen = readIds({ ids: ['a', 'b', 3] });
+    assert.deepEqual([...seen], ['a', 'b']);
+    assert.deepEqual(onlyUnseen([{ id: 'a' }, { id: 'c' }], seen), [{ id: 'c' }]);
+});
+
+test('seen: closed jobs are forgotten, saved jobs are added', () => {
+    assert.deepEqual(nextIds(new Set(['a', 'b', 'gone']), ['a', 'b', 'c', 'd'], ['c']), ['a', 'b', 'c']);
+});
